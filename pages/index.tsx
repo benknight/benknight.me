@@ -4,23 +4,12 @@ import Link from 'next/link';
 import React from 'react';
 import Head from 'next/head';
 import Colophon from '../components/Colophon';
-import { getPostDate, getPostSlug, getPostTitle, isPostPublic } from '../lib/utils';
-import { fetchCards } from '../lib/TrelloClient';
 
 export async function getStaticProps() {
-  const postsFromTrello = (await fetchCards())
-    .filter(item => isPostPublic(item))
-    .map(
-      (item): Post => ({
-        date: getPostDate(item) ?? null,
-        id: item.id,
-        slug: getPostSlug(item),
-        title: getPostTitle(item) ?? item.name,
-      }),
-    );
-  const staticPosts: Post[] = [
+  const posts: Post[] = [
     'reading',
     'airbnb-tips',
+    'bias',
     'maine',
     'now',
     'saigon-roads',
@@ -39,7 +28,7 @@ export async function getStaticProps() {
   });
   return {
     props: {
-      posts: [...postsFromTrello, ...staticPosts].sort((a, b) => {
+      posts: posts.sort((a, b) => {
         const aDate = new Date(a.date);
         const bDate = new Date(b.date);
         if (aDate && bDate) {
@@ -48,7 +37,6 @@ export async function getStaticProps() {
         return 0;
       }),
     },
-    revalidate: 1,
   };
 }
 
