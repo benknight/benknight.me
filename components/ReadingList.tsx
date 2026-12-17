@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import React from 'react';
 import { Book, books, bookSlug, highlightCount } from '../lib/books';
+import BookCover from './BookCover';
 
 // The parenthetical after the author, e.g. "How much I recommend it: 8/10 – review".
 function details(book: Book): string | null {
@@ -16,36 +17,47 @@ function details(book: Book): string | null {
   return `${label}${book.rating != null ? ' – ' : ', '}${book.review}`;
 }
 
-function BookItem({ book, loose }: { book: Book; loose: boolean }) {
+function BookItem({ book }: { book: Book }) {
   const text = details(book);
   const count = highlightCount(book);
-  const content = (
-    <>
-      <em>
-        <strong>{book.title}</strong>
-      </em>
-      {book.author && <> by {book.author}</>}
-      {text && <> ({text})</>}
-      {count > 0 && (
-        <>
-          {' '}
-          <Link href={`/reading/${bookSlug(book)}`} className="whitespace-nowrap">
-            {count} {count === 1 ? 'highlight' : 'highlights'} →
+  const href = `/reading/${bookSlug(book)}`;
+  const cover = <BookCover book={book} width={48} className="mt-1.5" />;
+  return (
+    <li className="flex gap-4 items-start pl-0 my-6">
+      <div className="shrink-0">
+        {count > 0 ? (
+          // The highlights link below says the same thing, so keep this one out of tab order.
+          <Link href={href} tabIndex={-1} aria-hidden>
+            {cover}
           </Link>
-        </>
-      )}
-    </>
+        ) : (
+          cover
+        )}
+      </div>
+      <div className="min-w-0">
+        <em>
+          <strong>{book.title}</strong>
+        </em>
+        {book.author && <> by {book.author}</>}
+        {text && <> ({text})</>}
+        {count > 0 && (
+          <>
+            {' '}
+            <Link href={href} className="whitespace-nowrap">
+              {count} {count === 1 ? 'highlight' : 'highlights'} →
+            </Link>
+          </>
+        )}
+      </div>
+    </li>
   );
-  return <li>{loose ? <p>{content}</p> : content}</li>;
 }
 
 function BookList({ books }: { books: Book[] }) {
-  // Space items apart when any of them has a written review, like a loose Markdown list.
-  const loose = books.some(book => book.review);
   return (
-    <ul>
+    <ul className="list-none pl-0">
       {books.map((book, i) => (
-        <BookItem key={`${book.title}-${i}`} book={book} loose={loose} />
+        <BookItem key={`${book.title}-${i}`} book={book} />
       ))}
     </ul>
   );

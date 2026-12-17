@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
+import BookCover from '../../components/BookCover';
 import Layout from '../../components/Layout';
 import { Book, books, bookSlug, highlightCount } from '../../lib/books';
 
@@ -35,6 +36,7 @@ export default function BookHighlights({ book, highlights }: Props) {
   return (
     <Layout meta={{ title: book.title }}>
       {book.author && <p className="text-center">by {book.author}</p>}
+      <BookCover book={book} width={176} className="mx-auto my-8 shadow-lg" />
       {book.rating != null && (
         <p>
           <b>How much I recommend it:</b> {book.rating}/10

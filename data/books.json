@@ -80,7 +80,8 @@
       "year": 2026,
       "status": "finished",
       "rating": 3,
-      "review": "Never read this or watched the movie so I felt like I was missing out on all the references. Kind of fun to read, but definitely a book for children."
+      "review": "Never read this or watched the movie so I felt like I was missing out on all the references. Kind of fun to read, but definitely a book for children.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12818031-L.jpg"
     },
     {
       "title": "Useful Not True",
@@ -321,7 +322,8 @@
       "title": "Wool",
       "author": "Hugh Howey",
       "year": 2024,
-      "status": "abandoned"
+      "status": "abandoned",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14369537-L.jpg"
     },
     {
       "title": "Stumbling on Happiness",
@@ -385,7 +387,8 @@
       "author": "Neil deGrasse Tyson",
       "year": 2024,
       "status": "finished",
-      "rating": 9
+      "rating": 9,
+      "coverUrl": "https://covers.openlibrary.org/b/id/12903146-L.jpg"
     },
     {
       "title": "Dilla Time",
@@ -524,7 +527,8 @@
       "title": "The Alchemist",
       "author": "Paulo Coelho",
       "year": 2019,
-      "status": "finished"
+      "status": "finished",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15091614-L.jpg"
     },
     {
       "title": "Sapiens",
@@ -572,7 +576,8 @@
       "title": "Mindless Eating",
       "author": "Brian Wansink",
       "year": null,
-      "status": "finished"
+      "status": "finished",
+      "coverUrl": "https://covers.openlibrary.org/b/id/374206-L.jpg"
     },
     {
       "title": "Tribal Leadership",
@@ -620,7 +625,8 @@
       "title": "The Best of H. P. Lovecraft: Bloodcurdling Tales of Horror and the Macabre",
       "author": "H. P. Lovecraft",
       "year": null,
-      "status": "finished"
+      "status": "finished",
+      "coverUrl": "https://covers.openlibrary.org/b/id/6641081-L.jpg"
     },
     {
       "title": "I Will Teach You To Be Rich",
@@ -638,7 +644,8 @@
       "title": "Outliers",
       "author": "Malcolm Gladwell",
       "year": null,
-      "status": "finished"
+      "status": "finished",
+      "coverUrl": "https://covers.openlibrary.org/b/id/10021591-L.jpg"
     },
     {
       "title": "God Bless You, Mr. Rosewater",

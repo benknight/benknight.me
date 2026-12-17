@@ -1,4 +1,5 @@
 import data from '../data/books.json';
+import coverIndex from '../data/covers.json';
 import highlightIndex from '../data/highlights/index.json';
 import slugify from './slugify';
 
@@ -17,12 +18,21 @@ export interface Book {
   reread?: boolean;
   /** Pins this entry to a Readwise book when title matching fails. */
   readwiseId?: number;
+  /** Image to use as the cover when the one found automatically is wrong. */
+  coverUrl?: string;
+}
+
+export interface Cover {
+  src: string;
+  width: number;
+  height: number;
 }
 
 export const books = data.books as Book[];
 export const lastUpdated: string = data.lastUpdated;
 
 const highlightCounts: Record<string, number> = highlightIndex;
+const covers: Record<string, { width: number; height: number }> = coverIndex;
 
 export function bookSlug(book: Pick<Book, 'title'>): string {
   return slugify(book.title);
@@ -30,4 +40,13 @@ export function bookSlug(book: Pick<Book, 'title'>): string {
 
 export function highlightCount(book: Pick<Book, 'title'>): number {
   return highlightCounts[bookSlug(book)] || 0;
+}
+
+/** The cover downloaded by `npm run sync:covers`, if there is one. */
+export function bookCover(book: Pick<Book, 'title'>): Cover | null {
+  const slug = bookSlug(book);
+  const cover = covers[slug];
+  return cover
+    ? { src: `/covers/${slug}.jpg`, width: cover.width, height: cover.height }
+    : null;
 }
