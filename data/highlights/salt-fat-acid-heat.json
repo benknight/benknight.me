@@ -1,0 +1,335 @@
+{
+  "readwise": [
+    {
+      "id": 47094142,
+      "title": "Salt, Fat, Acid, Heat",
+      "author": "Samin Nosrat"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 828816910,
+      "text": "These varying shapes and sizes can make a big difference in your cooking. A tablespoon of fine salt will pack more tightly, and can be two or three times “saltier” than a tablespoon of coarser salt. This is why it makes sense to measure salts by weight rather than by volume.",
+      "location": 484,
+      "highlightedAt": "2024-12-25T04:56:00Z"
+    },
+    {
+      "id": 828816911,
+      "text": "Keep two kinds of salt on hand: an inexpensive one such as bulk-bin sea salt or kosher salt for everyday cooking, and a special salt with a pleasant texture, such as Maldon salt or fleur de sel, for garnishing food at the last moment. Whichever salts you use, become familiar with them—with how salty they are, and how they taste, feel, and affect the flavor of the foods to which you add them.",
+      "location": 523,
+      "highlightedAt": "2024-12-25T04:56:00Z"
+    },
+    {
+      "id": 828816912,
+      "text": "Salt also reduces our perception of bitterness, with the secondary effect of emphasizing other flavors present in bitter dishes. Salt enhances sweetness while reducing bitterness in foods that are both bitter and sweet, such as bittersweet chocolate, coffee ice cream, or burnt caramels.",
+      "location": 542,
+      "highlightedAt": "2024-12-25T04:56:00Z"
+    },
+    {
+      "id": 829403947,
+      "text": "For this reason, brining can be a great strategy for lean meats and poultry, which tend to be dry and even bland. Make Spicy Brined Turkey Breast, and you’ll see how a night spent in a salty, spicy bath will transform a cut of meat that’s often devastatingly dry and flavorless.",
+      "location": 603,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403948,
+      "text": "A chicken for roasting can be salted the day before cooking, while Thanksgiving turkey should be seasoned two, or even three, days in advance.",
+      "location": 616,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403949,
+      "text": "Unlike meat, the delicate proteins of most fish and shellfish will degrade when salted too early, yielding a tough, dry, or chewy result. A brief salting—about fifteen minutes—is plenty to enhance flavor and maintain moisture in flaky fish. Inch-thick steaks of meatier fish, such as tuna and swordfish, can be salted up to thirty minutes ahead. Season all other seafood at the time of cooking to preserve textural integrity.",
+      "location": 625,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403950,
+      "text": "When in doubt, salt vegetables before you cook them. Toss vegetables with salt and olive oil for roasting. Salt blanching water generously before adding vegetables. Add salt into the pan along with the vegetables for sautéing. Season vegetables with large, watery cells—tomatoes, zucchini, and eggplant, for example—in advance of grilling or roasting to allow salt the time to do its work.",
+      "location": 646,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403951,
+      "text": "Salt pasta water, potato cooking water, and pots of grains and legumes as early as possible to allow salt to dissolve and diffuse evenly into the food.",
+      "location": 703,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403952,
+      "text": "Sometimes, food that seems salty isn’t actually oversalted; it just needs to be balanced with some acid or fat. Doctor up a spoonful of the dish with a few drops of lemon juice or vinegar, a little olive oil, or some of each. If it tastes better, then apply the changes to the whole batch.",
+      "location": 856,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403953,
+      "text": "Take advantage of this capability to intensify and circulate flavor by adding aromatics directly into the cooking fat. When baking, add vanilla extract and other flavorings directly into the butter or egg yolks for the same result.",
+      "location": 987,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403954,
+      "text": "Olive oil is produced seasonally. Look for a production date, typically in November, on the label when you purchase a bottle to ensure you are buying a current pressing. It will go rancid about twelve to fourteen months after it’s been pressed, so don’t save it for a special occasion, thinking it will improve over time like a fine wine! (In this way, olive oil is nothing like wine.)",
+      "location": 1012,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403955,
+      "text": "Flavorings are often added to mask the taste of low-quality olive oils, so I generally recommend staying away from them. But there is an exception: olive oils marked agrumato are made using a traditional technique of milling whole citrus fruit with the olives at the time of the first press. At Bi-Rite Creamery in San Francisco, one of the most popular sundaes features bergamot agrumato drizzled over chocolate ice cream. And it is delicious!",
+      "location": 1019,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403956,
+      "text": "Most aromatic molecules are repelled by water, so in meat they’re predominantly found in an animal’s fat. As a result, any animal’s fat will taste much more distinctly of that animal than its lean meat—beef fat tastes beefier than steak, pork fat tastes porkier than pork, chicken fat tastes more chickeny than chicken, and so on.",
+      "location": 1068,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403957,
+      "text": "Humans love crisp and crunchy foods. According to chef Mario Batali, the word crispy sells more food than almost any other adjective. Crisp foods stoke our appetites by conjuring up past experiences of foods with pleasing aromas, tastes, and sounds. Just think of fried chicken, a version of which you’ll encounter in practically any country around the world.",
+      "location": 1118,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403958,
+      "text": "Say a recipe asks you to cook two diced onions in two tablespoons of olive oil. In a small pan that might be enough to coat the bottom but in a larger pan with greater surface area it probably isn’t. Instead of just following a recipe, use your common sense, too.",
+      "location": 1137,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829403959,
+      "text": "I hate getting a nicely cooked steak with a strip of flabby, barely cooked fat running down the side. So either start or finish the cooking process by laying a chop or steak on its side in the pan or on the grill, allowing the fat to render. This might require a little bit of balancing trickery on your part—hold the meat in place with your tongs, or try to cleverly lean the meat up against a",
+      "location": 1174,
+      "highlightedAt": "2024-12-26T04:56:00Z"
+    },
+    {
+      "id": 829791385,
+      "text": "While salt enhances flavors, acid balances them. By acting as a foil to salt, fat, sugar, and starch, acid makes itself indispensable to everything we cook.",
+      "location": 1528,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 829791386,
+      "text": "In general, a region’s vinegar reflects its agriculture. Italy, France, Germany, and Spain—countries known for wine production—make good use of wine vinegars in their cooking. Choose sherry vinegar for Romesco, the Catalonian sauce made with peppers and toasted nuts, champagne vinegar for mignonette sauce to serve with oysters, and red wine vinegar to dress radicchio and to make blaukraut, the classic German braised red cabbage. On the other hand, rice vinegar is a staple in many Asian countries—from Thailand and Vietnam to Japan and China.",
+      "location": 1578,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 829791387,
+      "text": "When it comes to citrus, lemon trees are well suited to the coastal climates in Mediterranean countries, so choose lemon to squeeze into tabbouleh and hummus, and over grilled octopus, Niçoise salad, or Sicilian fennel and orange salad. Lime trees, on the other hand, grow more readily in tropical climates, so limes are the preferred citrus everywhere from Mexico and Cuba to India, Vietnam, and Thailand.",
+      "location": 1585,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 829791388,
+      "text": "Acid encourages the proteins in an egg white to assemble, or coagulate, more quickly but less densely than they otherwise would. Under normal conditions, strands of egg proteins unravel and tighten when heated. As they do, the strands squeeze out water, causing eggs to toughen and dry out. Acid draws egg proteins together before they can unravel, which inhibits them from joining too closely. A few secret drops of lemon juice will produce creamier, more tender scrambled eggs.",
+      "location": 1632,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 829791389,
+      "text": "Try making your own crème fraîche—it couldn’t be easier. Just combine 2 tablespoons of crème fraîche or cultured buttermilk with 2 cups of heavy cream. Pour into a clean glass jar, cover loosely or leave uncovered, and leave out at warm room temperature for 2 days, or until it thickens. That’s it. Use it in Blue Cheese Dressing, Chicken with Vinegar, or Tangy Whipped Cream. Cover and store it in the fridge for up to two weeks. Use the last few spoonfuls to start the next batch in the same way.",
+      "location": 1643,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 829791390,
+      "text": "Umami is, in fact, the result of flavor compounds called glutamates. The most familiar glutamate is monosodium glutamate, or MSG, the white powder often generously used in the kitchens of Chinese restaurants to enhance flavor. Though MSG is chemically manufactured, there are also many natural sources of glutamates. Two foods most abundant in naturally occurring glutamates are Parmesan and tomato ketchup.",
+      "location": 1765,
+      "highlightedAt": "2024-12-27T04:56:00Z"
+    },
+    {
+      "id": 830334263,
+      "text": "View everything you cook like that grilled cheese sandwich: Is the skin of the roast chicken golden brown by the time the bird is cooked? Is the asparagus cooked all of the way through by the time it’s developed the perfect char from the grill? Is the lamb chop evenly browned, all of its fat rendered by the time the meat is perfectly medium-rare?",
+      "location": 1886,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830334265,
+      "text": "Learn to make decisions in relationship to steam. Encourage steam to escape if you want temperatures to rise and food to brown. Contain and recycle steam with a lid to allow food to cook in a moist environment if you want to prevent or delay browning.",
+      "location": 1932,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830334266,
+      "text": "How tightly a sheet pan of vegetables is packed is as much of a factor in even browning as the oven temperature. Let zucchini and peppers develop glorious sweetness and flavor by spreading them out so steam can escape and browning can begin sooner. Protect denser vegetables that take longer to cook, such as artichokes or cipollini onions, from browning too much before they can cook through by packing them tightly in a pan to entrap steam.",
+      "location": 1944,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830334267,
+      "text": "If fibrous or stringy is a word that comes to mind when you think of a particular fruit or vegetable, it’s rich in cellulose, a type of carbohydrate that isn’t broken down by heat. Cook cellulose-rich produce, such as collard greens, asparagus, or artichokes, until it absorbs enough water to become tender. Leaves have less cellulose fibers than stems or stalks, which is why kale and chard stems cook at a different rate than their leaves and ought to be stemmed and cooked separately, or simply staggered into the pot.",
+      "location": 1982,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830334268,
+      "text": "Think of how heat transforms a chicken breast from flabby and watery to firm, tender, and moist when perfectly cooked. But apply too much heat and the protein clumps will continue to tighten, squeezing out the pockets of water. With its water expelled, the chicken becomes dry, stringy, and tough.",
+      "location": 2042,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830334269,
+      "text": "Crack 4 eggs into a bowl and season them with salt and a few drops of lemon juice, whisking thoroughly to break them up. Gently melt a little butter in a saucepan over the lowest possible heat and pour in the eggs. Continue to stir with a whisk or a fork, while adding 4 or more tablespoons of butter in thumb-size pieces, letting each be absorbed before you add the next. Never stop stirring, and be patient. It’ll take several minutes for the eggs to start to come together. When they do, pull them from the stove in anticipation of the cooking that will continue due to residual heat. Serve with—what else?—buttered toast.",
+      "location": 2047,
+      "highlightedAt": "2024-12-28T04:56:00Z"
+    },
+    {
+      "id": 830792835,
+      "text": "Sweet, bitter, and umami tastes are more intense and send stronger signals to the brain when food is warmer. As any college student can tell you, the same pint of beer, while delicious chilled, will be unpalatably bitter at room temperature.",
+      "location": 2121,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792836,
+      "text": "For some foods, the goal is creating tenderness, while for others, it’s preserving innate tenderness. In general, foods that are already tender—some meats, eggs, delicate vegetables—should be cooked as little as possible to maintain their tenderness. Foods that start out tough or dry and need to be hydrated or transformed to become tender—grains and starches, tough meats, dense vegetables—will benefit from longer, more gentle cooking.",
+      "location": 2147,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792837,
+      "text": "In general, keep sauces containing fresh milk at a simmer, because some of the proteins in milk can coagulate above temperatures of 180°F, resulting in curdled, grainy sauces. Sauces made from cream contain little to no protein and avoid this risk of coagulation.",
+      "location": 2215,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792838,
+      "text": "there’s no recipe for meat more straightforward than “Simmer in salted water.” Such a simple preparation leaves lots of room for exotic or savory garnishes. That is its beauty. Vietnam’s chicken noodle soup Pho Gà, a model of clarity, is most inviting to a long list of garnishes including scallions, mint, cilantro, chilies, and lime.",
+      "location": 2239,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792839,
+      "text": "Porridges, including polenta, grits, and oatmeal, are variations on this theme—simmer these starches in water, milk, or whey, the clear liquid that gathers atop yogurt, until they grow tender.",
+      "location": 2255,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792840,
+      "text": "Poach eggs in spicy tomato sauce and you’ll have shakshuka, the popular North African dish. Use leftover marinara sauce for the endeavor and garnish with abundant Parmesan or pecorino Romano for uova al purgatorio, the Italian version with a slightly sinister name. Either will make a fine meal at any time of day.",
+      "location": 2278,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792841,
+      "text": "The gentle heat of a bain-marie is also handy for keeping starchy or temperamental cooked foods such as mashed potatoes, creamy soups, hot chocolate, and gravy warm until serving, without the risk of burning them.",
+      "location": 2300,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792842,
+      "text": "The keys to beautiful, even browning are steady heat and patience. If you move the meat around too often, or just keep picking it up to check on it, it will take an absurdly long time to brown. Resist that urge, and instead work on the aromatic flavor base.",
+      "location": 2329,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792843,
+      "text": "Time performs a potent alchemy on cooked braises and stews, improving flavor with a day or two of rest. Because it liberates the cook from last-minute demands, this kind of cooking is ideal for dinner parties. Braises and stews make for excellent leftovers and freeze well, too. With its basic technique, braising can be the most effortless path toward deeply flavorful food.",
+      "location": 2352,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792844,
+      "text": "To save time in the kitchen, combine blanching with other cooking methods. Blanch tough greens like kale or collards until they are tender, then squeeze them dry, chop them up, and sauté. In Italy, balls of blanched greens are available at every deli, ready for any mamma to take home and sauté with garlic and hot pepper. Partially blanch denser vegetables such as cauliflower, carrots, and fennel on Sunday and keep them on hand for the coming week, ready to reheat and brown in the pan or oven at a moment’s notice.",
+      "location": 2376,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792845,
+      "text": "Extended vigorous boiling can also encourage clear sauces and soups to emulsify if they aren’t properly skimmed, so take care to remove fat from sauces or stocks before you set them on the stove.",
+      "location": 2395,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830792846,
+      "text": "Steam little potatoes in the oven by placing them in a single layer in a roasting dish, seasoning with salt, and adding any aromatics—a sprig of rosemary and a few garlic cloves will do. Add just enough water to cover the bottom of the pan, and tightly seal it up with aluminum foil. Cook until the potatoes present no resistance when pierced with a knife, and then serve with flaky salt and butter or garlicky aïoli alongside hard-cooked eggs or grilled fish.",
+      "location": 2411,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805969,
+      "text": "Fat, I explained that the various names for frying methods generally refer to the amount of fat used in each preparation. Whether you’re deep-, shallow-, pan-, or stir-frying or sautéing, the concept is the same: preheat the pan and the fat long enough so that food immediately begins to brown once it’s added, but regulate the temperature so that the food cooks through at the same rate its surface browns.",
+      "location": 2469,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805970,
+      "text": "The purpose of searing isn’t so much to cook as it is to brown meat or seafood in order to get the flavor benefits of the Maillard reaction. The penetrative heat of searing can be sufficient to cook the most tender cuts of meat and fish that are best served rare or barely cooked, such as tuna, scallops, or beef tenderloin. But for everything else, searing is for browning rather than cooking. Sear larger cuts of meat to achieve the flavor hits of Maillard before transferring the meat to braise over a gentle heat. Sear racks of lamb, pork loin roasts, or thick pork chops over direct heat before rendering and cooking them through with gentler heat, whether on the stove or grill, or in the oven.",
+      "location": 2519,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805971,
+      "text": "The number one rule of grilling: never cook directly over the flame. Flames leave soot, unpleasant flavors, and carcinogens on food. Instead, let the flames subside and cook over smoldering coals and embers. Picture toasting the perfect marshmallow for s’mores—you’ve got to patiently perch the coat hanger over the coals, turning the marshmallow for even browning.",
+      "location": 2525,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805972,
+      "text": "Don’t own a grill? Live in an apartment? Think of broiling as upside-down, indoor grilling. While most grilling is done outdoors, with the heat source below the food, broiling happens inside the oven, with the heat radiating from above. Broilers can get really, really hot—much hotter than a typical grill, since the food is usually much closer to the heat source. Use a broiler to cook very thin steaks or chops, or to brown foods under careful supervision, since just twenty seconds can mean the difference between delicious and carbonized. Use broilers to melt cheese on cheesy toast, to brown bread crumbs atop mac and cheese, and crisp the skin of leftover Glazed Five-Spice Chicken.",
+      "location": 2562,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805973,
+      "text": "Oven temperatures fall into four general categories: low (175° to 275°F), medium-low (275° to 350°F), medium-high (350° to 425°F), and high (425°F and above). Within any one of these categories, food will cook in more or less the same way. If you don’t know where to start, start at 350°F, the “middle C” note of baking. Start here if you misplaced your recipe. 350°F is hot enough to encourage browning but gentle enough to allow most food to cook through.",
+      "location": 2573,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805974,
+      "text": "Most baked goods prosper with the delicate heat medium-low temperatures (275° to 350°F) offer. Proteins set, doughs and batters dry out—but not too much—and gentle browning ensues. Cakes, cookies, and brownies alike do well at these temperatures, as well as many pies and tender doughs including shortbreads and biscuits. Think of 325°F as a more forgiving version of 350°F; it’s more likely to yield chewy rather than crisp cookies and golden rather than golden-brown cakes.",
+      "location": 2583,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 830805975,
+      "text": "To make juicy, oven-dried tomatoes, cut small, flavorful tomatoes such as Early Girls in half. Pack them snugly onto a parchment-lined baking sheet, cut side up. Season them with salt and a light sprinkling of sugar, then slide them into an oven set to 200°F (or lower, if possible) for about 12 hours, checking on them once or twice along the way. You’ll know the tomatoes are done when none of them is soupy or wet. Pack into a glass jar and cover with olive oil and refrigerate, or freeze in a resealable plastic bag, for up to 6 months.",
+      "location": 2604,
+      "highlightedAt": "2024-12-29T04:56:00Z"
+    },
+    {
+      "id": 831392992,
+      "text": "slow-roast salmon, a method that works equally well for a single serving or a whole side. Simply season the fish with salt on both sides and tuck it, skin side down, into a bed of herbs. Drizzle a tiny bit of good olive oil on top and rub it in evenly with your hands, then place the fish in an oven preheated to 225°F. Depending on the size of your portion, it can take anywhere from 10 to 50 minutes to cook, but you’ll know it’s done when the fish begins to flake in the thickest part of the filet when poked with a knife or your finger. Because this method is so gentle on its proteins, the fish will appear translucent even when it’s cooked. Slow-Roasted Salmon is luscious and succulent—perfect for serving warm, at room temperature, or chilled in a salad. (For a more detailed recipe and serving suggestions, turn to page 310",
+      "location": 2622,
+      "highlightedAt": "2024-12-30T04:56:00Z"
+    },
+    {
+      "id": 831392993,
+      "text": "In a convection oven, one or two fans consistently circulate hot air, so food browns, dries out, and cooks more quickly than in a conventional oven. When using convection, reduce the temperature by approximately 25°F or monitor foods with extra vigilance.",
+      "location": 2636,
+      "highlightedAt": "2024-12-30T04:56:00Z"
+    },
+    {
+      "id": 831392994,
+      "text": "Thin foods, or foods that can’t risk being overcooked before they brown, can benefit from a head start: preheat the baking sheet in the oven before adding oiled and salted zucchini slices,",
+      "location": 2645,
+      "highlightedAt": "2024-12-30T04:56:00Z"
+    },
+    {
+      "id": 831392995,
+      "text": "For example, next Thanksgiving, use what you’ve learned about Salt, Fat, and Heat, to cook the juiciest, tastiest roast turkey you’ve ever had. Salt or brine it well in advance for tender, flavorful meat. Sneak slices of herbed butter underneath the skin to baste the lean breast as it cooks. Pat its skin dry before you stick it in the oven, so it can brown, instead of steam. Bring it to room temperature before cooking and remove its backbone (this is called spatchcocking) so that it can lie flat, absorbing the intense heat of the oven evenly and quickly. And, of course, let the bird rest for at least 25 minutes before you carve it to allow its proteins to relax. Then, savor every single bite with some sweet, bright cranberry sauce.",
+      "location": 2767,
+      "highlightedAt": "2024-12-30T04:56:00Z"
+    },
+    {
+      "id": 833163412,
+      "text": "Sage, a hardy winter herb, is a natural complement to winter squash because its leaves—and its flavor—stand up to the cold of winter.",
+      "location": 2831,
+      "highlightedAt": "2025-01-02T04:56:00Z"
+    },
+    {
+      "id": 833574423,
+      "text": "To fry the perfect egg, heat a small pan over high heat, further than you normally might, add enough fat to coat the pan, and crack in the egg. Add a small amount of butter and, tipping the pan with one hand, spoon the melting butter onto the egg white with the other hand. This bastes the egg so the top and the bottom of the white cook at the same rate, and the yolk just barely sets.",
+      "location": 4322,
+      "highlightedAt": "2025-01-03T04:56:00Z"
+    },
+    {
+      "id": 833163413,
+      "text": "Slip an uncracked egg into boiling water, and pull it out 9 minutes later. Drop it into a bowl of ice water, and peel it once it’s cooled to find The Perfect Boiled Egg, replete with a creamy, glossy yolk.",
+      "location": 4326,
+      "highlightedAt": "2025-01-02T04:56:00Z"
+    }
+  ]
+}

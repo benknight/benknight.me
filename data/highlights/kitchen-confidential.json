@@ -1,0 +1,23 @@
+{
+  "readwise": [
+    {
+      "id": 41002223,
+      "title": "Kitchen Confidential",
+      "author": "Anthony Bourdain"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 726183016,
+      "text": "They're comfortable with the rather relaxed and informal code of conduct in the kitchen, the elevated level of tolerance for eccentricity, unseemly personal habits, lack of documentation, prison experience.",
+      "location": 794,
+      "highlightedAt": "2021-07-26T04:56:00Z"
+    },
+    {
+      "id": 726183018,
+      "text": "Prior Preparation Prevents Poor Performance,",
+      "location": 1369,
+      "highlightedAt": "2021-07-26T04:56:00Z"
+    }
+  ]
+}

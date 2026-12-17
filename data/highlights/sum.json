@@ -1,0 +1,47 @@
+{
+  "readwise": [
+    {
+      "id": 56096287,
+      "title": "Sum",
+      "author": "David Eagleman"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 955087097,
+      "text": "you cannot appreciate the destination without knowing the starting point; you cannot revel in the simplicity unless you remember the alternatives.",
+      "location": 115,
+      "highlightedAt": "2025-11-07T04:56:00Z"
+    },
+    {
+      "id": 959545863,
+      "text": "Death Switch",
+      "location": 607,
+      "highlightedAt": "2025-11-21T04:56:00Z"
+    },
+    {
+      "id": 961331653,
+      "text": "There is no afterlife, but a version of us lives on nonetheless. At the beginning of the computer era, people died with passwords in their heads and no one could access their files. When access to these files was critical, companies could grind to a halt. That’s when programmers invented death switches. With a death switch, the computer prompts you for your password once a week to make sure you are still alive. When you don’t enter your password for some period of time, the computer deduces you are dead, and your password is automatically emailed to the second-in-command. Individuals began to use death switches to reveal Swiss bank account numbers to their heirs, to get the last word in an argument, and to confess secrets that were unspeakable during their lifetime. It soon became appreciated that death switches provided a good opportunity to say good-bye electronically. Instead of sending out passwords, people began programming their computers to send emails to their friends announcing their own death. “It appears I’m dead now,” the email would begin. “I’ll take this as an opportunity to tell you things I’ve always wanted to express …” Soon enough, people realized they could program messages to be delivered on dates in the future: “Happy 87th birthday. It’s been twenty-two years since my death. I hope your life is proceeding delightfully.” With time, people began to push death switches further. Instead of confessing their death in the emails, they pretended they were not dead at all. Using auto-responder algorithms that cleverly analyzed incoming messages, a death switch could generate apologetic excuses to turn down invitations, to send congratulations on a life event, and to claim to be looking forward to a chance to see someone again soon. Today, building a death switch to pretend you are not dead has become an art form. Death switches are programmed to send a fax occasionally, make a transfer between bank accounts, or make an online purchase of the latest novel. The most sophisticated switches reminisce about shared adventures, exchange memories about a good escapade, swap inside jokes, brag about past feats, and summon up lifetimes of experience. In this way, death switches have established themselves as a cosmic joke on mortality. Humans have discovered that they cannot stop Death, but at least they can spit in his drink. This began as a good-spirited revolution against the grave’s silence. The problem for those of us still living, however, is the increasing difficulty in determining who’s dead and who’s alive. Computers operate around the clock, sending out the social intercourse of the dead: greetings, condolences, invitations, flirtations, excuses, small talk, inside jokes— codes between people who know each other well. And it is clear now where this society is going. Most people have died off, and we are some of the few remaining. By the time we die and our death switches are triggered, there will be nothing left but a sophisticated…",
+      "location": 608,
+      "highlightedAt": "2025-11-27T04:56:00Z"
+    },
+    {
+      "id": 971165874,
+      "text": "Seed",
+      "location": 856,
+      "highlightedAt": "2025-12-25T04:56:00Z"
+    },
+    {
+      "id": 971886993,
+      "text": "The Rewarder whispers into one of your ears, Isn’t it wonderful to understand the code? The Punisher hisses into your other ear, Does understanding the mechanics of attraction suck all the life out of it?",
+      "location": 970,
+      "highlightedAt": "2025-12-30T04:56:00Z"
+    },
+    {
+      "id": 974044955,
+      "text": "These yous are not really you, they are better than you. They made smarter choices, worked harder, invested the extra effort into pushing on closed doors. These doors eventually broke open for them and allowed their lives to splash out in colorful new directions.",
+      "location": 983,
+      "highlightedAt": "2026-01-05T04:56:00Z"
+    }
+  ]
+}

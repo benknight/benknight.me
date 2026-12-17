@@ -1,0 +1,761 @@
+{
+  "readwise": [
+    {
+      "id": 41002222,
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 726182850,
+      "text": "We called this reliance on the ease of memory search the availability heuristic.",
+      "location": 99,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182851,
+      "text": "Amos and I enjoyed the extraordinary good fortune of a shared mind that was superior to our individual minds and of a relationship",
+      "location": 158,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182852,
+      "text": "One of the more important developments is that we now understand the marvels as well as the flaws of intuitive thought.",
+      "location": 164,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182853,
+      "text": "This is the essence of intuitive heuristics: when faced with a difficult question, we often answer an easier one instead, usually without noticing the substitution.",
+      "location": 204,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182854,
+      "text": "This is the slow thinking of the title. Fast thinking includes both variants of intuitive thought—the expert and the heuristic",
+      "location": 207,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182855,
+      "text": "The distinction between fast and slow thinking has been explored by many psychologists over the last twenty-five years.",
+      "location": 209,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182856,
+      "text": "Why is it so difficult for us to think statistically?",
+      "location": 221,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182857,
+      "text": "We are prone to overestimate how much we understand about the world and to underestimate the role of chance in events.",
+      "location": 224,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182858,
+      "text": "Although System 2 believes itself to be where the action is, the automatic System 1 is the hero of the book.",
+      "location": 280,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182859,
+      "text": "System 1 has learned associations between ideas (the capital of France?); it has also learned skills such as reading and understanding nuances of social situations.",
+      "location": 293,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182860,
+      "text": "errors can be prevented only by the enhanced monitoring and effortful activity of System 2. As a way to live your life, however, continuous vigilance is not necessarily good, and it is certainly impractical. Constantly questioning our own thinking would be impossibly tedious, and System 2 is much too slow and inefficient to serve as a substitute for System 1 in making routine decisions. The best we can do is a compromise: learn to recognize situations in which mistakes are likely and try harder to avoid significant mistakes when the stakes are high. The premise of this book is that it is easier to recognize other people’s mistakes than our own.",
+      "location": 403,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182862,
+      "text": "This experiment has discouraging implications for reasoning in everyday life. It suggests that when people believe a conclusion is true, they are also very likely to believe arguments that appear to support it, even when these arguments are unsound.",
+      "location": 699,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182863,
+      "text": "and some societies prime obedience by large images of the Dear Leader.",
+      "location": 896,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182865,
+      "text": "The word illusion brings visual illusions to mind, because we are all familiar with pictures that mislead. But vision is not the only domain of illusions; memory is also susceptible to them, as is thinking more generally.",
+      "location": 964,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182866,
+      "text": "A reliable way to make people believe in falsehoods is frequent repetition, because familiarity is not easily distinguished from truth. Authoritarian institutions and marketers have always known this fact.",
+      "location": 1002,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182868,
+      "text": "Mood evidently affects the operation of System 1: when we are uncomfortable and unhappy, we lose touch with our intuition.",
+      "location": 1122,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182869,
+      "text": "These findings add to the growing evidence that good mood, intuition, creativity, gullibility, and increased reliance on System 1 form a cluster. At the other pole, sadness, vigilance, suspicion, an analytic approach, and increased effort also go together.",
+      "location": 1122,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182870,
+      "text": "A happy mood loosens the control of System 2 over performance: when in a good mood, people become more intuitive and more creative but also less vigilant and more prone to logical errors.",
+      "location": 1124,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182871,
+      "text": "Jumping to conclusions is efficient if the conclusions are likely to be correct and the costs of an occasional mistake acceptable, and if the jump saves much time and effort.",
+      "location": 1294,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182872,
+      "text": "This procedure makes good use of the value of the diversity of knowledge and opinion in the group. The standard practice of open discussion gives too much weight to the opinions of those who speak early and assertively, causing others to line up behind them.",
+      "location": 1400,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182873,
+      "text": "System 1 understands language, of course, and understanding depends on the basic assessments that are routinely carried out as part of the perception of events and the comprehension of messages.",
+      "location": 1512,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182874,
+      "text": "“He likes the project, so he thinks its costs are low and its benefits are high. Nice example of the affect heuristic.”",
+      "location": 1722,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182875,
+      "text": "generates impressions, feelings, and inclinations; when endorsed by System 2 these become beliefs, attitudes, and intentions operates",
+      "location": 1730,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182876,
+      "text": "The widespread misunderstanding of randomness sometimes has significant consequences.",
+      "location": 1872,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182878,
+      "text": "We are far too willing to reject the belief that much of what we see in life is random.",
+      "location": 1902,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182879,
+      "text": "My advice to students when I taught negotiations was that if you think the other side has made an outrageous proposal, you should not come back with an equally outrageous counteroffer, creating a gap that will be difficult to bridge in further negotiations. Instead you should make a scene, storm out or threaten to do so, and make it clear—to yourself as well as to the other side—that you will not continue the negotiation with that number on the table.",
+      "location": 2071,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182880,
+      "text": "the anchoring effect is reduced or eliminated when the second mover focuses his attention on the minimal offer that the opponent would accept, or on the costs to the opponent of failing to reach an agreement.",
+      "location": 2076,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182881,
+      "text": "“Let’s make it clear that if that is their proposal, the negotiations are over. We do not want to start there.”",
+      "location": 2110,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182882,
+      "text": "Maintaining one’s vigilance against biases is a chore—but the chance to avoid a costly mistake is sometimes worth the effort.",
+      "location": 2148,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182883,
+      "text": "are less confident in a choice when they are asked to produce more arguments to support it",
+      "location": 2187,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182884,
+      "text": "The dynamics of memory help explain the recurrent cycles of disaster, concern, and growing complacency that are familiar to students of large-scale emergencies.",
+      "location": 2252,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182885,
+      "text": "The lesson is clear: estimates of causes of death are warped by media coverage.",
+      "location": 2267,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182887,
+      "text": "The laziness of System 2 is an important fact of life,",
+      "location": 2721,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182889,
+      "text": "Regression effects are ubiquitous, and so are misguided causal stories to explain them.",
+      "location": 2971,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182890,
+      "text": "The point to remember is that the change from the first to the second jump does not need a causal explanation. It is a mathematically inevitable consequence of the fact that luck played a role in the outcome of the first jump.",
+      "location": 2981,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182892,
+      "text": "our mind is strongly biased toward causal explanations and does not deal well with “mere statistics.” When our attention is called to an event, associative memory will look for its cause",
+      "location": 3040,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182893,
+      "text": "A business commentator who correctly announces that “the business did better this year because it had done poorly last year” is likely to have a short tenure on the air.",
+      "location": 3046,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182894,
+      "text": "that people find compelling are simple; are concrete rather than abstract; assign a larger role to talent, stupidity, and intentions than to luck;",
+      "location": 3285,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182895,
+      "text": "good people do only good things and bad people are all bad.",
+      "location": 3293,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182898,
+      "text": "Although hindsight and the outcome bias generally foster risk aversion, they also bring undeserved rewards to irresponsible risk seekers, such as a general or an entrepreneur who took a crazy gamble and won.",
+      "location": 3385,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182900,
+      "text": "Facts that challenge such basic assumptions—and thereby threaten people’s livelihood and self-esteem—are simply not absorbed.",
+      "location": 3591,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182901,
+      "text": "We know that people can maintain an unshakable faith in any proposition, however absurd, when they are sustained by a community of like-minded believers.",
+      "location": 3617,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182902,
+      "text": "And we cannot suppress the powerful intuition that what makes sense in hindsight today was predictable yesterday.",
+      "location": 3623,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182904,
+      "text": "The prospects of a convict being granted parole may change significantly during the time that elapses between successive food breaks in the parole judges’ schedule.",
+      "location": 3748,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182905,
+      "text": "When predictability is poor—which it is in most of the studies reviewed by Meehl and his followers—inconsistency is destructive of any predictive validity.",
+      "location": 3752,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182906,
+      "text": "frequency of lovemaking minus frequency of quarrels",
+      "location": 3772,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182907,
+      "text": "Atul Gawande’s recent A Checklist Manifesto provides many other examples of the virtues of checklists and simple rules.",
+      "location": 3788,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182908,
+      "text": "The aversion to algorithms making decisions that affect humans is rooted in the strong preference that many people have for the natural over the synthetic or artificial.",
+      "location": 3809,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182909,
+      "text": "In contrast, Meehl and other proponents of algorithms have argued strongly that it is unethical to rely on intuitive judgments for important decisions if an algorithm is available that will make fewer mistakes.",
+      "location": 3821,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182910,
+      "text": "for most people, the cause of a mistake matters. The story of a child dying because an algorithm made a mistake is more poignant than the story of the same tragedy occurring as a result of human error,",
+      "location": 3823,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182911,
+      "text": "The acquisition of expertise in complex tasks such as high-level chess, professional basketball, or firefighting is intricate and slow because expertise in a domain is not a single skill but rather a large collection of miniskills.",
+      "location": 3980,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182913,
+      "text": "The planning fallacy is only one of the manifestations of a pervasive optimistic bias. Most of us view the world as more benign than it really is, our own attributes as more favorable than they truly are, and the goals we adopt as more achievable than they are likely to be.",
+      "location": 4274,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182914,
+      "text": "This reasoning leads to a hypothesis: the people who have the greatest influence on the lives of others are likely to be optimistic and overconfident, and to take more risks than they realize.",
+      "location": 4293,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182915,
+      "text": "Both in explaining the past and in predicting the future, we focus on the causal role of skill and neglect the role of luck. We are therefore prone to an illusion of control.",
+      "location": 4354,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182916,
+      "text": "The observation that “90% of drivers believe they are better than average” is a well-established psychological finding that has become part of the culture, and it often comes up as a prime example of a more general above-average effect.",
+      "location": 4357,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182917,
+      "text": "President Truman famously asked for a “one-armed economist” who would take a clear stand; he was sick and tired of economists who kept saying, “On the other hand…”",
+      "location": 4407,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182919,
+      "text": "An unbiased appreciation of uncertainty is a cornerstone of rationality—but it is not what people and organizations want.",
+      "location": 4422,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182924,
+      "text": "The reason you like the idea of gaining $100 and dislike the idea of losing $100 is not that these amounts change your wealth. You just like winning and dislike losing—and you almost certainly dislike losing more than you like winning.",
+      "location": 4689,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182925,
+      "text": "Evaluation is relative to a neutral reference point,",
+      "location": 4698,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182926,
+      "text": "Organisms that treat threats as more urgent than opportunities have a better chance to survive and reproduce.",
+      "location": 4708,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182927,
+      "text": "For most people, the fear of losing $100 is more intense than the hope of gaining $150. We concluded from many such observations that “losses loom larger than gains” and that people are loss averse.",
+      "location": 4727,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182928,
+      "text": "The pain of losing $900 is more than 90% of the pain of losing $1,000. These two insights are the essence of prospect theory.",
+      "location": 4748,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182930,
+      "text": "First, tastes are not fixed; they vary with the reference point.",
+      "location": 4860,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182932,
+      "text": "Loss aversion implies only that choices are strongly biased in favor of the reference situation (and generally biased to favor small rather than large changes).",
+      "location": 4862,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182935,
+      "text": "specifically a biological and psychological view in which negativity and escape dominate positivity and approach.",
+      "location": 5006,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182936,
+      "text": "The brains of humans and other animals contain a mechanism that is designed to give priority to bad news.",
+      "location": 5022,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182937,
+      "text": "If you are set to look for it, the asymmetric intensity of the motives to avoid losses and to achieve gains shows up almost everywhere.",
+      "location": 5077,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182939,
+      "text": "Because defeat is so difficult to accept, the losing side in wars often fights long past the point at which the victory of the other side is certain, and only a matter of time.",
+      "location": 5335,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182942,
+      "text": "System 2 may “know” that the probability is low, but this knowledge does not eliminate the self-generated discomfort and the wish to avoid it. System 1 cannot be turned off.",
+      "location": 5398,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182943,
+      "text": "The psychology of high-prize lotteries is similar to the psychology of terrorism.",
+      "location": 5403,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182945,
+      "text": "The power of format creates opportunities for manipulation, which people with an axe to grind know how to exploit.",
+      "location": 5535,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182946,
+      "text": "Most people’s choices correspond to the predilections of System 1, and large majorities prefer A to B and D to C.",
+      "location": 5611,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182948,
+      "text": "The main purpose of the mantra is to control your emotional response when you do lose.",
+      "location": 5675,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182949,
+      "text": "Experienced traders in financial markets live by it every day, shielding themselves from the pain of losses by broad framing.",
+      "location": 5684,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182953,
+      "text": "“Tell her to think like a trader! You win a few, you lose a few.”",
+      "location": 5723,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182954,
+      "text": "The sunk-cost fallacy keeps people for too long in poor jobs, unhappy marriages,",
+      "location": 5805,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182956,
+      "text": "The dilemma between intensely loss-averse moral attitudes and efficient risk management does not have a simple and compelling solution.",
+      "location": 5903,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182957,
+      "text": "We spend much of our day anticipating, and trying to avoid, the emotional pains we inflict on ourselves. How seriously should we take these intangible outcomes, the self-administered punishments (and occasional rewards) that we experience as we score our lives?",
+      "location": 5905,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182958,
+      "text": "This is a preference reversal:",
+      "location": 5966,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182959,
+      "text": "Joint evaluation was essential.”",
+      "location": 6098,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182961,
+      "text": "when he was a graduate student he had pinned on his board a card that said costs are not losses.",
+      "location": 6128,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182962,
+      "text": "Their psychology was sound: people will more readily forgo a discount than pay a surcharge. The two may be economically equivalent, but they are not emotionally equivalent.",
+      "location": 6131,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182963,
+      "text": "Unless there is an obvious reason to do otherwise, most of us passively accept decision problems as they are framed and therefore rarely have an opportunity to discover the extent to which our preferences are frame-bound rather than reality-bound.",
+      "location": 6186,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182964,
+      "text": "Your moral feelings are attached to frames, to descriptions of reality rather than to reality itself.",
+      "location": 6238,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182966,
+      "text": "History is irrelevant and the only issue that matters is the set of options the theater patron has now, and their likely consequences.",
+      "location": 6258,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182967,
+      "text": "“Let’s reframe the problem by changing the reference point. Imagine we did not own it; how much would we think it is worth?”",
+      "location": 6311,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182968,
+      "text": "If Helen stays on the beach for 40 minutes instead of 20, and her enjoyment remains as intense, then the total experienced utility of that episode doubles, just as doubling the number of injections makes a course of injections twice as bad.",
+      "location": 6351,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182969,
+      "text": "Peak-end rule:",
+      "location": 6369,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182970,
+      "text": "So which should matter? What should the physician do? The choice has implications for medical practice.",
+      "location": 6379,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182972,
+      "text": "Memories are all we get to keep from our experience of living, and the only perspective that we can adopt as we think about our lives is therefore that of the remembering self.",
+      "location": 6388,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182974,
+      "text": "What we learn from the past is to maximize the qualities of our future memories, not necessarily of our future experience. This is the tyranny of the remembering self.",
+      "location": 6397,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182975,
+      "text": "System 1 represents sets by averages, norms, and prototypes, not by sums.",
+      "location": 6432,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182977,
+      "text": "Tastes and decisions are shaped by memories, and the memories can be wrong.",
+      "location": 6458,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182978,
+      "text": "A memory that neglects duration will not serve our preference for long pleasure and short pains.",
+      "location": 6462,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182979,
+      "text": "“You are thinking of your failed marriage entirely from the perspective of the remembering self. A divorce is like a symphony with a screeching sound at the end—the fact that it ended badly does not mean it was all bad.”",
+      "location": 6464,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182980,
+      "text": "A story is about significant events and memorable moments, not about time passing.",
+      "location": 6483,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182981,
+      "text": "Caring for people often takes the form of concern for the quality of their stories, not for their feelings.",
+      "location": 6489,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182982,
+      "text": "we all share the intuition that it is much worse for labor to last 24 than 6 hours, and that 6 days at a good resort is better than 3.",
+      "location": 6513,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182983,
+      "text": "Amnesic Vacations",
+      "location": 6518,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182985,
+      "text": "Distinct industries have developed to cater to these alternatives: resorts offer restorative relaxation; tourism is about helping people construct stories and collect memories. The frenetic picture taking of many tourists suggests that storing memories is often an important goal, which shapes both the plans for the vacation and the experience of it. The photographer does not view the scene as a moment to be savored but as a future memory to be designed.",
+      "location": 6520,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182986,
+      "text": "Many point out that they would not send either themselves or another amnesic to climb mountains or trek through the jungle—because these experiences are mostly painful in real time and gain value from the expectation that both the pain and the joy of reaching the goal will be memorable.",
+      "location": 6542,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182987,
+      "text": "Odd as it may seem, I am my remembering self, and the experiencing self, who does my living, is like a stranger to me.",
+      "location": 6548,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182988,
+      "text": "“You seem to be devoting your entire vacation to the construction of memories. Perhaps you should put away the camera and enjoy the moment, even if it is not very memorable?”",
+      "location": 6553,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182989,
+      "text": "flow—a state that some artists experience in their creative moments and that many other people achieve when enthralled by a film, a book, or a crossword puzzle: interruptions are not welcome in any of these situations.",
+      "location": 6570,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182990,
+      "text": "Experienced Well-Being",
+      "location": 6579,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182991,
+      "text": "We found that French and American women spent about the same amount of time eating, but for Frenchwomen, eating was twice as likely to be focal as it was for American women. The Americans were far more prone to combine eating with other activities, and their pleasure from eating was correspondingly diluted.",
+      "location": 6628,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182992,
+      "text": "Few individuals can will themselves to have a sunnier disposition, but some may be able to arrange their lives to spend less of their day commuting, and more time doing things they enjoy with people they like.",
+      "location": 6631,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182993,
+      "text": "The feelings associated with different activities suggest that another way to improve experience is to switch time from passive leisure, such as TV watching, to more active forms of leisure, including socializing and exercise.",
+      "location": 6632,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182994,
+      "text": "The conclusion is that being poor makes one miserable, and that being rich may enhance one’s life satisfaction, but does not (on average) improve experienced well-being.",
+      "location": 6658,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182995,
+      "text": "The satiation level beyond which experienced well-being no longer increases was a household income of about $75,000 in high-cost areas (it could be less in areas where the cost of living is lower). The average increase of experienced well-being associated with incomes beyond that level was precisely zero.",
+      "location": 6664,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182996,
+      "text": "the decision to get married reflects, for many people, a massive error of affective forecasting. On their wedding day, the bride and the groom know that the rate of divorce is high and that the incidence of marital disappointment is even higher, but they do not believe that these statistics apply to them.",
+      "location": 6689,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182997,
+      "text": "Experienced well-being is on average unaffected by marriage, not because marriage makes no difference to happiness but because it changes some aspects of life for the better and others for the worse.",
+      "location": 6726,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726182999,
+      "text": "Teenagers’ goals influence what happens to them, where they end up, and how satisfied they are.",
+      "location": 6750,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183000,
+      "text": "This is the essence of the focusing illusion, which can be described in a single sentence: Nothing in life is as important as you think it is when you are thinking about it.",
+      "location": 6761,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183001,
+      "text": "But climate was not an important determinant of well-being. Indeed, there was no difference whatsoever between the life satisfaction of students in California and in the Midwest.",
+      "location": 6776,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183002,
+      "text": "If you have been there all your life and do not travel much, living in California is like having ten toes: nice, but not something one thinks much about.",
+      "location": 6793,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183004,
+      "text": "“He has chosen to split his time between two cities. Probably a serious case of miswanting.”",
+      "location": 6860,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183005,
+      "text": "The remembering self’s neglect of duration, its exaggerated emphasis on peaks and ends, and its susceptibility to hindsight combine to yield distorted reflections of our actual experience.",
+      "location": 6888,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183007,
+      "text": "In 2008 the economist Richard Thaler and the jurist Cass Sunstein teamed up to write a book, Nudge, which quickly became an international bestseller and the bible of behavioral economics.",
+      "location": 6948,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183008,
+      "text": "An Econ will read and understand the fine print of a contract before signing it, but Humans usually do not.",
+      "location": 6960,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183009,
+      "text": "Humans, unlike Econs, need help to make good decisions, and there are informed and unintrusive ways to provide that help.",
+      "location": 6991,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183010,
+      "text": "One of the marvels is the rich and detailed model of our world that is maintained in associative memory: it distinguishes surprising from normal events in a fraction of a second, immediately generates an idea of what was expected instead of a surprise, and automatically searches for some causal interpretation of surprises and of events as they take place.",
+      "location": 7011,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183011,
+      "text": "The acquisition of skills requires a regular environment, an adequate opportunity to practice, and rapid and unequivocal feedback about the correctness of thoughts and actions. When these conditions are fulfilled, skill eventually develops, and the intuitive judgments and choices that quickly come to mind will mostly be accurate.",
+      "location": 7015,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183013,
+      "text": "Whatever else it produces, an organization is a factory that manufactures judgments and decisions.",
+      "location": 7049,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    },
+    {
+      "id": 726183014,
+      "text": "One example out of many is the remarkable absence of systematic training for the essential skill of conducting efficient meetings.",
+      "location": 7054,
+      "highlightedAt": "2022-01-23T04:56:00Z"
+    }
+  ]
+}
