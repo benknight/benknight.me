@@ -21,10 +21,12 @@ function BookItem({ book }: { book: Book }) {
   const text = details(book);
   const count = highlightCount(book);
   const href = `/reading/${bookSlug(book)}`;
-  const cover = <BookCover book={book} width={48} className="mt-1.5" />;
+  const cover = <BookCover book={book} width={48} />;
+  // The text column stretches to the row's height, so text shorter than the cover is
+  // centred beside it while a long review simply runs down from the top.
   return (
-    <li className="flex gap-4 items-start pl-0 my-6">
-      <div className="shrink-0">
+    <li className="flex gap-4 pl-0 my-5">
+      <div className="shrink-0 self-start">
         {count > 0 ? (
           // The highlights link below says the same thing, so keep this one out of tab order.
           <Link href={href} tabIndex={-1} aria-hidden>
@@ -34,20 +36,28 @@ function BookItem({ book }: { book: Book }) {
           cover
         )}
       </div>
-      <div className="min-w-0">
-        <em>
-          <strong>{book.title}</strong>
-        </em>
-        {book.author && <> by {book.author}</>}
-        {text && <> ({text})</>}
-        {count > 0 && (
-          <>
-            {' '}
-            <Link href={href} className="whitespace-nowrap">
-              {count} {count === 1 ? 'highlight' : 'highlights'} →
-            </Link>
-          </>
-        )}
+      <div className="min-w-0 flex flex-col justify-center">
+        <div>
+          <em>
+            <strong>{book.title}</strong>
+          </em>
+        </div>
+        <div>
+          {book.author && <>by {book.author}</>}
+          {text && (
+            <>
+              {book.author ? ' ' : ''}({text})
+            </>
+          )}
+          {count > 0 && (
+            <>
+              {' '}
+              <Link href={href} className="whitespace-nowrap">
+                {count} {count === 1 ? 'highlight' : 'highlights'} →
+              </Link>
+            </>
+          )}
+        </div>
       </div>
     </li>
   );
