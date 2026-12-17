@@ -1,0 +1,23 @@
+{
+  "readwise": [
+    {
+      "id": 65871769,
+      "title": "The Algorithm",
+      "author": "Jon McNeill"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 1081083926,
+      "text": "In Charlie Chaplin’s famous movie Modern Times (1936), Charlie can’t keep up with the speed of the assembly line and makes a comic mess of it.",
+      "location": 1167,
+      "highlightedAt": "2026-11-21T04:56:00Z"
+    },
+    {
+      "id": 1081083927,
+      "text": "We decided to launch a company and engineer our own ETFs. We called it VistaShares and focused on the supply chains feeding AI data centers and electric vehicles worldwide, from chipmakers to the companies providing the cooling, fiber, and software to link tens of thousands of chips. Our first ETF came out in late 2024, about seven months after my Squawk Box appearance. No matter how it performs, the important point here is that we built something that I mistakenly assumed already existed. It didn’t. That is often the case. The gap between promise and reality is rife with opportunity. The process begins by questioning what we take for granted.",
+      "location": 1446,
+      "highlightedAt": "2026-11-21T04:56:00Z"
+    }
+  ]
+}

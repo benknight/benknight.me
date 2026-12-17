@@ -1,0 +1,83 @@
+{
+  "readwise": [
+    {
+      "id": 41002234,
+      "title": "The Checklist Manifesto",
+      "author": "Atul Gawande"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 726183049,
+      "text": "the volume and complexity of what we know has exceeded our individual ability to deliver its benefits correctly, safely, or reliably.",
+      "location": 181,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183052,
+      "text": "All were amenable, as a result, to what engineers call “forcing functions”: relatively straightforward solutions that force the necessary behavior—solutions like checklists.",
+      "location": 610,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183053,
+      "text": "What experts like Dan Boorman have recognized is that the reason for the delay is not usually laziness or unwillingness. The reason is more often that the necessary knowledge has not been translated into a simple, usable, and systematic form.",
+      "location": 1686,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183054,
+      "text": "We have an opportunity before us, not just in medicine but in virtually any endeavor. Even the most expert among us can gain from searching out the patterns of mistakes and failures and putting a few checks in place.",
+      "location": 1984,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183055,
+      "text": "with its central belief that in situations of high risk and complexity what you want is a kind of expert audacity",
+      "location": 2027,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183056,
+      "text": "“they improve their outcomes with no increase in skill. That’s what we are doing when we use the checklist.”",
+      "location": 2114,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183058,
+      "text": "In medicine, we hold up “autonomy” as a professional lodestar, a principle that stands in direct opposition to discipline. But in a world in which success now requires large enterprises, teams of clinicians, high-risk technologies, and knowledge that outstrips any one person’s abilities, individual autonomy hardly seems the ideal we should aim for.",
+      "location": 2314,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183059,
+      "text": "We can’t even keep from snacking between meals. We are not built for discipline. We are built for novelty and excitement, not for careful attention to detail. Discipline is something we have to work at.",
+      "location": 2319,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183060,
+      "text": "“Anyone who understands systems will know immediately that optimizing parts is not a good route to system excellence,” he says. He gives the example of a famous thought experiment of trying to build the world’s greatest car by assembling the world’s greatest car parts. We connect the engine of a Ferrari, the brakes of a Porsche, the suspension of a BMW, the body of a Volvo. “What we get, of course, is nothing close to a great car; we get a pile of very expensive junk.”",
+      "location": 2340,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183061,
+      "text": "We don’t study routine failures in teaching, in law, in government programs, in the financial industry, or elsewhere.",
+      "location": 2347,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183062,
+      "text": "For the most part, we have imagined that little can be done beyond working harder and harder to catch the problems and clean up after them. We are not in the habit of thinking the way the army pilots did as they looked upon their shiny new Model 299 bomber—a machine so complex no one was sure human beings could fly it.",
+      "location": 2350,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    },
+    {
+      "id": 726183063,
+      "text": "And so can we. Indeed, against the complexity of the world, we must. There is no other choice.",
+      "location": 2354,
+      "highlightedAt": "2021-04-16T04:56:00Z"
+    }
+  ]
+}

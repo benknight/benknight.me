@@ -1,0 +1,71 @@
+{
+  "readwise": [
+    {
+      "id": 62053772,
+      "title": "Reality Is Not What It Seems",
+      "author": "Carlo Rovelli"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 1034374538,
+      "text": "There is none of this in the world of Democritus as sung by Lucretius. There is no fear of the gods; no ends or purposes in the world; no cosmic hierarchy; no distinction between Earth and heavens. There is a deep love of nature, a serene immersion within it; a recognition that we are profoundly part of it; that men, women, animals, plants, and clouds are organic threads of a marvelous whole, without hierarchies. There is a feeling of deep universalism, in the wake of the splendid words of Democritus: “To a wise man, the whole earth is open, because the true country of a virtuous soul is the entire universe.”",
+      "location": 473,
+      "highlightedAt": "2026-07-14T04:56:00Z"
+    },
+    {
+      "id": 1034901360,
+      "text": "almost all phenomena we see are governed by a single force, other than gravity: the force that today we call “electromagnetism.” It is this force that holds together the matter that forms solid bodies; holds together atoms in molecules, and electrons in atoms. This is what makes chemistry and living matter work. It is this force that operates in the neurons of our brain and governs our processing of the information on the world we perceive, and the way we think. And it’s always this force that creates the friction that stops a sliding object, that softens the landing of a parachutist, that turns electric motors and combustion engines,* or that allows us to turn on lights and listen to the radio.",
+      "location": 636,
+      "highlightedAt": "2026-07-17T04:56:00Z"
+    },
+    {
+      "id": 1034901361,
+      "text": "Michael Faraday is an impoverished Londoner without formal education who works first in a bookbindery, then in a laboratory, where he excels, gains his master’s confidence, and grows into the most brilliant experimenter of nineteenth-century physics, and its greatest visionary. Without knowing mathematics, he writes one of the best books of physics ever written, virtually devoid of equations. He sees physics with his mind’s eye, and with his mind’s eye creates worlds. James Clerk Maxwell is a rich Scottish aristocrat, and one of the greatest mathematicians of the century. Despite being separated by a gulf in intellectual style as well as social origin, they succeed in understanding each other—and, together, combining two kinds of genius, they open the way to modern physics.",
+      "location": 647,
+      "highlightedAt": "2026-07-17T04:56:00Z"
+    },
+    {
+      "id": 1034901362,
+      "text": "we must not think of forces acting directly between distant objects, as Newton presumed. We must instead think that there exists an entity diffused throughout space that is modified by electric and magnetic bodies and that, in turn, acts upon (pushes and pulls) the bodies. This entity, whose existence Faraday intuits, is today called the “field.” What is it, then, a field? Faraday sees it as formed by bundles of very thin lines (infinitely thin), which fill space: an invisible gigantic cobweb filling everything around us. He calls these lines “lines of force,” because in some way these lines “carry the force”: they transmit the electric and the magnetic forces from one body to another, as if they were cables pulling and pushing",
+      "location": 658,
+      "highlightedAt": "2026-07-17T04:56:00Z"
+    },
+    {
+      "id": 1036157014,
+      "text": "In the world described by quantum mechanics, there is no reality except in the relations between physical systems. It isn’t things that enter into relations, but rather relations that ground to the notion of thing. The world of quantum mechanics is not a world of objects: it is a world of events. Things are built by the happening of elementary events.",
+      "location": 1497,
+      "highlightedAt": "2026-07-21T04:56:00Z"
+    },
+    {
+      "id": 1036157015,
+      "text": "General relativity and quantum mechanics, the two jewels that the twentieth century has left us, have been prolific in gifts—for comprehending the world and for today’s technology. From the first of these, cosmology has developed, as well as astrophysics, the study of gravitational waves, and of black holes. The second has provided the foundation for atomic physics, nuclear physics, the physics of elementary particles and of condensed matter, and of much else besides. And yet between the two theories, there is something that grates. They cannot both be true, at least not in their present forms, because they appear to contradict each other. The gravitational field is described without taking quantum mechanics into account, without accounting for the fact that fields are quantum fields—and quantum mechanics is formulated without taking into account the fact that spacetime curves and is described by Einstein’s equations.",
+      "location": 1584,
+      "highlightedAt": "2026-07-21T04:56:00Z"
+    },
+    {
+      "id": 1036157016,
+      "text": "Say we place a particle there. Heisenberg had understood that you can’t locate a particle at a point in space for long: it soon escapes. The smaller the region where we try to locate a particle, the greater the velocity at which it escapes. (This is Heisenberg’s uncertainty principle.) If the particle escapes at great speed, it has a great deal of energy.",
+      "location": 1638,
+      "highlightedAt": "2026-07-21T04:56:00Z"
+    },
+    {
+      "id": 1036745017,
+      "text": "The closer you get to Earth, where gravity is more intense, the slower time passes.* Remember the twins in chapter 3, who ended up with different ages as a result of having lived one at sea level and one in the mountains? The effect is very slight: the time gained during a life spent by the sea, with respect to one passed in the mountains, consists of fractions of a second—but the smallness of the amount does not alter the fact that there is a real difference. Time does not work as we customarily imagine it does.",
+      "location": 1897,
+      "highlightedAt": "2026-07-23T04:56:00Z"
+    },
+    {
+      "id": 1037105944,
+      "text": "Quantum mechanics can be understood as the discovery that information in nature is always finite.",
+      "location": 2592,
+      "highlightedAt": "2026-07-24T04:56:00Z"
+    },
+    {
+      "id": 1037105945,
+      "text": "The entire formal structure of quantum mechanics can be in large measure expressed in two simple postulates:1 The relevant information in any physical system is finite. You can always obtain new information on a physical system.",
+      "location": 2599,
+      "highlightedAt": "2026-07-24T04:56:00Z"
+    }
+  ]
+}
