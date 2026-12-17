@@ -10,9 +10,7 @@ type Link = {
   text: string;
 };
 
-const links: Link[] = [
-  { text: 'Posts', href: '/' },
-];
+const links: Link[] = [{ text: 'Posts', href: '/' }];
 
 export default function OldIndexPage() {
   return (
@@ -27,8 +25,8 @@ export default function OldIndexPage() {
           <Image
             alt=""
             className="portrait:hidden filter brightness-110"
-            layout="fill"
-            objectFit="cover"
+            fill
+            style={{ objectFit: 'cover' }}
             placeholder="blur"
             quality={90}
             src={portraitLandscape}
@@ -36,8 +34,8 @@ export default function OldIndexPage() {
           <Image
             alt=""
             className="landscape:hidden filter brightness-110"
-            layout="fill"
-            objectFit="cover"
+            fill
+            style={{ objectFit: 'cover' }}
             placeholder="blur"
             quality={90}
             sizes="100vh"
@@ -47,12 +45,11 @@ export default function OldIndexPage() {
         <ul className="relative uppercase text-sm leading-9 tracking-[0.5em] text-center">
           {links.map(link => (
             <li className="mb-3" key={link.href}>
-              <Link href={link.href}>
-                <a
-                  className="block hover:text-white hover:text-opacity-60 ease p-2"
-                  rel="author">
-                  {link.text}
-                </a>
+              <Link
+                href={link.href}
+                className="block hover:text-white hover:text-opacity-60 ease p-2"
+                rel="author">
+                {link.text}
               </Link>
             </li>
           ))}

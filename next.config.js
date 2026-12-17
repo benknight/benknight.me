@@ -9,17 +9,18 @@ const nextConfig = {
     defaultLocale: 'en',
   },
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
-  webpack(config) {
-    config.module.rules.push({
-      test: /\.svg$/,
-      issuer: {
-        // test: /\.(js|ts)x?$/,
-        // for webpack 5 use
-        and: [/\.(js|ts)x?$/],
+  images: {
+    // pages/old.tsx asks for quality 90; Next 16 only serves qualities listed here.
+    qualities: [75, 90],
+  },
+  turbopack: {
+    rules: {
+      // Import SVGs as React components (pages/old.tsx).
+      '*.svg': {
+        loaders: ['@svgr/webpack'],
+        as: '*.js',
       },
-      use: ['@svgr/webpack'],
-    });
-    return config;
+    },
   },
 };
 
