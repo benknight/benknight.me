@@ -9,11 +9,11 @@ Personal site: Next.js 16 (pages router, Turbopack), React 19, MDX pages in `pag
 `/reading` renders from `data/books.json`. Ben has Claude add and edit entries there directly; don't write entries into `pages/reading.mdx`.
 
 - Entries are newest first. The page groups them by `year`, the year the book was finished or abandoned; `null` goes under "Long, long ago…". Leave `year` out while `status` is `"reading"`.
-- Fields: `title`, `author`, `status` (`"reading"`, `"finished"` or `"abandoned"`), `rating` (out of 10, shown as "How much I recommend it: N/10"), `review` (plain text, not Markdown), `reread`, `readwiseId`.
+- Fields: `title`, `author`, `status` (`"reading"`, `"finished"` or `"abandoned"`), `rating` (out of 10, shown as "How much I recommend it: N/10"), `review` (plain text, not Markdown), `reread`, `readwiseId`, `coverUrl`.
 - Ratings and reviews are Ben's own words. Never invent or reword them, and don't fill in ratings from Amazon or Goodreads.
 - Whenever the list changes, set `lastUpdated` at the top of the file to today's date in the same format ("December 17, 2026"). The page and the home page show it.
 - Finishing a book: move its entry to the top of that year's entries and set `status`, `year`, and whatever rating or review Ben gives.
-- A book's page is `/reading/<slug>`, with the slug made from its title (`lib/slugify.js`). Renaming a title changes its URL and which highlights file it reads, so rerun the sync after renaming.
+- A book's page is `/reading/<slug>`, with the slug made from its title (`lib/slugify.js`). Renaming a title changes its URL and which highlights file it reads, so rerun both syncs after renaming.
 
 ## Highlights from Readwise
 
@@ -23,6 +23,13 @@ Personal site: Next.js 16 (pages router, Turbopack), React 19, MDX pages in `pag
 - If a listed book doesn't match its Readwise book because the titles differ, add the `readwiseId` the script prints to that entry and rerun.
 - Ben's own notes on highlights are private and never synced: the repo is public, so they must not reach `data/highlights/`. Don't add them back.
 - Books or highlights tagged `private` in Readwise are skipped entirely. On a Kindle, a note of `.private` on a highlight adds that tag.
+
+## Covers
+
+`npm run sync:covers` downloads a cover for each book on the list into `public/covers/<slug>.jpg` (400px wide) and records its size in `data/covers.json`. Run it after adding or renaming a book, and commit both. It takes the Kindle cover from Readwise when there is one, otherwise searches Open Library, and only fetches covers that are missing.
+
+- Look at each new cover before committing: Open Library sometimes picks a translation, a graphic novel or another book entirely.
+- To fix a wrong or missing cover, set `coverUrl` on the entry to an image URL (for Open Library, `https://covers.openlibrary.org/b/id/<id>-L.jpg`) and rerun. A changed `coverUrl` is fetched again; `-- --all` downloads every cover again.
 
 ## Local development
 
