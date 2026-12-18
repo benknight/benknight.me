@@ -2,25 +2,10 @@ import Link from 'next/link';
 import React from 'react';
 import { Book, books, bookSlug, highlightCount } from '../lib/books';
 import BookCover from './BookCover';
-
-// The parenthetical after the author, e.g. "How much I recommend it: 8/10 – review".
-function details(book: Book): string | null {
-  const label = [
-    book.reread && 're-read',
-    book.status === 'abandoned' && "Didn't finish",
-    book.rating != null && `How much I recommend it: ${book.rating}/10`,
-  ]
-    .filter(Boolean)
-    .join(', ');
-  if (!label) return book.review || null;
-  if (!book.review) return label;
-  return `${label}${book.rating != null ? ' – ' : ', '}${book.review}`;
-}
+import BookMeta from './BookMeta';
 
 function BookItem({ book }: { book: Book }) {
-  const text = details(book);
   const count = highlightCount(book);
-  const href = `/reading/${bookSlug(book)}`;
   const cover = <BookCover book={book} width={48} />;
   // The text column stretches to the row's height, so text shorter than the cover is
   // centred beside it while a long review simply runs down from the top.
@@ -29,35 +14,22 @@ function BookItem({ book }: { book: Book }) {
       <div className="shrink-0 self-start">
         {count > 0 ? (
           // The highlights link below says the same thing, so keep this one out of tab order.
-          <Link href={href} tabIndex={-1} aria-hidden>
+          <Link href={`/reading/${bookSlug(book)}`} tabIndex={-1} aria-hidden>
             {cover}
           </Link>
         ) : (
           cover
         )}
       </div>
-      <div className="min-w-0 flex flex-col justify-center">
-        <div>
+      <div className="min-w-0 flex-1 flex flex-col justify-center">
+        <div className="text-xl">
           <em>
             <strong>{book.title}</strong>
           </em>
+          {book.author && <> – by {book.author}</>}
         </div>
-        <div>
-          {book.author && <>by {book.author}</>}
-          {text && (
-            <>
-              {book.author ? ' ' : ''}({text})
-            </>
-          )}
-          {count > 0 && (
-            <>
-              {' '}
-              <Link href={href} className="whitespace-nowrap">
-                {count} {count === 1 ? 'highlight' : 'highlights'} →
-              </Link>
-            </>
-          )}
-        </div>
+        <BookMeta book={book} linkHighlights className="mt-0.5" />
+        {book.review && <div className="mt-1 text-lg">{book.review}</div>}
       </div>
     </li>
   );
