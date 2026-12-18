@@ -3,6 +3,7 @@ import path from 'path';
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
 import BookCover from '../../components/BookCover';
+import BookMeta from '../../components/BookMeta';
 import Layout from '../../components/Layout';
 import { Book, books, bookSlug, highlightCount } from '../../lib/books';
 
@@ -35,13 +36,11 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
 export default function BookHighlights({ book, highlights }: Props) {
   return (
     <Layout meta={{ title: book.title }}>
-      {book.author && <p className="text-center">by {book.author}</p>}
+      <p className="text-center">
+        {book.author && <>by {book.author}</>}
+        <BookMeta book={book} className="mt-1" />
+      </p>
       <BookCover book={book} width={176} className="mx-auto my-8 shadow-lg" />
-      {book.rating != null && (
-        <p>
-          <b>How much I recommend it:</b> {book.rating}/10
-        </p>
-      )}
       {book.review && (
         <p>
           <b>Notes:</b> {book.review}

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "December 17, 2026",
+  "lastUpdated": "December 18, 2026",
   "books": [
     {
       "title": "Working",
@@ -15,6 +15,7 @@
       "title": "Medium Raw",
       "author": "Anthony Bourdain",
       "year": 2026,
+      "finished": "2026-12",
       "status": "finished",
       "rating": 7,
       "review": "Bourdain's decade follow up to his breakout bestseller. Not all of it is great but some chapters are bangers. Some of his more political hot takes are very much \"of his time\" but AB is never boring."
@@ -23,6 +24,7 @@
       "title": "The Pathless Path",
       "author": "Paul Millerd",
       "year": 2026,
+      "finished": "2026-11",
       "status": "finished",
       "rating": 5,
       "review": "half memoir, half self-help lifestyle guide, questioning the normie \"default path\" and other mindset shifts. Very much same spirit as 4-Hour Workweek. Boils down to choosing uncertainty + freedom over security + prestige. Could easily be distilled down to the length of a blog post without losing anything."
@@ -31,6 +33,7 @@
       "title": "The Algorithm",
       "author": "Jon McNeill",
       "year": 2026,
+      "finished": "2026-11",
       "status": "finished",
       "rating": 7
     },
@@ -38,6 +41,7 @@
       "title": "China's World View",
       "author": "David Daokui Li",
       "year": 2026,
+      "finished": "2026-08",
       "status": "finished",
       "rating": 6,
       "review": "Reading this book made me realize how deeply the Western philosophy of individualism is embedded in my psyche and why so many things about the way China is have always rubbed me the wrong way. Reading this helped me realize that neither school of thought is right or wrong, they're just different. (Beliefs are never \"true\", otherwise they'd be facts.)"
@@ -46,6 +50,7 @@
       "title": "You're Not Listening",
       "author": "Kate Murphy",
       "year": 2026,
+      "finished": "2026-08",
       "status": "finished",
       "rating": 9,
       "review": "in the modern world were so self-obsessed and vain that we've forgotten how to listen. Listening means willing to be vulnerable and truly connecting with other people which is actually what matters in life. By becoming interested in others we learn from their experience while showing love and care. People don't need solutions to their problems so much as they crave to be understood by others. We report being happier after talking with strangers despite initial reluctance. Relationships are built on listening through continuity over time, a long-running conversation. Improv comedy is basically an acute listening skill. Shift response vs support response: encourage the speaker to go deeper don't just shift the conversation back onto yourself. Good listeners are good questioners. Protect your hearing! Accept pauses and silences in conversation. You don't have to listen to everyone."
@@ -54,6 +59,7 @@
       "title": "Reality Is Not What It Seems",
       "author": "Carlo Rovelli",
       "year": 2026,
+      "finished": "2026-07",
       "status": "finished",
       "rating": 8,
       "review": "quantum gravity, everything is finite even spacetime, spin foam"
@@ -62,6 +68,7 @@
       "title": "What the Dog Saw",
       "author": "Malcolm Gladwell",
       "year": 2026,
+      "finished": "2026-07",
       "status": "finished",
       "rating": 6,
       "review": "quintessential Gladwell, highlights: Ron Popeil infomercials, Cesar Millan dog whisperer, and ketchup"
@@ -70,6 +77,7 @@
       "title": "The Art of War",
       "author": "Sun Tzu",
       "year": 2026,
+      "finished": "2026-04",
       "status": "finished",
       "rating": 6,
       "review": "short but dense with gold nuggets, similar to Meditations but more from an Eastern perspective with lessons that emphasize patience, knowing oneself, knowing the enemy, and choosing the right battles."
@@ -78,6 +86,7 @@
       "title": "Alice in Wonderland",
       "author": "Lewis Carroll",
       "year": 2026,
+      "finished": "2026-04",
       "status": "finished",
       "rating": 3,
       "review": "Never read this or watched the movie so I felt like I was missing out on all the references. Kind of fun to read, but definitely a book for children.",
@@ -87,6 +96,7 @@
       "title": "Useful Not True",
       "author": "Derek Sivers",
       "year": 2026,
+      "finished": "2026-04",
       "status": "finished",
       "rating": 8,
       "review": "a short book about reframing and choosing the beliefs that lead to desirable actions. No beliefs are always true or else they would be facts, not beliefs, but beliefs are useful if they lead to desirable actions based on what we value"
@@ -95,6 +105,7 @@
       "title": "Antifragile",
       "author": "Nassim Nicholas Taleb",
       "year": 2026,
+      "finished": "2026-03",
       "status": "finished",
       "rating": 10,
       "review": "Builds further upon real-world randomness by exploring the triad of fragile-robust-antifragile and how to exploit the non-linearity aka convexity of fragility. Iatrogenics, or the concept that intervention does more harm than good especially in the context of health. Should only intervene when situation is dire, otherwise let nature do its thing. Nature is an antifragile system with immeasurable opaque knowledge baked in from extreme time scale, therefore burden of proof is on humanity to show evidence of absence of harm with any attempt to supersede it e.g. trans fats, carbon emissions. Precautionary principle. Via Negativa: it is easier to ascertain what is not always true versus what is always true. Agnosticism basically. Anyway the Wikipedia page sums up the book well"
@@ -103,6 +114,7 @@
       "title": "Black Swan",
       "author": "Nassim Nicholas Taleb",
       "year": 2026,
+      "finished": "2026-02",
       "status": "finished",
       "rating": 10,
       "review": "Humans are terrible at predicting the future and worse yet we remain unaware of it despite our track record. Most of reality follows randomness based on power law distribution i.e. long tails versus Gaussian short tails. History is entertaining but finding a cause is like trying to determine the shape of an ice cube from the puddle it left after melting. Ludic fallacy is the assumption that outcomes will fall within a predictable range because we assume we know all the rules like a coin flip, ignoring the \"unknown unknowns.\"  Inductive reasoning is problematic due to sample sizes. Mandelbrot set represents infinite complexity despite simple rules, power laws, fractal randomness and self-similarity, are closer to reality than Gaussian which is based on a fixed scale where outcomes converge towards certainty due to the Law of Large Numbers. We can only be certain about disconfirmation where we only need a single outcome which invalidates assumptions. Overall I thought this was an excellent book and the subject is endlessly fascinating. It's a master lesson in self-awareness for the human species which is endowed by evolution with Platonic based thinking, i.e. reducing nature into categories and patterns which we use to model reality, but this is like confusing a map of the world with the terrain itself and exposes us to the risk of Black Swans. People criticize NNT for being too arrogant but I find it humorous, and I doubt he takes himself very seriously, and also considering at the time of publish his ideas would have been considered contrarian to the establishment and it seems he was mostly right about everything, so having a chip on his shoulder about it seems justified."
@@ -111,6 +123,7 @@
       "title": "The Origin of Species",
       "author": "Charles Darwin",
       "year": 2026,
+      "finished": "2026-02",
       "status": "finished",
       "rating": 8,
       "review": "Read only some key chapters out of desire to read original sources as recommended by Ravikant. Fascinating to read Darwin's own words explaining how Natural Selection works before DNA was even discovered."
@@ -119,6 +132,7 @@
       "title": "Tomorrow, and Tomorrow, and Tomorrow",
       "author": "Gabrielle Zevin",
       "year": 2026,
+      "finished": "2026-01",
       "status": "finished",
       "rating": 9,
       "review": "I rarely read fiction but I could hardly put this one down. Probably one of the best modern novels."
@@ -134,6 +148,7 @@
       "title": "The Miracle of Mindfulness",
       "author": "Thich Nhat Hanh",
       "year": 2025,
+      "finished": "2025-12",
       "status": "finished",
       "rating": 6,
       "review": "good bedtime read. We should always be in a state of mindfulness which means awareness about what is happening in the present moment. Meditation is a way of practicing mindfulness. The breath is how we can bring ourselves back into awareness. Washing the dishes for the sake of washing the dishes, not rushing to finish. Remaining in a state of awareness even during conversation."
@@ -142,6 +157,7 @@
       "title": "Breath",
       "author": "James Nestor",
       "year": 2025,
+      "finished": "2025-12",
       "status": "finished",
       "rating": 5,
       "review": "things everyone should know about breathing which, like the gut, is an easily overlooked cornerstone of health. Basic takeaways: always breathe through your nose, most people breathe too much. 5.5 breaths per minute at 5.5s inhale and exhale. Chewing important for opening the airways. Increasing CO2 tolerance is key for athletic performance. Some parts feel like borderline pseudoscience however, and the book has too much story and narrative that is not relevant to the content"
@@ -150,6 +166,7 @@
       "title": "The Coddling of the American Mind",
       "author": "Jonathan Haidt",
       "year": 2025,
+      "finished": "2025-12",
       "status": "finished",
       "rating": 6,
       "review": "some alternative titles could be \"Why Gen Z is so fucked up (social media)\" or \"How the political left went off the deep end\". I skimmed most of it since the ideas it proposed have been widely accepted and disseminated by other podcasters/authors like Mark Manson. The best part is the 3 great untruths which explain a lot of the social media fueled craziness that started happening in Western democracies in the mid 2010s which I definitely felt while living in SF and ultimately pushed me to be more centrist and anti-political. Also one of the reasons it was a relief to move to Southeast Asia where the mind virus hadn't taken hold."
@@ -158,6 +175,7 @@
       "title": "The Psychology of Money",
       "author": "Morgan Housel",
       "year": 2025,
+      "finished": "2025-11",
       "status": "finished",
       "rating": 4,
       "review": "an amalgamation of modern personal finance advice and human psychology. If you've read Daniel Kahneman and Ramit Sethi, you've already got the gist of how these two topics intersect. Enjoyable read but didn't learn anything new."
@@ -166,6 +184,7 @@
       "title": "Four Thousand Weeks",
       "author": "Oliver Burkeman",
       "year": 2025,
+      "finished": "2025-11",
       "status": "finished",
       "rating": 9,
       "review": "Humanity's futile relationship with time and misunderstanding of it as being a resource we have. We \"are\" time. Failure to use our time well is rooted in fear of confronting our limitations/our death. Distractions give us a way out. They are not the cause, just where we go. Nowadays distractions are readily available via technology, but urge to avoid reality is universal human nature. Commitment as a strategy to spend time on what matters. Industrial revolution changed our relationship with time. Everything serves work from which we derive all life meaning. Leisure redefined to serve the purpose of improving work productivity. Everything redefined as serving some future goal instead of living in the moment. Hobbies with no end goal are purest form of leisure because it's done for its own sake. Solving problems is life's meaning. Take the time, don't rush to a solution. Originality lies on the far side of unoriginality, stay on the bus. Having time and freedom is meaningless if not synchronized with other people. Loneliness of the digital nomad. Cosmic Insignificance Therapy. Overvaluing your existence sets the bar too high. Nothing we do matters on a cosmic scale. Nobody cares what you do with your life other than you."
@@ -174,6 +193,7 @@
       "title": "Meditations",
       "author": "Marcus Aurelius",
       "year": 2025,
+      "finished": "2025-11",
       "status": "finished",
       "rating": 6,
       "review": "The source of a lot of modern day wisdom and philosophy. Nice to read before bed."
@@ -182,6 +202,7 @@
       "title": "Snow Crash",
       "author": "Neal Stephenson",
       "year": 2025,
+      "finished": "2025-11",
       "status": "finished",
       "rating": 6,
       "review": "Fun at times, but unfulfilling at the end."
@@ -190,6 +211,7 @@
       "title": "The Almanack of Naval Ravikant",
       "author": "Eric Jorgenson",
       "year": 2025,
+      "finished": "2025-09",
       "status": "finished",
       "rating": 9,
       "review": "Ravikant is a great thinker across disciplines. I love that he recommends reading original science texts like Adam Smith, Charles Darwin."
@@ -198,6 +220,7 @@
       "title": "The Wealth Ladder",
       "author": "Nick Maggiulli",
       "year": 2025,
+      "finished": "2025-09",
       "status": "finished",
       "rating": 9,
       "review": "defines the 6 levels of wealth and how to get from one to next, why the strategy that works to climb from e.g. L3 to L4 doesn't work for getting from L4 to L5. High income jobs never get you past L4. L5, L6 requires equity in a business. Pairs well with How to Get Rich by Felix Dennis"
@@ -206,6 +229,7 @@
       "title": "Fossil Future",
       "author": "Alex Epstein",
       "year": 2025,
+      "finished": "2025-09",
       "status": "finished",
       "rating": 10,
       "review": "completely changed my mind about fossil fuels and man-made climate change by helping me realize the absurdity of the anti-impact moral framework, when we should instead be operating on the human flourishing framework. Everyone should read this book."
@@ -214,6 +238,7 @@
       "title": "The Dip",
       "author": "Seth Godin",
       "year": 2025,
+      "finished": "2025-08",
       "status": "finished",
       "rating": 9,
       "review": "excellent call to action re: quitting, when to do and when not to. Ignores question of what success means however, also I think lacks a benefit-risk analysis in terms of personal wealth i.e. rich people can afford to take more shots"
@@ -222,6 +247,7 @@
       "title": "The Road Less Traveled",
       "author": "Scott Peck",
       "year": 2025,
+      "finished": "2025-08",
       "status": "finished",
       "rating": 9,
       "review": "the first sections about self-discipline and love are brilliant, subsequent sections on religion etc. less developed and outdated"
@@ -237,6 +263,7 @@
       "title": "The Blank Slate",
       "author": "Steven Pinker",
       "year": 2025,
+      "finished": "2025-07",
       "status": "abandoned",
       "review": "not bad just no longer groundbreaking ideas as the world has already adopted this viewpoint about human nature, and Pinker's arguments are long and exhausting"
     },
@@ -251,6 +278,7 @@
       "title": "Awareness",
       "author": "Anthony De Mello",
       "year": 2025,
+      "finished": "2025-06",
       "status": "finished",
       "rating": 10
     },
@@ -279,6 +307,7 @@
       "title": "Atomic Habits",
       "author": "James Clear",
       "year": 2025,
+      "finished": "2025-06",
       "status": "finished",
       "rating": 9
     },
@@ -286,6 +315,7 @@
       "title": "You Can Negotiate Anything",
       "author": "Herb Cohen",
       "year": 2025,
+      "finished": "2025-05",
       "status": "finished",
       "rating": 4,
       "review": "too many anecdotes, kind of outdated"
@@ -294,6 +324,7 @@
       "title": "The Swerve",
       "author": "Stephen Greenblatt",
       "year": 2025,
+      "finished": "2025-04",
       "status": "finished",
       "rating": 7
     },
@@ -301,6 +332,7 @@
       "title": "How to Win Friends and Influence People",
       "author": "Dale Carnegie",
       "year": 2025,
+      "finished": "2025-04",
       "status": "finished",
       "rating": 9
     },
@@ -315,6 +347,7 @@
       "title": "How to Get Rich",
       "author": "Felix Dennis",
       "year": 2024,
+      "finished": "2024-12",
       "status": "finished",
       "rating": 10
     },
@@ -329,6 +362,7 @@
       "title": "Stumbling on Happiness",
       "author": "Daniel Gilbert",
       "year": 2024,
+      "finished": "2024-12",
       "status": "finished",
       "rating": 9
     },
@@ -336,6 +370,7 @@
       "title": "A Billion Wicked Thoughts",
       "author": "Ogi Ogas, Sai Gaddam",
       "year": 2024,
+      "finished": "2024-08",
       "status": "finished",
       "rating": 9
     },
@@ -343,6 +378,7 @@
       "title": "Your Brain on Porn",
       "author": "Gary Wilson",
       "year": 2024,
+      "finished": "2024-08",
       "status": "finished",
       "rating": 4
     },
@@ -350,6 +386,7 @@
       "title": "The Algebra of Wealth",
       "author": "Scott Galloway",
       "year": 2024,
+      "finished": "2024-07",
       "status": "finished",
       "rating": 9
     },
@@ -357,6 +394,7 @@
       "title": "Four Hour Body",
       "author": "Tim Ferriss",
       "year": 2024,
+      "finished": "2024-08",
       "status": "finished",
       "rating": 6,
       "readwiseId": 43426659
@@ -379,6 +417,7 @@
       "title": "Die With Zero",
       "author": "Bill Perkins",
       "year": 2024,
+      "finished": "2024-01",
       "status": "finished",
       "rating": 9
     },
@@ -401,12 +440,14 @@
       "title": "The 2-Hour Cocktail Party",
       "author": "Nick Gray",
       "year": 2023,
+      "finished": "2023-12",
       "status": "finished",
       "rating": 6
     },
     {
       "title": "The Carbon Almanac",
       "year": 2023,
+      "finished": "2023-10",
       "status": "finished",
       "rating": 6
     },
@@ -414,6 +455,7 @@
       "title": "The Creative Act: A Way of Being",
       "author": "Rick Rubin",
       "year": 2023,
+      "finished": "2023-08",
       "status": "finished",
       "rating": 7
     },
@@ -421,6 +463,7 @@
       "title": "The 4-Hour Workweek",
       "author": "Tim Ferriss",
       "year": 2022,
+      "finished": "2022-11",
       "status": "finished",
       "rating": 6
     },
@@ -435,6 +478,7 @@
       "title": "The Ethical Slut",
       "author": "Dossie Easton and Janet Hardy",
       "year": 2022,
+      "finished": "2022-10",
       "status": "finished",
       "rating": 7
     },
@@ -442,6 +486,7 @@
       "title": "Principles for Dealing with the Changing World Order",
       "author": "Ray Dalio",
       "year": 2022,
+      "finished": "2022-09",
       "status": "finished",
       "rating": 4
     },
@@ -449,6 +494,7 @@
       "title": "Dance of Death: The Life of John Fahey",
       "author": "Steve Lowenthal",
       "year": 2022,
+      "finished": "2022-11",
       "status": "finished",
       "rating": 7
     },
@@ -470,6 +516,7 @@
       "title": "The Bomber Mafia",
       "author": "Malcolm Gladwell",
       "year": 2021,
+      "finished": "2021-07",
       "status": "finished"
     },
     {
@@ -482,12 +529,14 @@
       "title": "The Checklist Manifesto",
       "author": "Atul Gawande",
       "year": 2021,
+      "finished": "2021-04",
       "status": "finished"
     },
     {
       "title": "Kitchen Confidential",
       "author": "Anthony Bourdain",
       "year": 2021,
+      "finished": "2021-07",
       "status": "finished"
     },
     {
@@ -540,6 +589,7 @@
       "title": "Everything Is F*cked",
       "author": "Mark Manson",
       "year": 2019,
+      "finished": "2019-11",
       "status": "finished"
     },
     {
