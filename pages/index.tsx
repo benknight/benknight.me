@@ -17,6 +17,7 @@ export async function getStaticProps() {
     'timeline',
     'favorite-albums',
     'watch',
+    'website-2001',
   ].map(slug => {
     const meta: Record<string, string> = require(`./${slug}.mdx`).meta;
     return {

@@ -1,5 +1,10 @@
 const withMDX = require('@next/mdx')({
   extension: /\.mdx?$/,
+  options: {
+    // Turbopack only takes plugins by name, with options it can serialize.
+    // Code blocks sit on a dark background in both color schemes, so one dark theme does.
+    rehypePlugins: [['@shikijs/rehype', { theme: 'github-dark' }]],
+  },
 });
 
 /** @type {import('next').NextConfig} */
