@@ -1,16 +1,57 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss' important;
+
+@plugin '@tailwindcss/typography';
+
+/* Tailwind's gray is neutral on this site. */
+@theme {
+  --color-gray-50: var(--color-neutral-50);
+  --color-gray-100: var(--color-neutral-100);
+  --color-gray-200: var(--color-neutral-200);
+  --color-gray-300: var(--color-neutral-300);
+  --color-gray-400: var(--color-neutral-400);
+  --color-gray-500: var(--color-neutral-500);
+  --color-gray-600: var(--color-neutral-600);
+  --color-gray-700: var(--color-neutral-700);
+  --color-gray-800: var(--color-neutral-800);
+  --color-gray-900: var(--color-neutral-900);
+  --color-gray-950: var(--color-neutral-950);
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+@utility link {
+  @apply text-blue-500 dark:text-blue-400 underline;
+
+  &:visited {
+    @apply text-purple-600 dark:text-purple-500;
+  }
+}
 
 @layer base {
   html {
-    @apply text-black text-opacity-75;
-    @apply dark:font-light dark:text-white dark:text-opacity-75 dark:bg-stone-900;
+    @apply text-black/75;
+    @apply dark:font-light dark:text-white/75 dark:bg-stone-900;
     font-size: 112.5%;
     line-height: 1.4;
   }
 
-  @screen lg {
+  @media (width >= theme(--breakpoint-lg)) {
     html {
       /* font-size: 150%; */
       line-height: 1.5;
@@ -26,16 +67,6 @@
   h2,
   h3 {
     text-wrap: balance;
-  }
-}
-
-@layer components {
-  .link {
-    @apply text-blue-500 dark:text-blue-400 underline;
-  }
-
-  .link:visited {
-    @apply text-purple-600 dark:text-purple-500;
   }
 }
 
