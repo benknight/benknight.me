@@ -1,5 +1,4 @@
 import Head from 'next/head';
-import Colophon from '../components/Colophon';
 
 export default function Photos() {
   return (
@@ -9,7 +8,6 @@ export default function Photos() {
         <meta name="robots" content="noindex" />
         <link rel="canonical" href="https://benknight.me/photos" />
       </Head>
-      <Colophon />
       <div className="relative w-full flex-auto p-4 flex items-center justify-center">
         <svg
           className="animate-spin mr-[0.5rem] mt-[2px] h-[1rem] w-[1rem] dark:text-white"
