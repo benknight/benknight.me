@@ -2,7 +2,7 @@
 
 @AGENTS.md
 
-Personal site: Next.js 16 (pages router, Turbopack), React 19, MDX pages in `pages/`, Tailwind 3 with the typography plugin. Vercel deploys `master`.
+Personal site: Next.js 16 (pages router, Turbopack), React 19, MDX pages in `pages/`, Tailwind 4 with the typography plugin. Vercel deploys `master`.
 
 Ben doesn't edit the code himself; agents do all of it.
 
@@ -57,3 +57,7 @@ Ben doesn't edit the code himself; agents do all of it.
 - `next dev` keeps `AGENTS.md` up to date; commit it rather than deleting it.
 - SVG imports become React components through the `@svgr/webpack` rule under `turbopack.rules` in `next.config.js`. There's no webpack config, because `next build` uses Turbopack and refuses one.
 - `next/image` only serves the qualities listed in `images.qualities`; add a value there before using a new `quality` prop.
+
+## Tailwind
+
+Tailwind 4 is configured in `style.css` (no `tailwind.config.js`). `postcss-prose-layer.js` moves the typography plugin's `prose` rules below the utilities, as Tailwind 3 did, so classes like `pl-0` or `m-0` inside an article beat prose spacing. Without it the reading list and other pages get extra gaps.
