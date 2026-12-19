@@ -106,6 +106,7 @@ main{padding:28px 0 60px}
 .lb .ctl button,.lb .vers button{background:var(--panel);border:1px solid var(--line);border-radius:6px;min-width:44px;min-height:44px;cursor:pointer;padding:0 12px}
 .lb .vers{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .lb .note{font-size:13px;color:var(--mute)}
+.lb .cl{background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
 .spec{font-family:Polaroid;font-size:clamp(34px,6vw,64px);line-height:1.1;text-align:center;color:var(--ink)}
 @media(max-width:820px){.lb{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.lb .info{border-left:0;border-top:1px solid var(--line);padding:16px;max-height:42vh}}
 </style>
@@ -149,7 +150,6 @@ let ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {}, state = {sec: 'webmast
 const src = it => PACK[it.id] || it.f;
 const LOADED = new Set();
 const ensure = sec => Promise.all([...new Set(ITEMS.filter(i => i.s === sec && typeof i.pk === 'string' && !LOADED.has(i.pk)).map(i => i.pk))].map(pk => fetch(pk + '.json').then(r => { if (!r.ok) throw new Error(pk); return r.json(); }).then(p => { Object.assign(PACK, p); LOADED.add(pk); })));
-const showSec = () => ensure(SEC[state.sec] ? state.sec : 'webmasters').then(oldSite, () => { view.innerHTML = '<p>This section couldn’t load. Reload the page to try again.</p>'; });
 try { Object.assign(state, JSON.parse(localStorage.getItem('bhg') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('bhg', JSON.stringify(state)); } catch (e) {} };
 
@@ -223,25 +223,64 @@ function show(id) {
     (it.k === 'swf' ? '<p class="note">Links inside this Flash file pointed to pages that no longer exist, so they won’t open.</p>' : '') +
     (vers.length ? '<p class="note">Other versions of this file</p><div class="vers">' + vers.map(v => '<button data-v="' + v.id + '">' + fmtDate(v.d) + '</button>').join('') + '</div>' : '') +
     (it.also.length ? '<p class="note" style="margin-top:14px">Identical copies also at:<br>' + it.also.map(esc).join('<br>') + '</p>' : '') +
+    (window.top === window ? '<p style="margin-top:16px"><button id="copylink" class="cl">Copy link</button></p>' : '') +
     '<p style="margin-top:16px"><a href="' + esc(it.wb) + '" target="_blank" rel="noopener">See it on the Wayback Machine</a></p>' +
     '<p class="note">' + (POS + 1) + ' of ' + LIST.length + '</p>';
 }
-function open(id, listKey) {
-  LIST = (LISTS[listKey] || ITEMS).map(i => i.id); POS = Math.max(0, LIST.indexOf(id));
-  lb.classList.add('open'); document.body.style.overflow = 'hidden'; show(id);
-  document.getElementById('close').focus();
+const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
+const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
+let shownSec = null, curId = null, fromPage = false, pendingList = null, startSec = 'webmasters';
+const itemHash = id => SLUG[BYID[id].s] + '-' + id;
+const go = h => { if (location.hash.slice(1) === h) route(); else location.hash = h; };
+const swap = h => location.replace(location.pathname + location.search + '#' + h);
+function parse() {
+  const h = location.hash.slice(1);
+  const m = h.match(/^(.*)-([0-9a-f]{12}|header2004)$/);
+  if (m && BYID[m[2]]) return {sec: BYID[m[2]].s, id: m[2]};
+  if (BYSLUG[h]) return {sec: BYSLUG[h]};
+  return {};
 }
-function close() { stopFlash(); lb.classList.remove('open'); document.body.style.overflow = ''; media.innerHTML = ''; }
-const step = d => { if (!LIST.length) return; POS = (POS + d + LIST.length) % LIST.length; show(LIST[POS]); };
+async function route() {
+  const r = parse();
+  const sec = r.sec || startSec;
+  if (sec !== shownSec) {
+    state.sec = sec; save();
+    try { await ensure(sec); } catch (e) { view.innerHTML = '<p>This section couldn’t load. Reload the page to try again.</p>'; return; }
+    oldSite(); shownSec = sec;
+    if (!r.id && location.hash) scrollTo({top: view.offsetTop - 16});
+  }
+  if (r.id) openItem(r.id);
+  else if (lb.classList.contains('open')) { fromPage = false; closeUI(); }
+}
+function openItem(id) {
+  const wasOpen = lb.classList.contains('open');
+  if (!wasOpen) {
+    const key = pendingList && (LISTS[pendingList] || []).some(i => i.id === id) ? pendingList : Object.keys(LISTS).find(k => LISTS[k].some(i => i.id === id));
+    LIST = (LISTS[key] || ITEMS.filter(i => i.s === BYID[id].s)).map(i => i.id);
+  } else if (!LIST.includes(id)) LIST.push(id);
+  pendingList = null;
+  POS = Math.max(0, LIST.indexOf(id));
+  lb.classList.add('open'); document.body.style.overflow = 'hidden';
+  if (curId !== id) { curId = id; show(id); }
+  if (!wasOpen) document.getElementById('close').focus();
+}
+function closeUI() { stopFlash(); lb.classList.remove('open'); document.body.style.overflow = ''; media.innerHTML = ''; curId = null; }
+function requestClose() { if (fromPage) { fromPage = false; history.back(); } else swap(SLUG[shownSec]); }
+const step = d => { if (!LIST.length) return; POS = (POS + d + LIST.length) % LIST.length; swap(itemHash(LIST[POS])); };
 document.getElementById('prev').onclick = () => step(-1);
 document.getElementById('next').onclick = () => step(1);
-document.getElementById('close').onclick = close;
-lb.addEventListener('click', e => { if (e.target.id === 'stage') close(); const v = e.target.closest('[data-v]'); if (v) { const i = LIST.indexOf(v.dataset.v); if (i >= 0) { POS = i; show(v.dataset.v); } else { LIST.push(v.dataset.v); POS = LIST.length - 1; show(v.dataset.v); } } });
-addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
-view.addEventListener('click', e => {
-  const t = e.target.closest('[data-id]'); if (t) { open(t.dataset.id, t.dataset.l); return; }
-  const s = e.target.closest('[data-sec]'); if (s) { state.sec = s.dataset.sec; save(); showSec().then(() => scrollTo({top: view.offsetTop - 16})); return; }
+document.getElementById('close').onclick = requestClose;
+lb.addEventListener('click', e => {
+  if (e.target.id === 'stage') { requestClose(); return; }
+  if (e.target.id === 'copylink') { const b = e.target; navigator.clipboard.writeText(location.href).then(() => { b.textContent = 'Link copied'; }, () => { b.textContent = 'Couldn’t copy'; }); return; }
+  const v = e.target.closest('[data-v]'); if (v) swap(itemHash(v.dataset.v));
 });
+addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') requestClose(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+view.addEventListener('click', e => {
+  const t = e.target.closest('[data-id]'); if (t) { pendingList = t.dataset.l; fromPage = true; go(itemHash(t.dataset.id)); return; }
+  const s = e.target.closest('[data-sec]'); if (s) { go(SLUG[s.dataset.sec]); return; }
+});
+addEventListener('hashchange', route);
 
 Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }))).then(([data, ...packs]) => {
   packs.forEach(p => Object.assign(PACK, p));
@@ -249,7 +288,8 @@ Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => 
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
   const yrs = [...new Set(ITEMS.filter(i => !i.late).map(i => i.y))].sort();
   document.getElementById('stats').innerHTML = '<div><b>' + imgs + '</b><span>images</span></div><div><b>' + fl + '</b><span>Flash movies</span></div><div><b>' + yrs[0] + '–' + yrs[yrs.length - 1].slice(2) + '</b><span>years</span></div>';
-  showSec();
+  startSec = SEC[state.sec] ? state.sec : 'webmasters';
+  route();
 }).catch(() => { view.innerHTML = '<p>The gallery data couldn’t load. Reload the page to try again.</p>'; });
 }
 </script>
