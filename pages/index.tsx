@@ -27,6 +27,13 @@ export async function getStaticProps() {
       title: meta.title,
     };
   });
+  // A static page in public/brokenh, outside the MDX posts.
+  posts.push({
+    id: 'brokenh',
+    href: '/brokenh',
+    date: 'December 19, 2026',
+    title: 'Broken Home, our Papa Roach fan site',
+  });
   return {
     props: {
       posts: posts.sort((a, b) => {
@@ -52,16 +59,29 @@ export default function Posts({ posts }: InferGetStaticPropsType<typeof getStati
       <div className="px-3 py-6 max-w-xl m-auto prose dark:prose-invert">
         {posts.map(post => (
           <div className="mb-4" key={post.id}>
-            <Link
-              href={`/${post.slug}`}
-              className="block p-4 group no-underline text-center text-black/60 dark:text-white/60">
-              <h3 className="inline m-0 underline underline-offset-2 text-xl text-inherit">
-                <b>{post.title}</b>
-              </h3>
-              <small className="block font-light no-underline">
-                {post.date && moment(post.date).format('LL')}
-              </small>
-            </Link>
+            {post.href ? (
+              <a
+                href={post.href}
+                className="block p-4 group no-underline text-center text-black/60 dark:text-white/60">
+                <h3 className="inline m-0 underline underline-offset-2 text-xl text-inherit">
+                  <b>{post.title}</b>
+                </h3>
+                <small className="block font-light no-underline">
+                  {post.date && moment(post.date).format('LL')}
+                </small>
+              </a>
+            ) : (
+              <Link
+                href={`/${post.slug}`}
+                className="block p-4 group no-underline text-center text-black/60 dark:text-white/60">
+                <h3 className="inline m-0 underline underline-offset-2 text-xl text-inherit">
+                  <b>{post.title}</b>
+                </h3>
+                <small className="block font-light no-underline">
+                  {post.date && moment(post.date).format('LL')}
+                </small>
+              </Link>
+            )}
           </div>
         ))}
       </div>
