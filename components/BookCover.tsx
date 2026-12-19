@@ -12,7 +12,7 @@ interface Props {
 // blank of the same size, so the list stays aligned.
 export default function BookCover({ book, width, className = '' }: Props) {
   const cover = bookCover(book);
-  const shape = `m-0 rounded-xs ring-1 ring-black/10 dark:ring-white/10 ${className}`;
+  const shape = `m-0 rounded-sm ring-1 ring-black/10 dark:ring-white/10 ${className}`;
   if (!cover) {
     return (
       <span
