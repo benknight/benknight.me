@@ -137,16 +137,19 @@ const SECTIONS = [
   ['flash', 'Flash', 'The site’s Flash frames, menus and banners. Browsers stopped playing Flash in 2020, so these run here through Ruffle. Click one to play it.'],
   ['design', 'Site design', 'Logos, banners, headers, section titles and navigation buttons.'],
   ['affiliates', 'Affiliates', 'Link buttons and banners traded with other band fan sites.'],
-  ['forum', 'Forum', 'Headers from the site’s message boards, and members’ avatars.']
+  ['forum', 'Forum', 'Headers from the site’s message boards, and members’ avatars from the phpBB2 forum and the later phpBB3 one.']
 ];
 const SEC = Object.fromEntries(SECTIONS.map(s => [s[0], s]));
-const SUBORDER = ['Ben', 'Mayder', 'The band', 'Jacoby Shaddix', 'Jerry Horton', 'Tobin Esperance', 'Dave Buckner', 'Ozzfest 2001', 'Las Vegas, Aug 17 2002', 'Helsinki, Oct 6 2002'];
+const SUBORDER = ['Ben', 'Mayder', 'The band', 'Jacoby Shaddix', 'Jerry Horton', 'Tobin Esperance', 'Dave Buckner', 'Ozzfest 2001', 'Las Vegas, Aug 17 2002', 'Helsinki, Oct 6 2002', 'Board headers', 'phpBB2 forum avatars', 'phpBB3 forum avatars'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const fmtDate = d => { const [y, m, dd] = d.split('-'); return +dd + ' ' + MONTHS[+m - 1] + ' ' + y; };
 const view = document.getElementById('view');
 let ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {}, state = {sec: 'webmasters'};
 const src = it => PACK[it.id] || it.f;
+const LOADED = new Set();
+const ensure = sec => Promise.all([...new Set(ITEMS.filter(i => i.s === sec && typeof i.pk === 'string' && !LOADED.has(i.pk)).map(i => i.pk))].map(pk => fetch(pk + '.json').then(r => { if (!r.ok) throw new Error(pk); return r.json(); }).then(p => { Object.assign(PACK, p); LOADED.add(pk); })));
+const showSec = () => ensure(SEC[state.sec] ? state.sec : 'webmasters').then(oldSite, () => { view.innerHTML = '<p>This section couldn’t load. Reload the page to try again.</p>'; });
 try { Object.assign(state, JSON.parse(localStorage.getItem('bhg') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('bhg', JSON.stringify(state)); } catch (e) {} };
 
@@ -237,16 +240,16 @@ lb.addEventListener('click', e => { if (e.target.id === 'stage') close(); const 
 addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
 view.addEventListener('click', e => {
   const t = e.target.closest('[data-id]'); if (t) { open(t.dataset.id, t.dataset.l); return; }
-  const s = e.target.closest('[data-sec]'); if (s) { state.sec = s.dataset.sec; save(); oldSite(); scrollTo({top: view.offsetTop - 16}); return; }
+  const s = e.target.closest('[data-sec]'); if (s) { state.sec = s.dataset.sec; save(); showSec().then(() => scrollTo({top: view.offsetTop - 16})); return; }
 });
 
 Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }))).then(([data, ...packs]) => {
   packs.forEach(p => Object.assign(PACK, p));
   ITEMS = data; BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
-  const yrs = [...new Set(ITEMS.map(i => i.y))].sort();
+  const yrs = [...new Set(ITEMS.filter(i => !i.late).map(i => i.y))].sort();
   document.getElementById('stats').innerHTML = '<div><b>' + imgs + '</b><span>images</span></div><div><b>' + fl + '</b><span>Flash movies</span></div><div><b>' + yrs[0] + '–' + yrs[yrs.length - 1].slice(2) + '</b><span>years</span></div>';
-  oldSite();
+  showSec();
 }).catch(() => { view.innerHTML = '<p>The gallery data couldn’t load. Reload the page to try again.</p>'; });
 }
 </script>
