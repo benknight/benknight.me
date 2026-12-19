@@ -20,7 +20,7 @@ export default function OldIndexPage() {
         <meta name="theme-color" content="#000" />
         <link rel="canonical" href="https://benknight.me/old" />
       </Head>
-      <div className="fixed inset-0 flex flex-col items-center justify-center font-medium landscape:font-light text-white antialiased text-opacity-40">
+      <div className="fixed inset-0 flex flex-col items-center justify-center font-medium landscape:font-light text-white/40 antialiased">
         <div className="absolute top-0 left-0 w-full h-full">
           <Image
             alt=""
@@ -47,14 +47,14 @@ export default function OldIndexPage() {
             <li className="mb-3" key={link.href}>
               <Link
                 href={link.href}
-                className="block hover:text-white hover:text-opacity-60 ease p-2"
+                className="block hover:text-white/60 ease p-2"
                 rel="author">
                 {link.text}
               </Link>
             </li>
           ))}
           <li className="mt-8" title="It's a knight, get it?">
-            <KnightIcon className="relative left-[-0.25rem] fill-current block w-4 h-4 mx-auto hover:text-white hover:text-opacity-60 transition-colors duration-500 ease" />
+            <KnightIcon className="relative -left-1 fill-current block w-4 h-4 mx-auto hover:text-white/60 transition-colors duration-500 ease" />
           </li>
         </ul>
       </div>
