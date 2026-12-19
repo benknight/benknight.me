@@ -11,7 +11,6 @@ export async function getStaticProps() {
     'airbnb-tips',
     'bias',
     'maine',
-    'now',
     'saigon-roads',
     'sapiens',
     'timeline',
