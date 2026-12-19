@@ -4,6 +4,23 @@
 
 Personal site: Next.js 16 (pages router, Turbopack), React 19, MDX pages in `pages/`, Tailwind 3 with the typography plugin. Vercel deploys `master`.
 
+Ben doesn't edit the code himself; agents do all of it.
+
+## Shipping changes
+
+- Small edits (copy, posts, reading list, assets) go straight to `master` and push; Vercel deploys it. No branch or PR unless Ben asks for one or the change is large or risky.
+- Before pushing a code change, run `npm run build`; it is the only check (no tests, no lint). Content-only edits don't need it.
+- Format with `npx prettier --write <files>` (config in `.prettierrc.json`). Only format the files you touched.
+
+## Where things live
+
+- `pages/*.mdx`: posts and pages, one file per URL (`pages/maine.mdx` is `/maine`). Each exports `meta` (`title`, plus `postDate` or `lastUpdated` as "December 18, 2026") and ends with `export default ({ children }) => <Layout meta={meta}>{children}</Layout>;`. Copy an existing post such as `pages/bias.mdx`.
+- `pages/index.tsx`: the home page. Its post list is a hand-kept array of slugs in `getStaticProps`, sorted by date. A new post only shows on the home page once its slug is added there; leave a page out to keep it unlisted (`now`, `projects`, `resume`, `stuff`, `photos` and `old` are).
+- `components/`: `Layout` (title and date header for MDX pages), `Colophon` (the bio bar at the top of every page), and the reading list components.
+- `public/`: images and static files, served from the site root. `public/brokenh/` is a self-contained static gallery served at `/brokenh` (rewrite in `next.config.js`) and listed on the home page by hand in `pages/index.tsx`.
+- `data/`, `lib/books.ts`, `scripts/`: the reading list, covers and Readwise highlights (below).
+- `pages/api/update-location.ts`: a live endpoint that logs Ben's location to Airtable (`AIRTABLE_KEY`, `GOOGLE_KEY`, `PREVIEW_SECRET` in Vercel). Keep it even though nothing in the site calls it.
+
 ## Reading list
 
 `/reading` renders from `data/books.json`. Ben has Claude add and edit entries there directly; don't write entries into `pages/reading.mdx`.

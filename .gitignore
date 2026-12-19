@@ -65,3 +65,8 @@ yarn-error.log
 
 # Next
 .next
+# TypeScript
+*.tsbuildinfo
+
+# Vercel
+.vercel
