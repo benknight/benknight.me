@@ -14,6 +14,10 @@ const nextConfig = {
     defaultLocale: 'en',
   },
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
+  // The brokenh gallery is a static page in public/brokenh; it sets <base href="/brokenh/"> for its files.
+  async rewrites() {
+    return [{ source: '/brokenh', destination: '/brokenh/index.html' }];
+  },
   images: {
     // pages/old.tsx asks for quality 90; Next 16 only serves qualities listed here.
     qualities: [75, 90],
