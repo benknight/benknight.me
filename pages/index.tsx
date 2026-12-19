@@ -32,7 +32,7 @@ export async function getStaticProps() {
     id: 'brokenh',
     href: '/brokenh',
     date: 'December 19, 2026',
-    title: 'Broken Home, our Papa Roach fan site',
+    title: 'That time I ran a Papa Roach fan website when I was 13',
   });
   return {
     props: {
