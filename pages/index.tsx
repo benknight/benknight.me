@@ -26,12 +26,19 @@ export async function getStaticProps() {
       title: meta.title,
     };
   });
-  // A static page in public/brokenh, outside the MDX posts.
+  // Links outside the MDX posts: a static page in public/brokenh.
   posts.push({
     id: 'brokenh',
     href: '/brokenh',
     date: 'December 19, 2026',
     title: 'That time I ran a Papa Roach fan website when I was 13',
+  });
+  // An app hosted separately on a subdomain.
+  posts.push({
+    id: 'proteindelivery',
+    href: 'https://proteindelivery.benknight.me',
+    date: 'December 16, 2026',
+    title: 'High-protein Grab meals in Saigon',
   });
   return {
     props: {
