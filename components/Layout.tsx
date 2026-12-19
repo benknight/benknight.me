@@ -1,5 +1,4 @@
 import React from 'react';
-import Colophon from './Colophon';
 import Head from 'next/head';
 import moment from 'moment';
 
@@ -23,7 +22,6 @@ export default function Layout({
       <Head>
         <title>{meta.title}</title>
       </Head>
-      <Colophon />
       <article
         className={`${proseClassName} prose-stone prose-h1:mb-0 prose-hr:my-8 dark:prose-invert py-12 px-3 lg:px-0 mx-auto max-w-2xl`}>
         {showTitle && (

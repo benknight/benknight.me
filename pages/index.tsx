@@ -3,7 +3,6 @@ import { InferGetStaticPropsType } from 'next';
 import Link from 'next/link';
 import React from 'react';
 import Head from 'next/head';
-import Colophon from '../components/Colophon';
 
 export async function getStaticProps() {
   const posts: Post[] = [
@@ -61,7 +60,6 @@ export default function Posts({ posts }: InferGetStaticPropsType<typeof getStati
         <title>benknight.me</title>
         <link rel="canonical" href="https://benknight.me/" />
       </Head>
-      <Colophon />
       <div className="px-3 py-6 max-w-xl m-auto prose dark:prose-invert">
         {posts.map(post => (
           <div className="mb-4" key={post.id}>
