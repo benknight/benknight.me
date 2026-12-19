@@ -10,7 +10,7 @@ export default function Photos() {
       </Head>
       <div className="relative w-full flex-auto p-4 flex items-center justify-center">
         <svg
-          className="animate-spin mr-[0.5rem] mt-[2px] h-[1rem] w-[1rem] dark:text-white"
+          className="animate-spin mr-2 mt-[2px] h-4 w-4 dark:text-white"
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
           viewBox="0 0 24 24">
