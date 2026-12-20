@@ -147,11 +147,10 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const fmtDate = d => { const [y, m, dd] = d.split('-'); return +dd + ' ' + MONTHS[+m - 1] + ' ' + y; };
 const view = document.getElementById('view');
 let ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {}, state = {sec: 'webmasters'};
+try { localStorage.removeItem('bhg'); } catch (e) {}
 const src = it => PACK[it.id] || it.f;
 const LOADED = new Set();
 const ensure = sec => Promise.all([...new Set(ITEMS.filter(i => i.s === sec && typeof i.pk === 'string' && !LOADED.has(i.pk)).map(i => i.pk))].map(pk => fetch(pk + '.json').then(r => { if (!r.ok) throw new Error(pk); return r.json(); }).then(p => { Object.assign(PACK, p); LOADED.add(pk); })));
-try { Object.assign(state, JSON.parse(localStorage.getItem('bhg') || '{}')); } catch (e) {}
-const save = () => { try { localStorage.setItem('bhg', JSON.stringify(state)); } catch (e) {} };
 
 const tile = (it, listKey) => {
   const cap = '<span class="cap"><b>' + esc(it.n) + '</b> · ' + it.y + '</span>';
@@ -229,7 +228,7 @@ function show(id) {
 }
 const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
-let shownSec = null, curId = null, fromPage = false, pendingList = null, startSec = 'webmasters';
+let shownSec = null, curId = null, fromPage = false, pendingList = null;
 const itemHash = id => SLUG[BYID[id].s] + '-' + id;
 const go = h => { if (location.hash.slice(1) === h) route(); else location.hash = h; };
 const swap = h => location.replace(location.pathname + location.search + '#' + h);
@@ -242,9 +241,9 @@ function parse() {
 }
 async function route() {
   const r = parse();
-  const sec = r.sec || startSec;
+  const sec = r.sec || 'webmasters';
   if (sec !== shownSec) {
-    state.sec = sec; save();
+    state.sec = sec;
     try { await ensure(sec); } catch (e) { view.innerHTML = '<p>This section couldn’t load. Reload the page to try again.</p>'; return; }
     oldSite(); shownSec = sec;
     if (!r.id && location.hash) scrollTo({top: view.offsetTop - 16});
@@ -288,7 +287,6 @@ Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => 
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
   const yrs = [...new Set(ITEMS.filter(i => !i.late).map(i => i.y))].sort();
   document.getElementById('stats').innerHTML = '<div><b>' + imgs + '</b><span>images</span></div><div><b>' + fl + '</b><span>Flash movies</span></div><div><b>' + yrs[0] + '–' + yrs[yrs.length - 1].slice(2) + '</b><span>years</span></div>';
-  startSec = SEC[state.sec] ? state.sec : 'webmasters';
   route();
 }).catch(() => { view.innerHTML = '<p>The gallery data couldn’t load. Reload the page to try again.</p>'; });
 }
