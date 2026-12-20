@@ -15,8 +15,12 @@ const nextConfig = {
   },
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
   // The brokenh gallery is a static page in public/brokenh; it sets <base href="/brokenh/"> for its files.
+  // The guest guide in public/home-guide is built from a doc export by scripts/home-guide.mjs.
   async rewrites() {
-    return [{ source: '/brokenh', destination: '/brokenh/index.html' }];
+    return [
+      { source: '/brokenh', destination: '/brokenh/index.html' },
+      { source: '/home-guide', destination: '/home-guide/index.html' },
+    ];
   },
   images: {
     // pages/old.tsx asks for quality 90; Next 16 only serves qualities listed here.

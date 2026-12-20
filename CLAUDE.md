@@ -18,6 +18,7 @@ Ben doesn't edit the code himself; agents do all of it.
 - `pages/index.tsx`: the home page. Its post list is a hand-kept array of slugs in `getStaticProps`, sorted by date. A new post only shows on the home page once its slug is added there; leave a page out to keep it unlisted (`now`, `projects`, `resume`, `stuff`, `photos` and `old` are).
 - `components/`: `Layout` (title and date header for MDX pages), `Colophon` (the bio bar that used to top every page; removed from all pages in December 2026 but kept so it can be put back), and the reading list components.
 - `public/`: images and static files, served from the site root. `public/brokenh/` is a self-contained static gallery served at `/brokenh` (rewrite in `next.config.js`) and listed on the home page by hand in `pages/index.tsx`.
+- `public/home-guide/`: the HomeExchange guest guide at `/home-guide` (unlisted, noindex). Ben's Claude Doc "Welcome to our home: guest guide" is the source; don't edit the HTML by hand. To update it, export the doc as Word (.docx) and run `npm run home-guide -- <file.docx>`, which rewrites the folder (photos resized, metadata stripped, the "delete before sharing" section dropped). Commit the whole folder.
 - `data/`, `lib/books.ts`, `scripts/`: the reading list, covers and Readwise highlights (below).
 - `pages/api/update-location.ts`: a live endpoint that logs Ben's location to Airtable (`AIRTABLE_KEY`, `GOOGLE_KEY`, `PREVIEW_SECRET` in Vercel). Keep it even though nothing in the site calls it.
 
