@@ -78,6 +78,10 @@ main{padding:28px 0 60px}
 .strip .tile{background:none;border:1px dashed transparent;padding:3px}
 .strip .tile:hover{border-color:#555}
 .strip img{image-rendering:auto}
+.layout{margin:0 0 36px}
+.layout h3{font-family:Archivo,system-ui,sans-serif;font-weight:600;font-size:18px;line-height:1.3;margin:0 0 10px}
+.layout img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.layout figcaption{font-size:14px;color:var(--mute);margin-top:8px;max-width:46em}
 .sub{font-family:Archivo,system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--acc2);margin:18px 0 8px}
 </style>
 <main><div class="wrap" id="view"><p class="mute">Loading the archive…</p></div></main>
@@ -120,7 +124,7 @@ main{padding:28px 0 60px}
 </div>
 
 <footer class="wrap" style="padding:0 20px 40px;font-size:13px;color:var(--mute)">
-  Every file here was recovered from the Internet Archive’s <a href="https://web.archive.org">Wayback Machine</a>. Dates show when it first saved each one, which can be later than when it went up on the site. Identical copies saved under several addresses appear once, and forum interface graphics such as buttons, smilies and icons are left out. Flash plays through <a href="https://ruffle.rs">Ruffle</a>.
+  Apart from the rebuilt layouts, every file here was recovered from the Internet Archive’s <a href="https://web.archive.org">Wayback Machine</a>. Dates show when it first saved each one, which can be later than when it went up on the site. Identical copies saved under several addresses appear once, and forum interface graphics such as buttons, smilies and icons are left out. Flash plays through <a href="https://ruffle.rs">Ruffle</a>.
 </footer>
 
 <script>
@@ -135,10 +139,16 @@ const SECTIONS = [
   ['lyrics', 'Lyrics art', 'Artwork from the site’s lyrics pages.'],
   ['gear', 'Gear', 'The band’s guitars, drums and stage setups, plus a guitar-strings contest.'],
   ['downloads', 'Downloads', 'Winamp skins, desktop wallpapers and the site’s Polaroid font, all once offered for download.'],
+  ['layouts', 'Layouts', 'Three of the site’s designs, rebuilt in 2026 from the images and Flash files that survived. The graphics are the originals. Their arrangement is partly guesswork, and the news posts and polls are made-up examples, not what the site said at the time.'],
   ['flash', 'Flash', 'The site’s Flash frames, menus and banners. Browsers stopped playing Flash in 2020, so these run here through Ruffle. Click one to play it.'],
   ['design', 'Site design', 'Logos, banners, headers, section titles and navigation buttons.'],
   ['affiliates', 'Affiliates', 'Link buttons and banners traded with other band fan sites.'],
   ['forum', 'Forum', 'Headers from the site’s message boards, and members’ avatars from the phpBB2 forum and the later phpBB3 one.']
+];
+const LAYOUTS = [
+  {y: '2000', w: 1860, h: 1442, t: 'October 2000, brokenh.net', d: 'The logo, Flash menu, pinned roach and side strip are original. How they sat together is a guess.'},
+  {y: '2001', w: 1860, h: 1250, t: 'Mid 2001, brokenh.com', d: 'The Flash header, title bars and two of the menu headings are original. The columns and colors below the header are partly guessed.'},
+  {y: '2002', w: 1860, h: 1470, t: 'Late 2001 to 2002, brokenh.com', d: 'The closest match, because the header, menu and title images fit together to the pixel. The backdrop, side boxes and order of the menu groups are guesses.'}
 ];
 const SEC = Object.fromEntries(SECTIONS.map(s => [s[0], s]));
 const SUBORDER = ['Ben', 'Mayder', 'The band', 'Jacoby Shaddix', 'Jerry Horton', 'Tobin Esperance', 'Dave Buckner', 'Ozzfest 2001', 'Las Vegas, Aug 17 2002', 'Helsinki, Oct 6 2002', 'Board headers', 'phpBB2 forum avatars', 'phpBB3 forum avatars'];
@@ -174,9 +184,10 @@ function oldSite() {
   const items = ITEMS.filter(i => i.s === sec).sort((a, b) => a.p.localeCompare(b.p) || a.d.localeCompare(b.d));
   const subs = [...new Set(items.map(i => i.sub))].sort((a, b) => (SUBORDER.indexOf(a) + 1 || 99) - (SUBORDER.indexOf(b) + 1 || 99));
   let body = '';
-  if (subs.length > 1) subs.forEach(s => { body += '<h3 class="sub" style="font-family:Polaroid;font-size:28px;color:var(--ink)">' + esc(s || 'Other') + '</h3>' + block(items.filter(i => i.sub === s), 'os-' + sec + '-' + s); });
+  if (sec === 'layouts') body = LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '.jpg" target="_blank" rel="noopener"><img src="layouts/' + l.y + '.jpg" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
+  else if (subs.length > 1) subs.forEach(s => { body += '<h3 class="sub" style="font-family:Polaroid;font-size:28px;color:var(--ink)">' + esc(s || 'Other') + '</h3>' + block(items.filter(i => i.sub === s), 'os-' + sec + '-' + s); });
   else body = block(items, 'os-' + sec);
-  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '" aria-current="' + (s[0] === sec) + '"><span>' + esc(s[1]) + '</span><span class="mute">' + ITEMS.filter(i => i.s === s[0]).length + '</span></button>').join('') +
+  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '" aria-current="' + (s[0] === sec) + '"><span>' + esc(s[1]) + '</span><span class="mute">' + (s[0] === 'layouts' ? LAYOUTS : ITEMS.filter(i => i.s === s[0])).length + '</span></button>').join('') +
     '</nav><section class="sec"><h2>' + esc(SEC[sec][1]) + '</h2><p class="lead">' + esc(SEC[sec][2]) + '</p>' + body + '</section></div>';
 }
 
@@ -226,7 +237,7 @@ function show(id) {
     '<p style="margin-top:16px"><a href="' + esc(it.wb) + '" target="_blank" rel="noopener">See it on the Wayback Machine</a></p>' +
     '<p class="note">' + (POS + 1) + ' of ' + LIST.length + '</p>';
 }
-const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
+const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
 let shownSec = null, curId = null, fromPage = false, pendingList = null;
 const itemHash = id => SLUG[BYID[id].s] + '-' + id;
