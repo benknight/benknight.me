@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broken Home news archive, 2000–2006</title>
+<base href="/brokenh/">
+<meta name="description" content="The old news posts and site updates from Broken Home, a Papa Roach fan site, 2000 to 2006, word for word.">
+<meta property="og:title" content="Broken Home news archive, 2000–2006">
+<meta property="og:description" content="The old news posts and site updates from Broken Home, a Papa Roach fan site, 2000 to 2006, word for word.">
+<meta property="og:image" content="https://benknight.me/brokenh/i/686.png">
+<link rel="canonical" href="https://benknight.me/brokenh/news">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Polaroid;src:url(font/polaroid.ttf) format("truetype");font-display:swap}
+:root{color-scheme:dark;--bg:#0b0b0b;--panel:#161616;--line:#2c2c2c;--ink:#ececec;--mute:#9b9b9b;--acc:#e5869a;--acc2:#b8b8b8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Polaroid,Archivo,sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:var(--acc)}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mute{color:var(--mute)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:16px 0 20px}
+header h1{font-size:clamp(40px,7vw,72px);margin:20px 0 10px}
+header p{margin:0;max-width:46em;color:var(--acc2)}
+.back{font-size:14px;color:var(--mute);text-decoration:none}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar input,.bar select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;height:44px;padding:0 12px}
+.bar input{flex:1 1 200px;max-width:320px}
+.years{display:flex;gap:2px;overflow-x:auto}
+.years a{color:var(--mute);text-decoration:none;padding:10px 8px}
+.years a:hover{color:var(--ink)}
+#count{margin:20px 0 0;font-size:14px;color:var(--mute)}
+main{padding-bottom:60px}
+.year{scroll-margin-top:84px}
+@media(max-width:600px){.year{scroll-margin-top:128px}.bar input{flex-basis:130px}}
+</style>
+<link rel="stylesheet" href="news.css">
+</head>
+<body>
+<header class="wrap">
+  <a class="back" href="/brokenh#news">&#8592; Broken Home</a>
+  <h1>News archive</h1>
+  <p>News posts and site updates from Broken Home, recovered from pages the Wayback Machine saved. They’re word for word, typos included, but the original links and email addresses are left out, so “click here” goes nowhere. Undated posts sit at the month they were first saved, and nothing turned up between November 2002 and May 2004.</p>
+</header>
+<div class="bar"><div class="wrap">
+  <input id="q" type="search" placeholder="Search posts" aria-label="Search posts">
+  <select id="kind" aria-label="Show"><option value="">All posts</option><option value="news">Papa Roach news</option><option value="site">Site updates</option></select>
+  <nav class="years" id="years" aria-label="Years"></nav>
+</div></div>
+<main class="wrap"><p id="count" role="status">Loading the archive…</p><div id="posts"></div></main>
+
+<script src="news.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+News.load().then(all => {
+  const draw = () => {
+    const q = $('q').value.trim().toLowerCase(), k = $('kind').value;
+    const posts = all.filter(p => (!k || p.k === k) && (!q || (p.t + '\n' + p.b + '\n' + (p.by || '')).toLowerCase().includes(q)));
+    $('count').textContent = posts.length === 1 ? '1 post' : posts.length ? posts.length + ' posts, oldest first' : 'No posts match.';
+    $('posts').innerHTML = News.html(posts);
+    // The page has a <base>, so year links need the full path.
+    $('years').innerHTML = News.byYear(posts).map(([y]) => '<a href="' + location.pathname + '#y' + y + '">' + y + '</a>').join('');
+  };
+  $('q').oninput = $('kind').onchange = draw;
+  draw();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}).catch(() => { $('count').textContent = 'The posts couldn’t load. Reload the page to try again.'; });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+/* Old news posts, shared by the gallery's News section and the full archive at /brokenh/news. */
+.year{font-size:28px;margin:28px 0 4px}
+.post{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.post .when{font-size:13px;line-height:1.45;color:var(--mute);padding-top:3px}
+.post h4{font-weight:600;font-size:17px;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere}
+.post .body{margin:0;max-width:44em;white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:600px){.post{grid-template-columns:1fr}.post .when{padding-top:0}.post .when br{display:none}.post .when span::before{content:" · "}}

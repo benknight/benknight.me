@@ -19,6 +19,7 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: '/brokenh', destination: '/brokenh/index.html' },
+      { source: '/brokenh/news', destination: '/brokenh/news.html' },
       { source: '/home-guide', destination: '/home-guide/index.html' },
     ];
   },
