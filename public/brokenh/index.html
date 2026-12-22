@@ -141,7 +141,6 @@ const SECTIONS = [
   ['gear', 'Gear', 'The band’s guitars, drums and stage setups, plus a guitar-strings contest.'],
   ['downloads', 'Downloads', 'Winamp skins, desktop wallpapers and the site’s Polaroid font, all once offered for download.'],
   ['flash', 'Flash', 'The site’s Flash frames, menus and banners. Browsers stopped playing Flash in 2020, so these run here through Ruffle. Click one to play it.'],
-  ['design', 'Site design', 'Logos, banners, headers, section titles and navigation buttons.'],
   ['affiliates', 'Affiliates', 'Link buttons and banners traded with other band fan sites.'],
   ['forum', 'Forum', 'Headers from the site’s message boards, and members’ avatars from the phpBB2 forum and the later phpBB3 one.']
 ];
@@ -247,7 +246,7 @@ function show(id) {
     '<p style="margin-top:16px"><a href="' + esc(it.wb) + '" target="_blank" rel="noopener">See it on the Wayback Machine</a></p>' +
     '<p class="note">' + (POS + 1) + ' of ' + LIST.length + '</p>';
 }
-const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
+const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', flash: 'flash', affiliates: 'affiliates', forum: 'forum'};
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
 let activeSec = null, curId = null, fromPage = false, pendingList = null;
 const itemHash = id => SLUG[BYID[id].s] + '-' + id;
@@ -257,6 +256,7 @@ function parse() {
   const h = location.hash.slice(1);
   const m = h.match(/^(.*)-([0-9a-f]{12}|header2004)$/);
   if (m && BYID[m[2]]) return {sec: BYID[m[2]].s, id: m[2]};
+  if (h.startsWith('site-design')) return {sec: 'layouts'}; // Links to a section that is now part of Layouts.
   if (BYSLUG[h]) return {sec: BYSLUG[h]};
   return {};
 }
@@ -327,7 +327,8 @@ addEventListener('hashchange', route);
 
 Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }))).then(([data, ...packs]) => {
   packs.forEach(p => Object.assign(PACK, p));
-  ITEMS = data; BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
+  ITEMS = data.filter(i => SEC[i.s]); // data.json also holds the site design graphics that the layouts are built from.
+  BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
   const yrs = [...new Set(ITEMS.filter(i => !i.late).map(i => i.y))].sort();
   document.getElementById('stats').innerHTML = '<div><b>' + imgs + '</b><span>images</span></div><div><b>' + fl + '</b><span>Flash movies</span></div><div><b>' + yrs[0] + '–' + yrs[yrs.length - 1].slice(2) + '</b><span>years</span></div>';
