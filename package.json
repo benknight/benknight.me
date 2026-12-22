@@ -7,7 +7,8 @@
     "start": "next start",
     "sync:highlights": "node --env-file-if-exists=.env scripts/sync-highlights.mjs",
     "sync:covers": "node --env-file-if-exists=.env scripts/sync-covers.mjs",
-    "home-guide": "node scripts/home-guide.mjs"
+    "home-guide": "node scripts/home-guide.mjs",
+    "brokenh:images": "node scripts/brokenh-images.mjs"
   },
   "dependencies": {
     "@google/maps": "^1.1.3",

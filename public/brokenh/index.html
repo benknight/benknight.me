@@ -166,6 +166,7 @@ try { localStorage.removeItem('bhg'); } catch (e) {}
 history.scrollRestoration = 'manual'; // A refresh of /brokenh starts at the top.
 const BLANK = it => "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="' + it.w + '" height="' + it.ht + '"/>');
 const src = it => PACK[it.id] || (typeof it.pk === 'string' ? BLANK(it) : it.f);
+const thumb = it => it.t || src(it); // Grids show the light version; the viewer shows the original.
 const LOADED = new Set();
 const ensure = sec => Promise.all([...new Set(ITEMS.filter(i => i.s === sec && typeof i.pk === 'string' && !LOADED.has(i.pk)).map(i => i.pk))].map(pk => fetch(pk + '.json').then(r => { if (!r.ok) throw new Error(pk); return r.json(); }).then(p => { Object.assign(PACK, p); LOADED.add(pk); })));
 
@@ -173,9 +174,9 @@ const tile = (it, listKey) => {
   const cap = '<span class="cap"><b>' + esc(it.n) + '</b> · ' + it.y + '</span>';
   if (it.k === 'swf') return '<button class="tile swf" data-id="' + it.id + '" data-l="' + listKey + '"><span class="pic">' + (it.th ? '<img src="' + it.th + '" alt="' + esc(it.n) + ' preview" loading="lazy" decoding="async">' : '<span>Flash<small>' + esc(it.w) + ' × ' + esc(it.ht) + '</small></span>') + '<span class="badge">&#9654; Play</span></span>' + cap + '</button>';
   if (it.k === 'font') return '<button class="tile" data-id="' + it.id + '" data-l="' + listKey + '"><span class="pic"><span class="spec" style="font-size:34px">Polaroid</span></span>' + cap + '</button>';
-  return '<button class="tile" data-id="' + it.id + '" data-l="' + listKey + '"><span class="pic"><img src="' + src(it) + '" alt="' + esc(it.n) + '" loading="lazy" decoding="async"' + (it.w ? ' width="' + it.w + '" height="' + it.ht + '"' : '') + '></span>' + cap + '</button>';
+  return '<button class="tile" data-id="' + it.id + '" data-l="' + listKey + '"><span class="pic"><img src="' + thumb(it) + '" alt="' + esc(it.n) + '" loading="lazy" decoding="async"' + (it.w ? ' width="' + it.w + '" height="' + it.ht + '"' : '') + '></span>' + cap + '</button>';
 };
-const small = (it, listKey) => '<button class="tile" data-id="' + it.id + '" data-l="' + listKey + '" title="' + esc(it.n + ' · ' + it.y) + '"><img src="' + src(it) + '" alt="' + esc(it.n) + '" loading="lazy" width="' + it.w + '" height="' + it.ht + '" style="max-width:' + Math.min(it.w, 240) + 'px;height:auto"></button>';
+const small = (it, listKey) => '<button class="tile" data-id="' + it.id + '" data-l="' + listKey + '" title="' + esc(it.n + ' · ' + it.y) + '"><img src="' + thumb(it) + '" alt="' + esc(it.n) + '" loading="lazy" width="' + it.w + '" height="' + it.ht + '" style="max-width:' + Math.min(it.w, 240) + 'px;height:auto"></button>';
 const LISTS = {};
 const block = (items, key, big) => {
   LISTS[key] = items;
@@ -186,7 +187,7 @@ const block = (items, key, big) => {
 const pick = paths => paths.map(p => ITEMS.find(i => (i.h + i.p).toLowerCase().endsWith(p.toLowerCase()))).filter(Boolean);
 
 function sectionHTML(sec) {
-  if (sec === 'layouts') return LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '.jpg" target="_blank" rel="noopener"><img src="layouts/' + l.y + '.jpg" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
+  if (sec === 'layouts') return LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '-' + l.w + '.webp" target="_blank" rel="noopener"><img src="layouts/' + l.y + '-1200.webp" srcset="' + [800, 1200, l.w].map(w => 'layouts/' + l.y + '-' + w + '.webp ' + w + 'w').join(', ') + '" sizes="(max-width:820px) calc(100vw - 40px), min(calc(100vw - 288px), 952px)" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
   if (sec === 'news') return News.html(NEWS.filter(p => p.hi)) + '<p class="more"><a href="/brokenh/news">Read all ' + NEWS.length + ' posts in the full archive &#8594;</a></p>';
   const items = ITEMS.filter(i => i.s === sec).sort((a, b) => a.p.localeCompare(b.p) || a.d.localeCompare(b.d));
   const subs = [...new Set(items.map(i => i.sub))].sort((a, b) => (SUBORDER.indexOf(a) + 1 || 99) - (SUBORDER.indexOf(b) + 1 || 99));
@@ -233,7 +234,11 @@ function show(id) {
     media.innerHTML = '<div class="spec">Broken Home<br>Papa Roach<br>ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>0123456789</div>';
   } else {
     const sc = Math.min(sw / it.w, sh / it.ht, it.w < 200 ? 3 : 2);
-    media.innerHTML = '<img src="' + src(it) + '" alt="' + esc(it.n) + '" style="width:' + Math.round(it.w * sc) + 'px;' + (sc >= 2 && it.w < 200 ? 'image-rendering:pixelated' : '') + '">';
+    // The small version, already loaded by the grid, stands in until the original arrives.
+    media.innerHTML = '<img src="' + src(it) + '" alt="' + esc(it.n) + '" fetchpriority="high" width="' + it.w + '" height="' + it.ht + '" style="width:' + Math.round(it.w * sc) + 'px;height:auto;' + (it.t ? 'background:url(' + it.t + ') center/100% 100%;' : '') + (sc >= 2 && it.w < 200 ? 'image-rendering:pixelated' : '') + '">';
+    // Then fetch the next one, so stepping through is quick.
+    const nx = BYID[LIST[(POS + 1) % LIST.length]];
+    if (nx && nx.t) media.firstChild.onload = () => { new Image().src = nx.f; };
   }
   const vers = (it.v || []).map(v => BYID[v]).filter(Boolean);
   info.innerHTML = '<h3>' + esc(it.n) + '</h3><dl>' +
@@ -272,7 +277,7 @@ async function route(first) {
   const r = parse(), wasOpen = lb.classList.contains('open');
   if (r.id) {
     if (first === true) jump(view.querySelector('[data-id="' + r.id + '"]') || secEl(r.sec));
-    try { await ensure(r.sec); } catch (e) {}
+    if (typeof BYID[r.id].pk === 'string') try { await ensure(r.sec); } catch (e) {}
     if (parse().id === r.id) openItem(r.id);
     return;
   }
@@ -330,9 +335,9 @@ view.addEventListener('click', e => {
 });
 addEventListener('hashchange', route);
 
-Promise.all([News.load(), ...['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); }))]).then(([news, data, ...packs]) => {
+Promise.all([News.load(), fetch('data.json').then(r => { if (!r.ok) throw new Error('data'); return r.json(); })]).then(([news, data]) => {
   NEWS = news;
-  packs.forEach(p => Object.assign(PACK, p));
+  data.forEach(i => { if (typeof i.pk === 'number') i.pk = 'small' + i.pk; }); // Small graphics are packed in small0.json to small2.json.
   ITEMS = data.filter(i => SEC[i.s]); // data.json also holds the site design graphics that the layouts are built from.
   BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
