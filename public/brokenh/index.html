@@ -88,12 +88,12 @@ main{padding:28px 0 60px}
 
 <style>
 .side{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px}
-.side nav{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px}
+.side nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow-y:auto;display:flex;flex-direction:column;gap:2px}
 .side nav button{all:unset;cursor:pointer;padding:9px 12px;border-radius:6px;display:flex;justify-content:space-between;gap:8px;color:var(--mute)}
 .side nav button:hover{background:var(--panel)}
 .side nav button[aria-current=true]{background:var(--panel);color:var(--ink);box-shadow:inset 3px 0 var(--acc)}
 .side nav button:focus-visible{outline:2px solid var(--acc)}
-@media(max-width:820px){.side{grid-template-columns:1fr}.side nav{position:static;flex-direction:row;overflow-x:auto}.side nav button{flex:none;border:1px solid var(--line)}}
+@media(max-width:820px){.side{grid-template-columns:1fr}.side nav{top:0;z-index:5;flex-direction:row;overflow:auto hidden;margin:0 -20px;padding:10px 20px;background:var(--bg)}.side nav button{flex:none;border:1px solid var(--line)}}
 </style>
 
 <style>
@@ -131,6 +131,7 @@ main{padding:28px 0 60px}
 {
 const SECTIONS = [
   ['webmasters', 'Webmasters', 'Mayder and me, as we appeared on the site’s Contact page.'],
+  ['layouts', 'Layouts', 'Five of the site’s designs, rebuilt in 2026 from the original pages, images and Flash files that the Wayback Machine saved. The posts are copied from the saved pages, typos included, but each layout shows only some of them. A few missing graphics have stand-ins, noted below each one, and the choice of affiliate buttons is a guess.'],
   ['band', 'Band photos', 'Papa Roach photos from the site’s Pictures section, filed by band member.'],
   ['live', 'Live', 'Photos from Papa Roach shows: Ozzfest 2001, and Las Vegas and Helsinki in 2002.'],
   ['fanart', 'Fan art', 'Drawings and artwork that fans sent in to the site.'],
@@ -139,7 +140,6 @@ const SECTIONS = [
   ['lyrics', 'Lyrics art', 'Artwork from the site’s lyrics pages.'],
   ['gear', 'Gear', 'The band’s guitars, drums and stage setups, plus a guitar-strings contest.'],
   ['downloads', 'Downloads', 'Winamp skins, desktop wallpapers and the site’s Polaroid font, all once offered for download.'],
-  ['layouts', 'Layouts', 'Five of the site’s designs, rebuilt in 2026 from the original pages, images and Flash files that the Wayback Machine saved. The posts are copied from the saved pages, typos included, but each layout shows only some of them. A few missing graphics have stand-ins, noted below each one, and the choice of affiliate buttons is a guess.'],
   ['flash', 'Flash', 'The site’s Flash frames, menus and banners. Browsers stopped playing Flash in 2020, so these run here through Ruffle. Click one to play it.'],
   ['design', 'Site design', 'Logos, banners, headers, section titles and navigation buttons.'],
   ['affiliates', 'Affiliates', 'Link buttons and banners traded with other band fan sites.'],
@@ -158,9 +158,11 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const fmtDate = d => { const [y, m, dd] = d.split('-'); return +dd + ' ' + MONTHS[+m - 1] + ' ' + y; };
 const view = document.getElementById('view');
-let ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {}, state = {sec: 'webmasters'};
+let ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {};
 try { localStorage.removeItem('bhg'); } catch (e) {}
-const src = it => PACK[it.id] || it.f;
+history.scrollRestoration = 'manual'; // A refresh of /brokenh starts at the top.
+const BLANK = it => "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="' + it.w + '" height="' + it.ht + '"/>');
+const src = it => PACK[it.id] || (typeof it.pk === 'string' ? BLANK(it) : it.f);
 const LOADED = new Set();
 const ensure = sec => Promise.all([...new Set(ITEMS.filter(i => i.s === sec && typeof i.pk === 'string' && !LOADED.has(i.pk)).map(i => i.pk))].map(pk => fetch(pk + '.json').then(r => { if (!r.ok) throw new Error(pk); return r.json(); }).then(p => { Object.assign(PACK, p); LOADED.add(pk); })));
 
@@ -180,18 +182,24 @@ const block = (items, key, big) => {
 };
 const pick = paths => paths.map(p => ITEMS.find(i => (i.h + i.p).toLowerCase().endsWith(p.toLowerCase()))).filter(Boolean);
 
-function oldSite() {
-  for (const k in LISTS) delete LISTS[k];
-  const sec = SEC[state.sec] ? state.sec : 'webmasters';
+function sectionHTML(sec) {
+  if (sec === 'layouts') return LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '.jpg" target="_blank" rel="noopener"><img src="layouts/' + l.y + '.jpg" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
   const items = ITEMS.filter(i => i.s === sec).sort((a, b) => a.p.localeCompare(b.p) || a.d.localeCompare(b.d));
   const subs = [...new Set(items.map(i => i.sub))].sort((a, b) => (SUBORDER.indexOf(a) + 1 || 99) - (SUBORDER.indexOf(b) + 1 || 99));
-  let body = '';
-  if (sec === 'layouts') body = LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '.jpg" target="_blank" rel="noopener"><img src="layouts/' + l.y + '.jpg" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
-  else if (subs.length > 1) subs.forEach(s => { body += '<h3 class="sub" style="font-family:Polaroid;font-size:28px;color:var(--ink)">' + esc(s || 'Other') + '</h3>' + block(items.filter(i => i.sub === s), 'os-' + sec + '-' + s); });
-  else body = block(items, 'os-' + sec);
-  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '" aria-current="' + (s[0] === sec) + '"><span>' + esc(s[1]) + '</span><span class="mute">' + (s[0] === 'layouts' ? LAYOUTS : ITEMS.filter(i => i.s === s[0])).length + '</span></button>').join('') +
-    '</nav><section class="sec"><h2>' + esc(SEC[sec][1]) + '</h2><p class="lead">' + esc(SEC[sec][2]) + '</p>' + body + '</section></div>';
+  if (subs.length < 2) return block(items, 'os-' + sec);
+  return subs.map(s => '<h3 class="sub" style="font-family:Polaroid;font-size:28px;color:var(--ink)">' + esc(s || 'Other') + '</h3>' + block(items.filter(i => i.sub === s), 'os-' + sec + '-' + s)).join('');
 }
+function render() {
+  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '"><span>' + esc(s[1]) + '</span><span class="mute">' + (s[0] === 'layouts' ? LAYOUTS : ITEMS.filter(i => i.s === s[0])).length + '</span></button>').join('') +
+    '</nav><div>' + SECTIONS.map(s => '<section class="sec" data-section="' + s[0] + '"><h2>' + esc(s[1]) + '</h2><p class="lead">' + esc(s[2]) + '</p>' + sectionHTML(s[0]) + '</section>').join('') + '</div></div>';
+  // Load a section's packed images as it comes near.
+  const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { near.unobserve(e.target); fill(e.target.dataset.section); } }), {rootMargin: '1500px 0px'});
+  view.querySelectorAll('[data-section]').forEach(el => near.observe(el));
+}
+const secEl = sec => view.querySelector('[data-section="' + sec + '"]');
+const fill = sec => ensure(sec).then(() => {
+  secEl(sec).querySelectorAll('[data-id]').forEach(t => { const it = BYID[t.dataset.id], im = t.querySelector('img'); if (im && typeof it.pk === 'string' && PACK[it.id]) im.src = PACK[it.id]; });
+}).catch(() => {});
 
 let ruffleReady = null, player = null;
 let flashData = null;
@@ -241,7 +249,7 @@ function show(id) {
 }
 const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', flash: 'flash', design: 'site-design', affiliates: 'affiliates', forum: 'forum'};
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
-let shownSec = null, curId = null, fromPage = false, pendingList = null;
+let activeSec = null, curId = null, fromPage = false, pendingList = null;
 const itemHash = id => SLUG[BYID[id].s] + '-' + id;
 const go = h => { if (location.hash.slice(1) === h) route(); else location.hash = h; };
 const swap = h => location.replace(location.pathname + location.search + '#' + h);
@@ -252,18 +260,41 @@ function parse() {
   if (BYSLUG[h]) return {sec: BYSLUG[h]};
   return {};
 }
-async function route() {
-  const r = parse();
-  const sec = r.sec || 'webmasters';
-  if (sec !== shownSec) {
-    state.sec = sec;
-    try { await ensure(sec); } catch (e) { view.innerHTML = '<p>This section couldn’t load. Reload the page to try again.</p>'; return; }
-    oldSite(); shownSec = sec;
-    if (!r.id && location.hash) scrollTo({top: view.offsetTop - 16});
+// Below the sticky section bar on narrow screens.
+const headroom = () => innerWidth > 820 ? 16 : 76;
+const jump = (el, smooth) => scrollTo({top: el.getBoundingClientRect().top + scrollY - headroom(), behavior: smooth && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'instant'});
+async function route(first) {
+  const r = parse(), wasOpen = lb.classList.contains('open');
+  if (r.id) {
+    if (first === true) jump(view.querySelector('[data-id="' + r.id + '"]') || secEl(r.sec));
+    try { await ensure(r.sec); } catch (e) {}
+    if (parse().id === r.id) openItem(r.id);
+    return;
   }
-  if (r.id) openItem(r.id);
-  else if (lb.classList.contains('open')) { fromPage = false; closeUI(); }
+  if (wasOpen) { fromPage = false; closeUI(); return; } // Closing an image stays where you were.
+  if (r.sec) jump(secEl(r.sec), first !== true);
+  else if (first !== true) scrollTo({top: 0, behavior: 'instant'});
 }
+// Mark the section in view in the menu. The address only follows along if it already names a section, so /brokenh stays /brokenh.
+let settle = 0;
+function track() {
+  const line = headroom() + 120;
+  let sec = SECTIONS[0][0];
+  for (const el of view.querySelectorAll('[data-section]')) if (el.getBoundingClientRect().top <= line) sec = el.dataset.section;
+  if (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2) sec = SECTIONS[SECTIONS.length - 1][0];
+  clearTimeout(settle);
+  settle = setTimeout(() => { const p = parse(); if (p.sec && !p.id && p.sec !== activeSec) history.replaceState(history.state, '', '#' + SLUG[activeSec]); }, 200);
+  if (sec === activeSec) return;
+  activeSec = sec;
+  const nav = view.querySelector('nav');
+  nav.querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.sec === sec));
+  const b = nav.querySelector('[aria-current=true]');
+  nav.scrollTo({left: b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2, top: b.offsetTop - (nav.clientHeight - b.offsetHeight) / 2, behavior: 'instant'});
+}
+let ticking = false;
+const onScroll = () => { if (ticking || !view.querySelector('nav')) return; ticking = true; requestAnimationFrame(() => { ticking = false; track(); }); };
+addEventListener('scroll', onScroll, {passive: true});
+addEventListener('resize', onScroll);
 function openItem(id) {
   const wasOpen = lb.classList.contains('open');
   if (!wasOpen) {
@@ -277,7 +308,7 @@ function openItem(id) {
   if (!wasOpen) document.getElementById('close').focus();
 }
 function closeUI() { stopFlash(); lb.classList.remove('open'); document.body.style.overflow = ''; media.innerHTML = ''; curId = null; }
-function requestClose() { if (fromPage) { fromPage = false; history.back(); } else swap(SLUG[shownSec]); }
+function requestClose() { if (fromPage) { fromPage = false; history.back(); } else swap(SLUG[BYID[curId].s]); }
 const step = d => { if (!LIST.length) return; POS = (POS + d + LIST.length) % LIST.length; swap(itemHash(LIST[POS])); };
 document.getElementById('prev').onclick = () => step(-1);
 document.getElementById('next').onclick = () => step(1);
@@ -300,7 +331,9 @@ Promise.all(['data.json', 'small0.json', 'small1.json', 'small2.json'].map(u => 
   const imgs = ITEMS.filter(i => i.k === 'img').length, fl = ITEMS.filter(i => i.k === 'swf').length;
   const yrs = [...new Set(ITEMS.filter(i => !i.late).map(i => i.y))].sort();
   document.getElementById('stats').innerHTML = '<div><b>' + imgs + '</b><span>images</span></div><div><b>' + fl + '</b><span>Flash movies</span></div><div><b>' + yrs[0] + '–' + yrs[yrs.length - 1].slice(2) + '</b><span>years</span></div>';
-  route();
+  render();
+  route(true);
+  track();
 }).catch(() => { view.innerHTML = '<p>The gallery data couldn’t load. Reload the page to try again.</p>'; });
 }
 </script>
