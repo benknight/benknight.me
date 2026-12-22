@@ -139,16 +139,18 @@ const SECTIONS = [
   ['lyrics', 'Lyrics art', 'Artwork from the site’s lyrics pages.'],
   ['gear', 'Gear', 'The band’s guitars, drums and stage setups, plus a guitar-strings contest.'],
   ['downloads', 'Downloads', 'Winamp skins, desktop wallpapers and the site’s Polaroid font, all once offered for download.'],
-  ['layouts', 'Layouts', 'Three of the site’s designs, rebuilt in 2026 from the images and Flash files that survived. The graphics are the originals. Their arrangement is partly guesswork, and the news posts and polls are made-up examples, not what the site said at the time.'],
+  ['layouts', 'Layouts', 'Five of the site’s designs, rebuilt in 2026 from the original pages, images and Flash files that the Wayback Machine saved. The posts are copied from the saved pages, typos included, but each layout shows only some of them. A few missing graphics have stand-ins, noted below each one, and the choice of affiliate buttons is a guess.'],
   ['flash', 'Flash', 'The site’s Flash frames, menus and banners. Browsers stopped playing Flash in 2020, so these run here through Ruffle. Click one to play it.'],
   ['design', 'Site design', 'Logos, banners, headers, section titles and navigation buttons.'],
   ['affiliates', 'Affiliates', 'Link buttons and banners traded with other band fan sites.'],
   ['forum', 'Forum', 'Headers from the site’s message boards, and members’ avatars from the phpBB2 forum and the later phpBB3 one.']
 ];
 const LAYOUTS = [
-  {y: '2000', w: 1860, h: 1442, t: 'October 2000, brokenh.net', d: 'The logo, Flash menu, pinned roach and side strip are original. How they sat together is a guess.'},
-  {y: '2001', w: 1860, h: 1250, t: 'Mid 2001, brokenh.com', d: 'The Flash header, title bars and two of the menu headings are original. The columns and colors below the header are partly guessed.'},
-  {y: '2002', w: 1860, h: 1470, t: 'Late 2001 to 2002, brokenh.com', d: 'The closest match, because the header, menu and title images fit together to the pixel. The backdrop, side boxes and order of the menu groups are guesses.'}
+  {y: '2000-red', w: 1832, h: 1394, t: 'Mid 2000, brokenh.net', d: 'An earlier design than the gray one below. No page from it was saved, only the logo, Flash menu, roach background and side strip, so the arrangement is a guess. The post is from September 2000.'},
+  {y: '2000', w: 1544, h: 1698, t: 'October 2000, brokenh.net', d: 'The banner at the top, the roach background and the plain “Site News” heading stand in for pieces that weren’t found.'},
+  {y: '2001', w: 1860, h: 1536, t: 'July 2001, brokenh.com', d: 'The BH logo spun around in Flash, and the TVs switched between photos of the band. The “band” and “site” menu headings are redrawn to match the other two, and the blue side borders and “news” heading are stand-ins.'},
+  {y: '2002', w: 1860, h: 2142, t: 'March 2002, brokenh.com', d: 'The headlines faded in and out under the header. The poll wasn’t saved, so its box is empty, and the banner at the top is a stand-in for the ad.'},
+  {y: '2004', w: 1600, h: 1542, t: '2004 to 2006, brokenh.com', d: 'Dominic was posting most of the news by then. The posts shown come from different months, and the header was saved in 2005.'}
 ];
 const SEC = Object.fromEntries(SECTIONS.map(s => [s[0], s]));
 const SUBORDER = ['Ben', 'Mayder', 'The band', 'Jacoby Shaddix', 'Jerry Horton', 'Tobin Esperance', 'Dave Buckner', 'Ozzfest 2001', 'Las Vegas, Aug 17 2002', 'Helsinki, Oct 6 2002', 'Board headers', 'phpBB2 forum avatars', 'phpBB3 forum avatars'];
