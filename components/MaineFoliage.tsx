@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import data from '../data/maine-foliage.json';
+import { LEVELS, WEEKS, colors, pieces, reports, years } from '../lib/maineFoliage';
+import Tip, { TipPosition } from './MaineFoliageTip';
 import styles from './MaineFoliage.module.css';
 
-const LEVELS = ['Very low', 'Low', 'Moderate', 'High', 'Peak', 'Past peak'];
 const RANGES = ['under 10%', '10–30%', '30–50%', '50–70%', '70% and up', ''];
 const DROPS = ['very low', 'low', 'moderate', 'high', 'near total'];
 
@@ -31,50 +31,6 @@ const LABELS = [
   { zone: 1, x: 370, y: 905, piece: '1N' },
 ];
 
-// Reports come out on Wednesdays, so each one falls in exactly one of these weeks.
-// Narrow screens only have room for the first day.
-const WEEKS = [
-  { start: 'Sep 9', end: '15' },
-  { start: 'Sep 16', end: '22' },
-  { start: 'Sep 23', end: '29' },
-  { start: 'Sep 30', end: 'Oct 6' },
-  { start: 'Oct 7', end: '13' },
-  { start: 'Oct 14', end: '20' },
-  { start: 'Oct 21' },
-];
-
-const { pieces } = data;
-
-const reports = data.reports.map(report => {
-  const [year, month, day] = report.date.split('-').map(Number);
-  const dayOfSeason = (month - 9) * 30 + day; // days since August 31
-  return {
-    ...report,
-    year,
-    week: Math.floor((dayOfSeason - 9) / 7),
-    label: `${month === 9 ? 'Sep' : 'Oct'} ${day}, ${year}`,
-  };
-});
-
-// When a report leaves an area out ("-"), use the level Ben confirmed for it (`assumed`)
-// if there is one. Otherwise it hadn't changed since the last report: keep that report's
-// level, or past peak if it was at peak. With no earlier report that year, it hadn't
-// started to turn.
-const colors: string[] = [];
-reports.forEach((report, i) => {
-  const last = i > 0 && reports[i - 1].year === report.year ? colors[i - 1] : null;
-  const shown = [...report.color].map((level, j) => {
-    if (level !== '-') return level;
-    const assumed = report.assumed?.[j] ?? '-';
-    if (assumed !== '-') return assumed;
-    if (!last) return '0';
-    return last[j] === '4' ? '5' : last[j];
-  });
-  colors.push(shown.join(''));
-});
-
-const years = [...new Set(reports.map(report => report.year))];
-
 const levelClass = (level: string) => styles[`l${level}`];
 
 function describe(reported: string, shown: string, drop: string) {
@@ -84,7 +40,7 @@ function describe(reported: string, shown: string, drop: string) {
 
 export default function MaineFoliage() {
   const [selected, setSelected] = useState(reports.length - 2);
-  const [tip, setTip] = useState<{ piece: number; x: number; y: number } | null>(null);
+  const [tip, setTip] = useState<(TipPosition & { piece: number }) | null>(null);
   const report = reports[selected];
   const shown = colors[selected];
 
@@ -200,15 +156,15 @@ export default function MaineFoliage() {
         reports around it. Blank spots are weeks with no report in my inbox.
       </p>
       {tip && (
-        <div
-          className={styles.tip}
-          style={{ left: `min(${tip.x + 14}px, 100vw - 280px)`, top: tip.y + 18 }}>
-          <span className="font-bold">
-            {describe(report.color[tip.piece], shown[tip.piece], report.drop[tip.piece])}
-          </span>
-          <br />
+        <Tip
+          position={tip}
+          title={describe(
+            report.color[tip.piece],
+            shown[tip.piece],
+            report.drop[tip.piece],
+          )}>
           {AREAS[pieces[tip.piece].id]}
-        </div>
+        </Tip>
       )}
     </div>
   );
