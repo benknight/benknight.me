@@ -56,14 +56,17 @@ const reports = data.reports.map(report => {
   };
 });
 
-// When a report leaves an area out ("-"), it hadn't changed since the last report: keep
-// that report's level, or past peak if it was at peak. With no earlier report that year,
-// it hadn't started to turn.
+// When a report leaves an area out ("-"), use the level Ben confirmed for it (`assumed`)
+// if there is one. Otherwise it hadn't changed since the last report: keep that report's
+// level, or past peak if it was at peak. With no earlier report that year, it hadn't
+// started to turn.
 const colors: string[] = [];
 reports.forEach((report, i) => {
   const last = i > 0 && reports[i - 1].year === report.year ? colors[i - 1] : null;
   const shown = [...report.color].map((level, j) => {
     if (level !== '-') return level;
+    const assumed = report.assumed?.[j] ?? '-';
+    if (assumed !== '-') return assumed;
     if (!last) return '0';
     return last[j] === '4' ? '5' : last[j];
   });
@@ -193,9 +196,8 @@ export default function MaineFoliage() {
       </div>
       <p className={styles.note}>
         One small Maine for each report, colored the way the state colors its own map.
-        Pick one to see it up close. An area left out of a report keeps its last color, or
-        goes to past peak if it was at peak. Blank spots are weeks with no report in my
-        inbox.
+        Pick one to see it up close. Areas a report left out are filled in from the
+        reports around it. Blank spots are weeks with no report in my inbox.
       </p>
       {tip && (
         <div
