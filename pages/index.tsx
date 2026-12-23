@@ -60,6 +60,20 @@ export async function getStaticProps() {
     date: 'November 13, 2009',
     title: 'The first website I was ever paid to build',
   });
+  // Dated by when its repo first had a download link and was readied for release.
+  posts.push({
+    id: 'hue-alfred-workflow',
+    href: 'https://github.com/benknight/hue-alfred-workflow',
+    date: 'June 23, 2013',
+    title: 'A popular Alfred workflow for controlling Philips Hue lights',
+  });
+  // Dated by when the rebuilt site's repo switched to its live config.
+  posts.push({
+    id: 'vietnamcoracle',
+    href: 'https://www.vietnamcoracle.com',
+    date: 'August 21, 2021',
+    title: 'I redesigned and rebuilt this Vietnam travel blog',
+  });
   return {
     props: {
       posts: posts.sort((a, b) => {
