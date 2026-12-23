@@ -15,12 +15,10 @@ const nextConfig = {
   },
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
   // The brokenh gallery is a static page in public/brokenh; it sets <base href="/brokenh/"> for its files.
-  // The guest guide in public/home-guide is built from a doc export by scripts/home-guide.mjs.
   async rewrites() {
     return [
       { source: '/brokenh', destination: '/brokenh/index.html' },
       { source: '/brokenh/news', destination: '/brokenh/news.html' },
-      { source: '/home-guide', destination: '/home-guide/index.html' },
     ];
   },
   // Without this, browsers check with the server for every gallery image on each visit.

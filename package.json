@@ -7,7 +7,6 @@
     "start": "next start",
     "sync:highlights": "node --env-file-if-exists=.env scripts/sync-highlights.mjs",
     "sync:covers": "node --env-file-if-exists=.env scripts/sync-covers.mjs",
-    "home-guide": "node scripts/home-guide.mjs",
     "brokenh:images": "node scripts/brokenh-images.mjs"
   },
   "dependencies": {
@@ -33,7 +32,6 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "mammoth": "^1.13.1",
     "prettier": "^3.10.3",
     "sharp": "^0.35.6",
     "typescript": "^7.1.2"
