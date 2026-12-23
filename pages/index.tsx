@@ -65,7 +65,7 @@ export async function getStaticProps() {
     id: 'hue-alfred-workflow',
     href: 'https://github.com/benknight/hue-alfred-workflow',
     date: 'June 23, 2013',
-    title: 'A popular Alfred workflow for controlling Philips Hue lights',
+    title: 'An Alfred workflow for controlling Philips Hue lights',
   });
   // Dated by when the rebuilt site's repo switched to its live config.
   posts.push({
