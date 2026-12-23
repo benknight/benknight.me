@@ -95,7 +95,7 @@ export default function Posts({ posts }: InferGetStaticPropsType<typeof getStati
         <title>benknight.me</title>
         <link rel="canonical" href="https://benknight.me/" />
       </Head>
-      <div className="px-3 py-6 max-w-xl m-auto prose dark:prose-invert">
+      <div className="px-3 py-6 max-w-xl m-auto prose dark:prose-invert text-balance">
         {posts.map(post => (
           <div className="mb-4" key={post.id}>
             {post.href ? (
