@@ -1,0 +1,679 @@
+{
+  "pieces": [
+    {
+      "id": "7",
+      "map": "M544 9L570 20L575 26L579 26L593 41L597 41L638 83L642 83L649 93L649 112L652 114L652 139L655 141L655 163L658 165L658 190L661 192L661 217L664 219L664 241L667 243L667 268L670 270L670 295L673 297L673 318L675 323L602 333L552 353L534 369L511 387L488 420L483 421L483 95L476 71L458 50L463 49L466 42L474 35L488 35L492 32L500 35L502 27L516 14L525 11L542 11Z",
+      "mini": "M544 9L579 26L649 93L675 323L602 333L534 369L483 421L483 95L458 50L474 35L500 35L516 14Z"
+    },
+    {
+      "id": "6",
+      "map": "M327 8L341 8L348 14L359 11L367 18L367 37L364 39L364 49L367 51L367 57L380 65L396 71L410 71L417 68L428 56L435 53L452 53L458 50L477 73L483 95L483 421L322 421L150 421L148 405L154 400L154 396L151 394L148 381L145 379L145 366L148 364L151 351L172 331L172 327L178 322L178 315L184 307L184 294L187 292L187 264L190 262L190 234L193 232L193 222L196 220L196 213L199 211L202 201L220 184L223 174L229 169L232 159L238 154L241 144L247 139L250 129L256 124L259 114L265 109L268 99L274 94L277 84L283 79L286 69L292 64L295 54L301 49L301 45L310 34L313 24Z",
+      "mini": "M327 8L367 18L364 49L380 65L410 71L458 50L477 73L483 421L322 421L150 421L145 366L184 307L202 201Z"
+    },
+    {
+      "id": "5N",
+      "map": "M150 421L486 421L461 477L425 518L419 524L359 558L293 610L275 632L221 697L237 673L61 624L61 612L58 610L58 603L61 600L71 599L76 601L94 592L76 577L74 569L79 562L79 558L110 527L114 527L119 521L123 521L133 508L133 501L136 499L139 480L142 478L144 468L136 469L133 466L133 462L130 460L130 444L135 440L146 440L148 438L148 424Z",
+      "mini": "M150 421L486 421L461 477L425 518L359 558L275 632L221 697L237 673L61 624L61 600L94 592L76 577L79 558L133 508L144 468L133 466L130 444L148 438Z"
+    },
+    {
+      "id": "5S",
+      "map": "M61 624L237 673L222 694L221 699L161 782L94 897L63 953L58 958L61 948L55 940L52 903L49 901L49 885L46 883L46 867L43 865L43 849L40 847L40 831L37 829L37 813L34 811L34 795L31 793L33 779L28 775L28 759L25 757L25 741L22 739L22 723L19 721L19 705L16 703L16 687L13 685L13 669L10 667L10 651L7 649L7 639L11 635L15 635L24 626L34 627L40 636L40 640L49 649L52 649L58 640Z",
+      "mini": "M61 624L237 673L94 897L58 958L7 649L24 626L52 649Z"
+    },
+    {
+      "id": "4N",
+      "map": "M668 324L674 324L676 328L676 346L679 348L679 441L693 449L707 449L718 460L727 462L712 471L608 567L486 660L483 662L482 660L476 630L454 579L421 521L461 477L485 422L511 387L548 356L602 333Z",
+      "mini": "M668 324L679 348L679 441L727 462L482 660L421 521L461 477L511 387L548 356L602 333Z"
+    },
+    {
+      "id": "4S",
+      "map": "M727 461L764 464L772 474L772 478L757 490L755 496L760 498L772 513L772 523L775 525L775 565L778 570L792 578L800 578L814 564L818 563L828 569L840 572L844 576L844 580L847 582L846 597L764 646L672 692L611 713L572 728L506 740L485 660L608 567L712 471Z",
+      "mini": "M727 461L764 464L772 474L755 496L772 513L778 570L800 578L818 563L844 576L846 597L672 692L611 713L506 740L485 660Z"
+    },
+    {
+      "id": "3N",
+      "map": "M420 522L422 522L448 567L476 630L481 659L482 662L485 660L491 678L506 741L460 789L430 814L397 751L392 748L330 697L238 676L293 610L359 558Z",
+      "mini": "M420 522L476 630L506 741L430 814L392 748L330 697L238 676L293 610Z"
+    },
+    {
+      "id": "3S",
+      "map": "M238 677L330 697L397 751L427 812L402 830L342 861L283 905L221 972L168 1049L154 1078L112 1165L111 1172L91 1153L91 1140L88 1138L88 1122L85 1120L85 1104L82 1102L82 1086L79 1084L79 1068L76 1066L76 1050L73 1048L73 1032L70 1030L70 1014L67 1012L67 996L64 994L64 978L61 976L61 960L59 958L161 782L218 701Z",
+      "mini": "M238 677L330 697L397 751L427 812L283 905L221 972L154 1078L111 1172L91 1153L59 958L161 782Z"
+    },
+    {
+      "id": "2",
+      "map": "M845 597L850 610L859 618L859 628L854 632L841 633L838 636L838 648L840 650L863 650L877 660L877 667L870 674L866 674L856 681L856 685L853 687L853 697L846 704L842 704L833 710L826 709L823 703L815 698L807 698L805 700L805 721L802 724L788 716L779 722L768 719L766 721L766 742L761 746L750 746L743 749L736 757L730 754L730 750L724 744L715 744L704 758L706 766L703 768L700 781L694 784L684 779L679 786L676 802L671 806L664 802L664 798L655 787L655 783L645 776L633 773L625 781L616 780L601 795L601 800L616 786L622 786L652 816L652 844L631 856L625 850L622 840L617 837L616 853L614 854L609 857L598 847L598 840L595 838L595 816L598 814L601 800L595 802L587 791L583 792L559 816L559 834L568 840L568 847L565 850L552 848L546 851L535 840L519 839L514 835L514 831L523 822L532 819L532 811L525 809L516 812L511 808L511 804L514 802L514 781L512 780L510 784L507 739L572 728L672 692L764 646Z",
+      "mini": "M845 597L859 628L841 633L838 648L877 660L853 697L833 710L807 698L802 724L768 719L766 742L736 757L715 744L700 781L684 779L671 806L645 776L616 780L601 800L622 786L652 816L652 844L631 856L617 837L614 854L598 847L601 800L587 791L559 816L565 850L514 835L532 811L511 808L507 739L572 728L672 692Z"
+    },
+    {
+      "id": "1N",
+      "map": "M506 740L510 775L508 793L498 803L494 803L472 816L472 832L475 834L477 842L472 849L472 856L469 858L469 865L466 867L466 874L463 876L463 886L460 888L460 916L445 933L445 937L436 946L433 946L428 938L420 938L409 943L406 940L406 933L399 929L391 939L388 958L385 960L385 970L379 979L376 979L369 971L362 969L358 975L358 985L355 988L351 989L347 986L330 983L319 990L316 1000L310 1006L307 1006L304 999L299 995L294 995L287 1001L273 998L232 1035L226 1049L225 1060L179 1036L179 1033L228 964L283 905L342 861L402 830L427 811L430 814L460 789Z",
+      "mini": "M506 740L508 793L472 816L477 842L460 916L445 937L436 946L428 938L409 943L399 929L379 979L362 969L355 988L330 983L310 1006L299 995L273 998L226 1049L225 1060L179 1033L228 964L283 905L430 814Z"
+    },
+    {
+      "id": "1S",
+      "map": "M178 1035L227 1060L229 1066L238 1074L238 1078L234 1082L210 1091L205 1098L205 1108L211 1116L211 1129L202 1137L202 1141L195 1148L191 1148L175 1158L175 1162L172 1164L172 1180L169 1182L169 1195L166 1197L165 1214L163 1215L163 1222L158 1226L150 1226L141 1217L137 1217L130 1210L130 1194L127 1192L124 1182L117 1175L111 1173L111 1168L168 1049Z",
+      "mini": "M178 1035L227 1060L238 1078L205 1098L211 1129L175 1158L165 1214L158 1226L137 1217L111 1168Z"
+    }
+  ],
+  "reports": [
+    {
+      "date": "2009-09-23",
+      "headline": "",
+      "color": "33212211100",
+      "drop": "110000000--"
+    },
+    {
+      "date": "2009-09-30",
+      "headline": "",
+      "color": "44323221211",
+      "drop": "22222211111"
+    },
+    {
+      "date": "2009-10-07",
+      "headline": "Maine Lakes, Mountains Showing Peak Foliage Colors",
+      "color": "55434332222",
+      "drop": "--222222222"
+    },
+    {
+      "date": "2009-10-14",
+      "headline": "Peak Foliage Arrives in Downeast, Central Maine",
+      "color": "55555443433",
+      "drop": "-----222222"
+    },
+    {
+      "date": "2009-10-21",
+      "headline": "Southern Maine Coast, Interior Have Peak Foliage",
+      "color": "55555554544",
+      "drop": "-------2-22"
+    },
+    {
+      "date": "2010-09-15",
+      "headline": "Maine Fall Foliage Colors Expected to Be Normal",
+      "color": "11001000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2010-09-22",
+      "headline": "Foliage Color Spreading Through Northern Maine",
+      "color": "22112111000",
+      "drop": "11001000000"
+    },
+    {
+      "date": "2010-09-29",
+      "headline": "Northern Maine Foliage Peaking, Other Regions at 50 Percent and Beyond",
+      "color": "44223222222",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2010-10-06",
+      "headline": "Foliage Color Peaking in Maine’s Western Mountains",
+      "color": "44444433222",
+      "drop": "22222222111"
+    },
+    {
+      "date": "2010-10-13",
+      "headline": "Maine Coast Foliage Color Peaking This Week",
+      "color": "55545444444",
+      "drop": "333-3-22222"
+    },
+    {
+      "date": "2010-10-20",
+      "headline": "Mother Nature Continues to Gift us with Fall Foliage Colors",
+      "color": "555-5------",
+      "drop": "-----------"
+    },
+    {
+      "date": "2011-09-14",
+      "headline": "Maine Fall Foliage Colors Expected to Be “Bright and Beautiful”",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2011-09-21",
+      "headline": "Fall Foliage Colors Spreading in Northern Maine",
+      "color": "11000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2011-09-28",
+      "headline": "Northern Half of Maine Now Has Moderate to High Foliage Color",
+      "color": "33323221111",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2011-10-05",
+      "headline": "Maine’s Western Mountains, Eastern Lakes Displaying Colorful Foliage",
+      "color": "44424321211",
+      "drop": "22212111111"
+    },
+    {
+      "date": "2011-10-12",
+      "headline": "Maine’s Western Mountains, Eastern Lakes Displaying Colorful Foliage",
+      "color": "55545432422",
+      "drop": "33323211222"
+    },
+    {
+      "date": "2011-10-19",
+      "headline": "Southernmost Maine Holds Last Views of Foliage Color",
+      "color": "55555555555",
+      "drop": "-------3-33"
+    },
+    {
+      "date": "2012-09-12",
+      "headline": "Maine Foliage in “Better-Than-Average” Condition for Fall Color Show",
+      "color": "11000000000",
+      "drop": "11000000000"
+    },
+    {
+      "date": "2012-09-19",
+      "headline": "Foliage Color Changing Daily in Northern Maine",
+      "color": "22102000000",
+      "drop": "11101000000"
+    },
+    {
+      "date": "2012-09-26",
+      "headline": "Fall Colors Spreading Through Northern, Western Regions",
+      "color": "4432-121211",
+      "drop": "111--------"
+    },
+    {
+      "date": "2012-10-03",
+      "headline": "Maine’s Western Lakes, Mountains Displaying Colorful Foliage",
+      "color": "44444443333",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2012-10-17",
+      "headline": "Last of Maine’s Peak Foliage Showing in Central, South Coast Regions",
+      "color": "55555554544",
+      "drop": "-------2-22"
+    },
+    {
+      "date": "2013-09-11",
+      "headline": "Maine’s Foliage Season on Tap to Be One of the Best Ever",
+      "color": "11---------",
+      "drop": "00---------"
+    },
+    {
+      "date": "2013-09-18",
+      "headline": "Maine Park Rangers Offering Free Guided Fall Foliage Tours",
+      "color": "21221111111",
+      "drop": "10110000000"
+    },
+    {
+      "date": "2013-09-25",
+      "headline": "Maine Foliage Color Spreading Through Northern, Western Regions",
+      "color": "3333-------",
+      "drop": "2211-------"
+    },
+    {
+      "date": "2013-10-02",
+      "headline": "Beautiful Tapestry of Color as Leaves Begin to Reach Their Peak Throughout Maine",
+      "color": "444444--4--",
+      "drop": "222222--2--"
+    },
+    {
+      "date": "2013-10-09",
+      "headline": "Peak Foliage in Southeast Maine for Columbus Day Weekend",
+      "color": "------44433",
+      "drop": "------22222"
+    },
+    {
+      "date": "2013-10-16",
+      "headline": "Cumberland County Offers Final Week to See Radiant Peak Foliage Season",
+      "color": "55555555544",
+      "drop": "33333333322"
+    },
+    {
+      "date": "2014-09-10",
+      "headline": "Maine Anticipates Spectacular Fall Foliage",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2014-09-17",
+      "headline": "Maine Reports Gradual Change in Leaf Color in the North",
+      "color": "11000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2014-09-24",
+      "headline": "Northern Maine is Awash in Color with Peak Fall Foliage Conditions",
+      "color": "44233221211",
+      "drop": "11111111100"
+    },
+    {
+      "date": "2014-10-01",
+      "headline": "Beautiful Tapestry of Color Throughout Maine as Leaves Rapidly Change",
+      "color": "44444442233",
+      "drop": "22111111111"
+    },
+    {
+      "date": "2014-10-08",
+      "headline": "Peak Colors Begin to Arrive along Maine’s Coastline",
+      "color": "55555454433",
+      "drop": "33222222211"
+    },
+    {
+      "date": "2014-10-15",
+      "headline": "Southernmost and Midcoast Hold Last Views of Foliage Color",
+      "color": "55555554444",
+      "drop": "33333332222"
+    },
+    {
+      "date": "2015-09-09",
+      "headline": "Fall Foliage Season Begins",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2015-09-16",
+      "headline": "Warmth of Extended Summer Slows Foliage",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2015-09-23",
+      "headline": "Gradual Changes in Leaf Color Taking Place in Northern Maine",
+      "color": "11000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2015-09-30",
+      "headline": "Upcoming Weather May Speed Along Foliage",
+      "color": "11111111111",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2015-10-07",
+      "headline": "Northern Maine Moves to Peak Foliage for Columbus Day",
+      "color": "44212121111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2015-10-14",
+      "headline": "Foliage Color Peaking Throughout Maine",
+      "color": "44444444344",
+      "drop": "22222222222"
+    },
+    {
+      "date": "2015-10-21",
+      "headline": "Fall Colors Still Present in Maine",
+      "color": "55555455444",
+      "drop": "33332222222"
+    },
+    {
+      "date": "2016-09-14",
+      "headline": "Let the Maine Fall Foliage Season Begin",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2016-09-21",
+      "headline": "Autumn Arrives and begins the Progression of Color",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2016-09-28",
+      "headline": "Fall Colors Are Spreading Throughout Northern Maine",
+      "color": "11101000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2016-10-05",
+      "headline": "Beautiful Tapestry of Color throughout Maine Columbus Day weekend",
+      "color": "44444322222",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2016-10-12",
+      "headline": "Blankets of Color Spreading Across Maine This Weekend",
+      "color": "55444444344",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2016-10-19",
+      "headline": "Maine’s 2016 Foliage Season is One for the Record Books!",
+      "color": "55555555555",
+      "drop": "33333322222"
+    },
+    {
+      "date": "2017-09-13",
+      "headline": "Brilliant Maine fall foliage season expected!",
+      "color": "11000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2017-09-20",
+      "headline": "Fall Colors Appearing throughout Northern Maine",
+      "color": "22111111111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2017-09-27",
+      "headline": "Autumn is Finally Here",
+      "color": "33222211111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2017-10-04",
+      "headline": "Northern Maine Nearing Peak Conditions Columbus Day Weekend",
+      "color": "33222221111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2017-10-11",
+      "headline": "Foliage Color Peaking Throughout Much of Maine",
+      "color": "44444422222",
+      "drop": "22221111111"
+    },
+    {
+      "date": "2017-10-18",
+      "headline": "Peak Conditions in Most of Maine",
+      "color": "55444444444",
+      "drop": "33222222322"
+    },
+    {
+      "date": "2018-09-12",
+      "headline": "Ready or Not, Leaves are Beginning to Change Color",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2018-09-19",
+      "headline": "Fall Equinox Arrives and Brings with it Autumn Colors",
+      "color": "11001111111",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2018-09-26",
+      "headline": "Fall Colors Are Arriving in Northern Maine",
+      "color": "22222111111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2018-10-03",
+      "headline": "Northern Maine Will Enjoy Peak Conditions Columbus Day Weekend",
+      "color": "44334332322",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2018-10-10",
+      "headline": "Maine is Ablaze with Color",
+      "color": "55445444443",
+      "drop": "22222222222"
+    },
+    {
+      "date": "2018-10-17",
+      "headline": "Fall Colors Still Present Along the Immediate Coast",
+      "color": "55555555444",
+      "drop": "33333333222"
+    },
+    {
+      "date": "2019-09-25",
+      "headline": "Celebrate the Fall Equinox with the Changing Colors",
+      "color": "22222111111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2019-10-02",
+      "headline": "Peak Conditions Occurring in Northern Maine",
+      "color": "44324221211",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2019-10-09",
+      "headline": "The Colors of Fall are Appearing Throughout Maine for the Long Holiday Weekend",
+      "color": "44444344333",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2019-10-16",
+      "headline": "Peak Conditions Still Visible Along the Immediate Coast",
+      "color": "55445444333",
+      "drop": "44444333333"
+    },
+    {
+      "date": "2020-09-16",
+      "headline": "Maine’s Fall Foliage Season Creeping In",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2020-09-23",
+      "headline": "Enjoy the Colors of Fall with the Arrival of the Autumn Equinox",
+      "color": "33322111111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2020-09-30",
+      "headline": "Peak Foliage Conditions Occurring for Most of Maine",
+      "color": "45444444222",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2020-10-07",
+      "headline": "Maine Fall Foliage Season Nears Its End Safely Get Outside and Enjoy the Colors During Indigenous Peoples Holiday Weekend",
+      "color": "55555555444",
+      "drop": "44333333333"
+    },
+    {
+      "date": "2021-09-15",
+      "headline": "Maine’s Display of Fall Foliage Colors is About to Begin",
+      "color": "11000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2021-09-22",
+      "headline": "Maine Foliage Report: Autumn Equinox Ushers in the Fall Colors",
+      "color": "22111111111",
+      "drop": "11101100000"
+    },
+    {
+      "date": "2021-09-29",
+      "headline": "Fall Colors are Advancing in Northern and Western Mountains of Maine",
+      "color": "33323221211",
+      "drop": "22111111111"
+    },
+    {
+      "date": "2021-10-06",
+      "headline": "Peak Foliage Conditions Occurring in Northern and Western Maine",
+      "color": "44443222221",
+      "drop": "22111111111"
+    },
+    {
+      "date": "2021-10-13",
+      "headline": "Fall Foliage Colors Peaking Throughout Maine",
+      "color": "55444344333",
+      "drop": "22112111111"
+    },
+    {
+      "date": "2021-10-20",
+      "headline": "Peak Conditions Along the Immediate Coast",
+      "color": "55555555444",
+      "drop": "33333333333"
+    },
+    {
+      "date": "2022-09-14",
+      "headline": "2022 State of Maine Fall Foliage Forecast",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2022-09-21",
+      "headline": "Enjoy the Colors of Fall with the Autumn Equinox",
+      "color": "00110110000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2022-09-28",
+      "headline": "Fall Colors are Spreading Throughout Maine",
+      "color": "33222211100",
+      "drop": "11111100000"
+    },
+    {
+      "date": "2022-10-05",
+      "headline": "Beautiful Tapestry of Color this Upcoming Holiday Weekend",
+      "color": "44443232233",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2022-10-12",
+      "headline": "Find Beautiful Fall Color in Zones One to Four for the Ultimate Maine Foliage Road Trip",
+      "color": "55444443333",
+      "drop": "22221111111"
+    },
+    {
+      "date": "2022-10-19",
+      "headline": "Final Foliage Report: Peak Conditions Still Visible Along the Immediate Coast",
+      "color": "55555555544",
+      "drop": "33333333333"
+    },
+    {
+      "date": "2023-09-13",
+      "headline": "2023 State of Maine Fall Foliage Forecast",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2023-09-20",
+      "headline": "Celebrate Fall in Maine: The Equinox Unleashes Vibrant Colors",
+      "color": "10001000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2023-09-27",
+      "headline": "Fall Colors Emerging Throughout Maine",
+      "color": "22211120121",
+      "drop": "00001121010"
+    },
+    {
+      "date": "2023-10-04",
+      "headline": "Peak Foliage Conditions Will Arrive this Upcoming Holiday Weekend in Northern Maine",
+      "color": "44322222321",
+      "drop": "12111010011"
+    },
+    {
+      "date": "2023-10-11",
+      "headline": "Fall Foliage Colors Advancing Toward Peak Throughout Maine",
+      "color": "45443322322",
+      "drop": "23223322222"
+    },
+    {
+      "date": "2023-10-18",
+      "headline": "Final Foliage Report: Peak Conditions Approaching the Immediate Coast",
+      "color": "55444344332",
+      "drop": "33222222233"
+    },
+    {
+      "date": "2024-09-11",
+      "headline": "2024 State of Maine Fall Foliage Forecast",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2024-09-18",
+      "headline": "Experience the Colors of Fall as the Autumn Equinox Arrives",
+      "color": "22101000001",
+      "drop": "11000000000"
+    },
+    {
+      "date": "2024-09-25",
+      "headline": "It’s Fall Folks: Colors of The Season Are Falling All Around",
+      "color": "33222111111",
+      "drop": "22221111111"
+    },
+    {
+      "date": "2024-10-02",
+      "headline": "Peak Conditions Occurring in Northern Maine",
+      "color": "44434322111",
+      "drop": "22221111111"
+    },
+    {
+      "date": "2024-10-09",
+      "headline": "The Colors of Autumn are Appearing Throughout Maine for the Long Holiday Weekend",
+      "color": "55444332323",
+      "drop": "22222221112"
+    },
+    {
+      "date": "2024-10-16",
+      "headline": "Maine’s Final 2024 Fall Foliage Report: Peak Colors Near the Coast as Season Nears its End",
+      "color": "55555444444",
+      "drop": "33222222222"
+    },
+    {
+      "date": "2025-09-10",
+      "headline": "2025 State of Maine Fall Foliage Forecast",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2025-09-17",
+      "headline": "Warmth of Extended Summer Slows Foliage",
+      "color": "11111011000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2025-09-24",
+      "headline": "The Colors of the Season All Around",
+      "color": "33221111111",
+      "drop": "11110011011"
+    },
+    {
+      "date": "2025-10-01",
+      "headline": "Peak Foliage Conditions Will Arrive This Weekend in Northern Maine",
+      "color": "44333232233",
+      "drop": "22222222222"
+    },
+    {
+      "date": "2025-10-08",
+      "headline": "Fall Foliage Colors Advancing Toward Peak Throughout Maine this Upcoming Holiday Weekend",
+      "color": "55444343333",
+      "drop": "22222232333"
+    },
+    {
+      "date": "2025-10-15",
+      "headline": "Maine Wraps Up 2025 Foliage Season with Vibrant Coastal Colors",
+      "color": "55555544444",
+      "drop": "33333333333"
+    },
+    {
+      "date": "2026-09-09",
+      "headline": "2026 State of Maine Fall Foliage Forecast: Maine’s Color Show is Officially Underway",
+      "color": "00000000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2026-09-16",
+      "headline": "The Trees Behind Maine’s Spectacular Fall Foliage",
+      "color": "11110000000",
+      "drop": "00000000000"
+    },
+    {
+      "date": "2026-09-23",
+      "headline": "Fall Color Advances Across Maine as Autumn Officially Begins",
+      "color": "33222211111",
+      "drop": "11111111111"
+    },
+    {
+      "date": "2026-09-30",
+      "headline": "Peak Foliage Conditions Occurring in Northern and Western Maine",
+      "color": "44443222222",
+      "drop": "11112111111"
+    },
+    {
+      "date": "2026-10-07",
+      "headline": "Peak Conditions are Closing in for the Upcoming Holiday Weekend",
+      "color": "55554343332",
+      "drop": "33332232221"
+    },
+    {
+      "date": "2026-10-14",
+      "headline": "Maine’s 2026 Fall Foliage Season Goes Out with a Bang!",
+      "color": "55555454444",
+      "drop": "33332232222"
+    }
+  ]
+}
