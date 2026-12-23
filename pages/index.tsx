@@ -46,6 +46,20 @@ export async function getStaticProps() {
     date: 'May 13, 2018',
     title: 'Database of filming locations for the TV series Louie',
   });
+  // Dated by the first commits on its gh-pages branch (benknight/hue-harmony).
+  posts.push({
+    id: 'hue-harmony',
+    href: 'https://benknight.github.io/hue-harmony/',
+    date: 'September 29, 2015',
+    title: "An app for setting Philips Hue lights based on an artist's color wheel",
+  });
+  // The date is an estimate: when the site's original store photos were prepared for the web.
+  posts.push({
+    id: 'levinskys',
+    href: 'https://levinskys.com',
+    date: 'November 13, 2009',
+    title: 'The first website I was ever paid to build',
+  });
   return {
     props: {
       posts: posts.sort((a, b) => {
