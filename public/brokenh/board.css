@@ -1,0 +1,14 @@
+/* The gallery's From the board section. php, the 2004 to 2009 board, is a stand-in for its colors. */
+.topic{margin:0 0 20px}
+.topic p{font-size:14px;margin:8px 0 0;max-width:46em}
+.php{--b:#999;--h:#404040;--r1:#efefef;--r2:#e2e2e2;--rt:#000;--f:Verdana,Arial,sans-serif}
+.board{border:1px solid var(--b);background:var(--b);display:grid;gap:1px;font:13px/1.5 var(--f)}
+.board .row{display:grid;grid-template-columns:22% minmax(0,1fr);gap:1px}
+.board .row>div{background:var(--r1);color:var(--rt);padding:8px 10px;overflow-wrap:anywhere}
+.board .alt>div{background:var(--r2)}
+.board .head>div{background:var(--h);color:#fff;font-weight:700}
+.board small{display:block;font-size:12px;margin-top:2px}
+.board .at{font-size:12px;padding-bottom:5px;margin-bottom:8px;border-bottom:1px solid var(--b)}
+.board .text,.board blockquote{white-space:pre-line}
+.board blockquote{margin:0 0 10px 16px;padding:4px 0 4px 10px;border-left:2px solid currentColor}
+@media(max-width:600px){.board .row{grid-template-columns:1fr;gap:0}.board .row>div:first-child{padding-bottom:0}.board .head>div:first-child{display:none}}

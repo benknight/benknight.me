@@ -26,6 +26,7 @@ a{color:var(--acc)}button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="news.css">
+<link rel="stylesheet" href="board.css">
 </head>
 <body>
 
@@ -130,12 +131,14 @@ main{padding:28px 0 60px}
 </footer>
 
 <script src="news.js"></script>
+<script src="board.js"></script>
 <script>
 {
 const SECTIONS = [
   ['webmasters', 'Webmasters', 'Mayder and me, as we appeared on the site’s Contact page.'],
   ['layouts', 'Layouts', 'Five of the site’s designs, rebuilt in 2026 from the original pages, images and Flash files that the Wayback Machine saved. The posts are copied from the saved pages, typos included, but each layout shows only some of them. A few missing graphics have stand-ins, noted below each one, and the choice of affiliate buttons is a guess.'],
   ['news', 'News', 'Twenty posts from the site’s front page and news page, word for word, typos included. The original links weren’t kept, so “click here” goes nowhere.'],
+  ['board', 'From the board', 'Posts by the band on the site’s message board, word for word, typos included.'],
   ['band', 'Band photos', 'Papa Roach photos from the site’s Pictures section, filed by band member.'],
   ['live', 'Live', 'Photos from Papa Roach shows: Ozzfest 2001, and Las Vegas and Helsinki in 2002.'],
   ['fanart', 'Fan art', 'Drawings and artwork that fans sent in to the site.'],
@@ -161,7 +164,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const fmtDate = d => { const [y, m, dd] = d.split('-'); return +dd + ' ' + MONTHS[+m - 1] + ' ' + y; };
 const view = document.getElementById('view');
-let NEWS = [], ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {};
+let NEWS = [], BOARD = [], ITEMS = [], BYID = {}, LIST = [], POS = 0, PACK = {};
 try { localStorage.removeItem('bhg'); } catch (e) {}
 history.scrollRestoration = 'manual'; // A refresh of /brokenh starts at the top.
 const BLANK = it => "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="' + it.w + '" height="' + it.ht + '"/>');
@@ -189,13 +192,14 @@ const pick = paths => paths.map(p => ITEMS.find(i => (i.h + i.p).toLowerCase().e
 function sectionHTML(sec) {
   if (sec === 'layouts') return LAYOUTS.map(l => '<figure class="layout"><h3>' + l.t + '</h3><a href="layouts/' + l.y + '-' + l.w + '.webp" target="_blank" rel="noopener"><img src="layouts/' + l.y + '-1200.webp" srcset="' + [800, 1200, l.w].map(w => 'layouts/' + l.y + '-' + w + '.webp ' + w + 'w').join(', ') + '" sizes="(max-width:820px) calc(100vw - 40px), min(calc(100vw - 288px), 952px)" width="' + l.w + '" height="' + l.h + '" alt="Rebuilt Broken Home page layout, ' + l.t + '" loading="lazy"></a><figcaption>' + l.d + '</figcaption></figure>').join('');
   if (sec === 'news') return News.html(NEWS.filter(p => p.hi)) + '<p class="more"><a href="/brokenh/news">Read all ' + NEWS.length + ' posts in the full archive &#8594;</a></p>';
+  if (sec === 'board') return Board.html(BOARD);
   const items = ITEMS.filter(i => i.s === sec).sort((a, b) => a.p.localeCompare(b.p) || a.d.localeCompare(b.d));
   const subs = [...new Set(items.map(i => i.sub))].sort((a, b) => (SUBORDER.indexOf(a) + 1 || 99) - (SUBORDER.indexOf(b) + 1 || 99));
   if (subs.length < 2) return block(items, 'os-' + sec);
   return subs.map(s => '<h3 class="sub" style="font-family:Polaroid;font-size:28px;color:var(--ink)">' + esc(s || 'Other') + '</h3>' + block(items.filter(i => i.sub === s), 'os-' + sec + '-' + s)).join('');
 }
 function render() {
-  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '"><span>' + esc(s[1]) + '</span><span class="mute">' + (s[0] === 'layouts' ? LAYOUTS : s[0] === 'news' ? NEWS.filter(p => p.hi) : ITEMS.filter(i => i.s === s[0])).length + '</span></button>').join('') +
+  view.innerHTML = '<div class="side"><nav aria-label="Sections">' + SECTIONS.map(s => '<button data-sec="' + s[0] + '"><span>' + esc(s[1]) + '</span><span class="mute">' + (s[0] === 'layouts' ? LAYOUTS : s[0] === 'news' ? NEWS.filter(p => p.hi) : s[0] === 'board' ? BOARD : ITEMS.filter(i => i.s === s[0])).length + '</span></button>').join('') +
     '</nav><div>' + SECTIONS.map(s => '<section class="sec" data-section="' + s[0] + '"><h2>' + esc(s[1]) + '</h2><p class="lead">' + esc(s[2]) + '</p>' + sectionHTML(s[0]) + '</section>').join('') + '</div></div>';
   // Load a section's packed images as it comes near.
   const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { near.unobserve(e.target); fill(e.target.dataset.section); } }), {rootMargin: '1500px 0px'});
@@ -256,7 +260,7 @@ function show(id) {
     '<p style="margin-top:16px"><a href="' + esc(it.wb) + '" target="_blank" rel="noopener">See it on the Wayback Machine</a></p>' +
     '<p class="note">' + (POS + 1) + ' of ' + LIST.length + '</p>';
 }
-const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', news: 'news', flash: 'flash', affiliates: 'affiliates', forum: 'forum'};
+const SLUG = {webmasters: 'webmasters', band: 'band-photos', live: 'live', fanart: 'fan-art', tattoos: 'tattoos', discography: 'discography', lyrics: 'lyrics-art', gear: 'gear', downloads: 'skins-and-wallpapers', layouts: 'layouts', news: 'news', board: 'board', flash: 'flash', affiliates: 'affiliates', forum: 'forum'};
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
 let activeSec = null, curId = null, fromPage = false, pendingList = null;
 const itemHash = id => SLUG[BYID[id].s] + '-' + id;
@@ -335,8 +339,9 @@ view.addEventListener('click', e => {
 });
 addEventListener('hashchange', route);
 
-Promise.all([News.load(), fetch('data.json').then(r => { if (!r.ok) throw new Error('data'); return r.json(); })]).then(([news, data]) => {
+Promise.all([News.load(), Board.load(), fetch('data.json').then(r => { if (!r.ok) throw new Error('data'); return r.json(); })]).then(([news, board, data]) => {
   NEWS = news;
+  BOARD = board;
   data.forEach(i => { if (typeof i.pk === 'number') i.pk = 'small' + i.pk; }); // Small graphics are packed in small0.json to small2.json.
   ITEMS = data.filter(i => SEC[i.s]); // data.json also holds the site design graphics that the layouts are built from.
   BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
