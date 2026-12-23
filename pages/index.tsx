@@ -39,6 +39,13 @@ export async function getStaticProps() {
     date: 'December 16, 2026',
     title: 'High-protein Grab meals in Saigon',
   });
+  // A separate site, dated by when its repo (benknight/louiesnewyork) went live on the domain.
+  posts.push({
+    id: 'louiesnewyork',
+    href: 'https://louiesnewyork.com',
+    date: 'May 13, 2018',
+    title: 'Database of filming locations for the TV series Louie',
+  });
   return {
     props: {
       posts: posts.sort((a, b) => {
