@@ -25,11 +25,7 @@ export default function Layout({
         <title>{meta.title}</title>
         <meta key="og:title" property="og:title" content={meta.title} />
         <meta key="og:type" property="og:type" content="article" />
-        <meta
-          key="og:url"
-          property="og:url"
-          content={`https://benknight.me${path}`}
-        />
+        <meta key="og:url" property="og:url" content={`https://benknight.me${path}`} />
         {meta.description && (
           <meta key="description" name="description" content={meta.description} />
         )}
