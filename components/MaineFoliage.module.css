@@ -10,7 +10,6 @@
   --l3: #ee5a00;
   --l4: #c90202;
   --l5: #723b65;
-  --unknown: #dedbd8;
   color: var(--ink);
   font-size: 15px;
   line-height: 1.3;
@@ -27,7 +26,6 @@
     --l0: #37a657;
     --l4: #e02222;
     --l5: #a56c98;
-    --unknown: #57534e;
   }
 }
 
@@ -48,9 +46,6 @@
 }
 .l5 {
   --level: var(--l5);
-}
-.unknown {
-  --level: var(--unknown);
 }
 
 .key {

@@ -56,20 +56,34 @@ const reports = data.reports.map(report => {
   };
 });
 
+// When a report leaves an area out ("-"), it hadn't changed since the last report: keep
+// that report's level, or past peak if it was at peak. With no earlier report that year,
+// it hadn't started to turn.
+const colors: string[] = [];
+reports.forEach((report, i) => {
+  const last = i > 0 && reports[i - 1].year === report.year ? colors[i - 1] : null;
+  const shown = [...report.color].map((level, j) => {
+    if (level !== '-') return level;
+    if (!last) return '0';
+    return last[j] === '4' ? '5' : last[j];
+  });
+  colors.push(shown.join(''));
+});
+
 const years = [...new Set(reports.map(report => report.year))];
 
-const levelClass = (level: string) =>
-  level === '-' ? styles.unknown : styles[`l${level}`];
+const levelClass = (level: string) => styles[`l${level}`];
 
-function describe(color: string, drop: string) {
-  if (color === '-') return 'Not stated';
-  return LEVELS[+color] + (drop === '-' ? '' : `, leaf drop ${DROPS[+drop]}`);
+function describe(reported: string, shown: string, drop: string) {
+  if (reported === '-') return `${LEVELS[+shown]} (not in this report)`;
+  return LEVELS[+shown] + (drop === '-' ? '' : `, leaf drop ${DROPS[+drop]}`);
 }
 
 export default function MaineFoliage() {
   const [selected, setSelected] = useState(reports.length - 2);
   const [tip, setTip] = useState<{ piece: number; x: number; y: number } | null>(null);
   const report = reports[selected];
+  const shown = colors[selected];
 
   return (
     <div className={`not-prose ${styles.root}`}>
@@ -97,14 +111,14 @@ export default function MaineFoliage() {
                 <path
                   key={piece.id}
                   d={piece.map}
-                  className={levelClass(report.color[i])}
+                  className={levelClass(shown[i])}
                   onPointerDown={showTip}
                   onPointerMove={showTip}
                 />
               );
             })}
             {LABELS.map(({ zone, x, y, piece }) => {
-              const level = report.color[pieces.findIndex(({ id }) => id === piece)];
+              const level = shown[pieces.findIndex(({ id }) => id === piece)];
               return (
                 <text
                   key={zone}
@@ -150,7 +164,7 @@ export default function MaineFoliage() {
               {year}
             </span>
           ))}
-          {reports.map(({ date, label, year, week, color }, i) => (
+          {reports.map(({ date, label, year, week }, i) => (
             <button
               key={date}
               type="button"
@@ -169,7 +183,7 @@ export default function MaineFoliage() {
                   <use
                     key={piece.id}
                     href={`#maine-${piece.id}`}
-                    className={levelClass(color[j])}
+                    className={levelClass(colors[i][j])}
                   />
                 ))}
               </svg>
@@ -179,14 +193,17 @@ export default function MaineFoliage() {
       </div>
       <p className={styles.note}>
         One small Maine for each report, colored the way the state colors its own map.
-        Pick one to see it up close. Gray means the report didn’t say. Blank spots are
-        weeks with no report in my inbox.
+        Pick one to see it up close. An area left out of a report keeps its last color, or
+        goes to past peak if it was at peak. Blank spots are weeks with no report in my
+        inbox.
       </p>
       {tip && (
         <div
           className={styles.tip}
           style={{ left: `min(${tip.x + 14}px, 100vw - 280px)`, top: tip.y + 18 }}>
-          <b>{describe(report.color[tip.piece], report.drop[tip.piece])}</b>
+          <span className="font-bold">
+            {describe(report.color[tip.piece], shown[tip.piece], report.drop[tip.piece])}
+          </span>
           <br />
           {AREAS[pieces[tip.piece].id]}
         </div>
