@@ -32,15 +32,15 @@ const LABELS = [
 ];
 
 // Reports come out on Wednesdays, so each one falls in exactly one of these weeks.
-// The word joiners (\u2060) keep a line from breaking at the dash.
+// Narrow screens only have room for the first day.
 const WEEKS = [
-  'Sep 9\u2060–\u206015',
-  'Sep 16\u2060–\u206022',
-  'Sep 23\u2060–\u206029',
-  'Sep 30–Oct 6',
-  'Oct 7\u2060–\u206013',
-  'Oct 14\u2060–\u206020',
-  'Oct 21',
+  { start: 'Sep 9', end: '15' },
+  { start: 'Sep 16', end: '22' },
+  { start: 'Sep 23', end: '29' },
+  { start: 'Sep 30', end: 'Oct 6' },
+  { start: 'Oct 7', end: '13' },
+  { start: 'Oct 14', end: '20' },
+  { start: 'Oct 21' },
 ];
 
 const { pieces } = data;
@@ -133,12 +133,13 @@ export default function MaineFoliage() {
               ))}
             </defs>
           </svg>
-          {WEEKS.map((week, i) => (
+          {WEEKS.map(({ start, end }, i) => (
             <span
-              key={week}
+              key={start}
               className={styles.week}
               style={{ '--week': i + 2 } as React.CSSProperties}>
-              {week}
+              {start}
+              {end && <span className={styles.weekEnd}>–{end}</span>}
             </span>
           ))}
           {years.map((year, i) => (

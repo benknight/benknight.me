@@ -145,6 +145,11 @@
 .week {
   grid-area: 1 / var(--week);
   text-align: center;
+  white-space: nowrap;
+}
+
+.weekEnd {
+  display: none;
 }
 
 .year {
@@ -222,6 +227,11 @@
   .week {
     grid-area: var(--week) / 1;
     text-align: left;
+    white-space: normal;
+  }
+
+  .weekEnd {
+    display: inline;
   }
 
   .year {
@@ -241,7 +251,7 @@
   }
 
   .panel {
-    border-bottom: 2px solid var(--ink);
+    border-bottom: 1px solid var(--hover);
     display: grid;
     gap: 14px;
     grid-template-columns: 110px minmax(0, 1fr);
@@ -259,7 +269,7 @@
   }
 
   .week {
-    font-size: 11px;
+    font-size: min(3vw, 12px);
   }
 }
 
