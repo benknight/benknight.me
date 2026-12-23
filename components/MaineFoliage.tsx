@@ -133,7 +133,7 @@ export default function MaineFoliage() {
               );
             })}
           </svg>
-          <div aria-live="polite">
+          <div className={styles.details} aria-live="polite">
             <div className={styles.date}>{report.label}</div>
             <div className={styles.headline}>
               {report.headline || 'No headline that week'}
