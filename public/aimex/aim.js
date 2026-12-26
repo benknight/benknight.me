@@ -208,11 +208,18 @@ function place() {
   const cell = n => Math.floor(n / Math.max(1, Math.floor(n / 75)) * S * devicePixelRatio) / S / devicePixelRatio + 'px';
   $('.icons').style.setProperty('--cw', cell(W)); $('.icons').style.setProperty('--ch', cell(H));
   if (phone()) {
-    // Phones: the IM window scaled to the screen, the buddy list behind it, both at the left edge, and the picker behind those.
+    // Phones: the IM window scaled to the screen, the buddy list behind it, both at the left edge, and the desktop icons
+    // in the space beside the buddy list. The picker, the browser and Notepad wait in the taskbar.
     for (const w of Object.values(wins)) { delete w.dataset.moved; delete w.dataset.sized; w.style.width = w.style.height = ''; }
     const s = Math.min(1, W / 507); wins.im.style.zoom = s; wins.ex.style.width = wins.ie.style.width = wins.np.style.width = W + 'px'; wins.np.style.height = H * .75 + 'px'; wins.ex.style.height = Math.min(380, H * .62) + 'px'; wins.ie.style.height = H + 'px';
-    at('bl', 0, 4); at('im', 0, Math.max(0, (H - 433 * s) / s - 6)); at('ex', 0, 40); at('ie', 0, 0); at('np', 0, 0); return;
+    const imY = Math.max(0, (H - 433 * s) / s - 6), room = imY * s, free = W - 248, I = $('.icons');
+    at('bl', 0, 4); at('im', 0, imY); at('ex', 0, 0); at('ie', 0, 0); at('np', 0, 0);
+    // One column, tighter on short screens. On the shortest the last ones sit behind the IM window.
+    const n = I.childElementCount, ch = Math.max(58, Math.min(82, room / n));
+    I.style.setProperty('--cw', free + 'px'); I.style.setProperty('--ch', ch + 'px'); I.style.height = ch * n + 1 + 'px';
+    return;
   }
+  $('.icons').style.height = '';
   // Ben's arrangement, on a 1239x768 screen: the buddy list near the right edge, the IM window to its left, the picker
   // beside the icons, and Notepad behind those two with its first lines showing. Narrower screens close the gaps
   // first, then narrow the picker and the IM window, then let the IM window cover part of the picker. Wider ones
@@ -261,7 +268,7 @@ for (const w of document.querySelectorAll('.win')) {
     t.onpointerup = t.onpointercancel = () => { t.onpointermove = null; };
   };
 }
-// Back to front as the page opens, with the browser minimised. On phones Notepad starts minimised too.
+// Back to front as the page opens, with the browser minimised. On phones Notepad and the picker start minimised too.
 for (const id of ['ie', 'np', 'ex', 'bl', 'im']) wins[id].style.zIndex = ++z;
 for (const w of [wins.ie, wins.np]) { w.hidden = phone() || w === wins.ie; }
 const MENUS = {
@@ -409,15 +416,15 @@ const FILE = /url\("?([^")]+\.(?:png|jpg|gif|svg))"?\)/g;
 // Browsers fetch a style sheet's pictures only when something using them shows, so the Start menu and the windows
 // would draw in pieces the first time. These are all fetched as the page opens and kept in memory.
 const ready = picsIn(document).map(u => { const m = new Image(); m.fetchPriority = 'high'; m.src = u; return m; });
-// Once the page is up: the picker's icons and the browser's first page, then every complete expression, a few pictures
-// at a time. That last part is 7 MB, so it is skipped on mobile data, slow connections and data savers.
-const warm = async (files, atOnce = 4) => { const q = [...new Set(files)]; await Promise.all(Array.from({length: atOnce}, async () => { while (q.length) { const m = new Image(); m.fetchPriority = 'low'; m.src = 'x/' + q.shift(); await m.decode().catch(() => {}); } })); };
+// Once the page is up: the picker's icons and the browser's first page, then every complete expression, one picture
+// at a time with a pause between, since the host challenges visitors who ask for too much at once. That last part is 7 MB, so it is skipped on mobile data, slow connections and data savers.
+const warm = async (files, atOnce = 4, wait = 0) => { const q = [...new Set(files)]; await Promise.all(Array.from({length: atOnce}, async () => { while (q.length) { const m = new Image(); m.fetchPriority = 'low'; m.src = 'x/' + q.shift(); await m.decode().catch(() => {}); if (wait) await new Promise(r => setTimeout(r, wait)); } })); };
 const warmUp = async () => {
   if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, {once: true}));
   await warm(all.map(e => (e.ic || e.im?.p[0] || e.hd || e.wm)?.[0]).filter(Boolean));
   if (trail.length) load();
   const c = navigator.connection; if (c && (c.saveData || c.type === 'cellular' || /2g|3g/.test(c.effectiveType))) return;
-  await warm(all.flatMap(picsOf).map(i => i[0]), 3);
+  await warm(all.flatMap(picsOf).map(i => i[0]), 1, 100);
 };
 
 const section = (label, rows) => { const o = Object.assign(el('optgroup'), {label}); o.append(...rows.map(([t, c, v]) => new Option(`${t} (${c})`, v))); return o; };
@@ -434,7 +441,7 @@ Promise.all([fetch('expressions.json').then(r => r.json()), fetch('site.json').t
   }
   else close(wins.ie);
   filter(); drawList(); place();
-  show('im');
+  if (phone()) wins.ex.hidden = true; show('im');
   wear(fromHash(), 'load');
   warmUp();
   // The incomplete ones come after, so the page is ready as soon as before.

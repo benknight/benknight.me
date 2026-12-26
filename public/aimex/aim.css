@@ -238,7 +238,7 @@ textarea { height: 64px; resize: none; border: 1px solid; border-color: #808080 
 .start .sfoot a { color: #fff; gap: 4px; padding: 0; } .sfoot a:hover img, .sfoot a:focus-visible img { filter: brightness(1.18); } .start .sfoot a:focus-visible { outline: 1px dotted #fff; }
 
 @media (max-width: 760px) {
-  .icons, .rz { display: none; }
+  .rz { display: none; } .icons { inset: 0 auto auto 248px; } .icons > * { padding: 4px 0 0; gap: 3px; white-space: nowrap; }
   #fav { position: absolute; inset: 0 auto 0 0; z-index: 1; width: min(230px, 80%); }
   .wb.max:not(#ie *) { --y: -147px; pointer-events: none; } .act .wb.max:not(#ie *) { --y: -63px; }
   #tasks { gap: 1px; padding-left: 2px; } /* Five windows fit as icons only. */ #tasks button { flex: 1 1 0; } #tasks .di { left: calc(50% - 14px); } #tasks button span:last-child { display: none; }
