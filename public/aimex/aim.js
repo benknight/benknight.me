@@ -208,15 +208,15 @@ function place() {
   const cell = n => Math.floor(n / Math.max(1, Math.floor(n / 75)) * S * devicePixelRatio) / S / devicePixelRatio + 'px';
   $('.icons').style.setProperty('--cw', cell(W)); $('.icons').style.setProperty('--ch', cell(H));
   if (phone()) {
-    // Phones: the IM window scaled to the screen, the buddy list behind it, both at the left edge, and the desktop icons
-    // in the space beside the buddy list. The picker, the browser and Notepad wait in the taskbar.
+    // Phones: the IM window scaled to the screen, the buddy list behind it at the right edge, and the desktop icons
+    // at the left, as on a computer. The picker, the browser and Notepad wait in the taskbar.
     for (const w of Object.values(wins)) { delete w.dataset.moved; delete w.dataset.sized; w.style.width = w.style.height = ''; }
     const s = Math.min(1, W / 507); wins.im.style.zoom = s; wins.ex.style.width = wins.ie.style.width = wins.np.style.width = W + 'px'; wins.np.style.height = H * .75 + 'px'; wins.ex.style.height = Math.min(380, H * .62) + 'px'; wins.ie.style.height = H + 'px';
     const imY = Math.max(0, (H - 433 * s) / s - 6), room = imY * s, free = W - 248, I = $('.icons');
-    at('bl', 0, 4); at('im', 0, imY); at('ex', 0, 0); at('ie', 0, 0); at('np', 0, 0);
+    at('bl', W - 244, 4); at('im', 0, imY); at('ex', 0, 0); at('ie', 0, 0); at('np', 0, 0);
     // One column, tighter on short screens. On the shortest the last ones sit behind the IM window.
     const n = I.childElementCount, ch = Math.max(58, Math.min(82, room / n));
-    I.style.setProperty('--cw', free + 'px'); I.style.setProperty('--ch', ch + 'px'); I.style.height = ch * n + 1 + 'px';
+    I.style.setProperty('--cw', Math.min(free, 98) + 'px'); I.style.setProperty('--ch', ch + 'px'); I.style.height = ch * n + 1 + 'px';
     return;
   }
   $('.icons').style.height = '';
