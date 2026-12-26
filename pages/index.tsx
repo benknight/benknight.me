@@ -37,8 +37,7 @@ export async function getStaticProps() {
     id: 'aimex',
     href: '/aimex',
     date: 'December 26, 2026',
-    title:
-      'My weed-inspired AIM theme empire, a million downloads, and a George Foreman Grill',
+    title: 'My weed-inspired AIM theme empire',
   });
   // An app hosted separately on a subdomain.
   posts.push({
