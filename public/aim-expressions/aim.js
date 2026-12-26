@@ -195,7 +195,7 @@ const top = () => Object.values(wins).filter(w => !w.hidden).sort((a, b) => b.st
 const tasks = () => {
   const T = $('#tasks'); T.replaceChildren(); const t = top();
   for (const w of Object.values(wins)) { w.classList.toggle('act', w === t); if (w.dataset.off) continue;
-    const b = el('button', w === t ? 'act' : ''); b.append(el('span', 'di s ' + icons[w.id]), el('span', '', w.querySelector('.tb b').textContent)); b.title = b.textContent;
+    const b = el('button', w === t ? 'act' : ''); b.append(el('span', 'di s ' + icons[w.id]), el('span', '', w.querySelector('.tb b').textContent)); b.title = b.textContent; b.setAttribute('aria-label', b.title);
     b.onclick = () => { if (w === top()) { w.hidden = true; tasks(); } else show(w.id); }; T.append(b); }
 };
 // A closed window reopens at its default size and place; a minimised one comes back where it was.
@@ -261,9 +261,9 @@ for (const w of document.querySelectorAll('.win')) {
     t.onpointerup = t.onpointercancel = () => { t.onpointermove = null; };
   };
 }
-// Back to front as the page opens, with the browser minimised. Phones leave the first two closed.
+// Back to front as the page opens, with the browser minimised. On phones Notepad and the picker start minimised too.
 for (const id of ['ie', 'np', 'ex', 'bl', 'im']) wins[id].style.zIndex = ++z;
-for (const w of [wins.ie, wins.np]) { w.hidden = phone() || w === wins.ie; if (phone()) w.dataset.off = 1; }
+for (const w of [wins.ie, wins.np]) { w.hidden = phone() || w === wins.ie; }
 const MENUS = {
   myaim: [['Choose an expression', () => show('ex')], ['Random expression', random], ['Next expression', () => step(1)], ['Previous expression', () => step(-1)]],
   people: [['Send an instant message', () => show('im')], ['Open every group', () => { groups.forEach(g => open.add(g.n)); open.add('Incomplete'); drawList(); }], ['Close every group', () => { open.clear(); drawList(); }]],
@@ -359,16 +359,19 @@ $('#fav').addEventListener('keydown', ev => {
   if (document.activeElement === f.firstChild && /ArrowLeft|ArrowRight/.test(ev.key) && f.lastChild.hidden === (ev.key === 'ArrowRight')) { ev.preventDefault(); fold(f, ev.key === 'ArrowRight'); return; }
   if (to) { ev.preventDefault(); to.focus(); }
 });
-// The old page loads the first time the window is opened.
+// The old page loads in the background once the desktop is up, or as soon as the window is opened.
 const browse = () => load();
 // Expression links in the old pages put that expression on, as clicking them did in AIM.
 $('#ieframe').onload = () => {
   const d = $('#ieframe').contentDocument; if (!d) return;
+  // While the window is closed the browser skips a page's backgrounds and fonts, so they are asked for here.
+  for (const u of new Set([...d.querySelectorAll('[background]')].map(x => new URL(x.getAttribute('background'), d.baseURI).href).concat(picsIn(d)))) new Image().src = u;
+  for (const f of d.fonts) f.load().catch(() => {});
   d.addEventListener('pointerdown', () => { eraList(false); show('ie'); });
   d.addEventListener('click', ev => {
     const a = ev.target.closest('a, area'); if (!a) return; ev.preventDefault(); if ('off' in a.dataset) return;
     const h = a.getAttribute('href') || '', e = byId(a.dataset.ex);
-    if (e) { wear(e); show('bl'); show('im'); if (phone()) close(wins.ie); }
+    if (e) { wear(e); show('bl'); show('im'); if (phone()) { wins.ie.hidden = true; tasks(); } }
     else if (a.dataset.in) (d.getElementById(h.slice(1)) || d.getElementsByName(h.slice(1))[0])?.scrollIntoView();
     else if (a.dataset.u) { const p = saved(trail[spot].u.replace(/[^/]*$/, h)); goTo(p.g, p); }
   });
@@ -399,6 +402,24 @@ fetch('story.txt').then(r => r.ok ? r.text() : '').then(t => {
   note.classList.toggle('fits', note.scrollHeight <= note.clientHeight);
 });
 
+// The pictures a document's style sheets name.
+const picsIn = d => [...new Set([...d.styleSheets].flatMap(s => [...s.cssRules].flatMap(r => [...r.cssText.matchAll(FILE)].map(m => new URL(m[1], s.href || d.baseURI).href))))];
+const FILE = /url\("?([^")]+\.(?:png|jpg|gif|svg))"?\)/g;
+/* ---- Pictures ready before they are needed ---- */
+// Browsers fetch a style sheet's pictures only when something using them shows, so the Start menu and the windows
+// would draw in pieces the first time. These are all fetched as the page opens and kept in memory.
+const ready = picsIn(document).map(u => { const m = new Image(); m.fetchPriority = 'high'; m.src = u; return m; });
+// Once the page is up: the picker's icons and the browser's first page, then every complete expression, a few pictures
+// at a time. That last part is 7 MB, so it is skipped on mobile data, slow connections and data savers.
+const warm = async (files, atOnce = 4) => { const q = [...new Set(files)]; await Promise.all(Array.from({length: atOnce}, async () => { while (q.length) { const m = new Image(); m.fetchPriority = 'low'; m.src = 'x/' + q.shift(); await m.decode().catch(() => {}); } })); };
+const warmUp = async () => {
+  if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, {once: true}));
+  await warm(all.map(e => (e.ic || e.im?.p[0] || e.hd || e.wm)?.[0]).filter(Boolean));
+  if (trail.length) load();
+  const c = navigator.connection; if (c && (c.saveData || c.type === 'cellular' || /2g|3g/.test(c.effectiveType))) return;
+  await warm(all.flatMap(picsOf).map(i => i[0]), 3);
+};
+
 const section = (label, rows) => { const o = Object.assign(el('optgroup'), {label}); o.append(...rows.map(([t, c, v]) => new Option(`${t} (${c})`, v))); return o; };
 Promise.all([fetch('expressions.json').then(r => r.json()), fetch('site.json').then(r => r.ok ? r.json() : []).catch(() => []), fetch('credits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, s, who]) => {
   all = d; const m = new Map(); for (const e of all) { if (!m.has(e.c)) m.set(e.c, []); m.get(e.c).push(e); }
@@ -415,6 +436,7 @@ Promise.all([fetch('expressions.json').then(r => r.json()), fetch('site.json').t
   filter(); drawList(); place();
   if (phone()) wins.ex.hidden = true; show('im');
   wear(fromHash(), 'load');
+  warmUp();
   // The incomplete ones come after, so the page is ready as soon as before.
   fetch('incomplete.json').then(r => r.ok ? r.json() : []).catch(() => []).then(d => {
     rest = d; if (!d.length) return;
