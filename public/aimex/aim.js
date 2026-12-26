@@ -17,7 +17,11 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const src = i => 'x/' + i[0];
 const phone = () => innerWidth <= 760;
 const scale = () => phone() ? 1 : Math.max(1, Math.min(2, innerHeight / XP_SCREEN_HEIGHT, innerWidth / 1024));
-const FIRST = 'h006';
+// What the page opens on: one of these at random each visit. They are the complete ones from the top 10 lists on the
+// saved pages of April and August 2003 (visitors' and staff's), in order: Playboy Bunny, Sponge Bob, Carmen Electra,
+// Weed, Stars, Simpsons, Slipknot (barcode), X-Men, TMNT, George Foreman Grill, Invader Zim: Gir, Blink 182.
+const TOP = ['0044', '0025', 'j032', '0023', '0043', 'h002', 'h003', 'h001', 'h006', '0013', 's001', 's002'];
+const FIRST = TOP[Math.random() * TOP.length | 0];
 const byId = id => [...all, ...rest].find(e => e.id === id || e.was?.includes(id));
 const fromHash = () => byId(decodeURIComponent(location.hash.slice(1))) || byId(FIRST) || all[0];
 // shown: complete ones in the picker. extra: incomplete ones in it. pool: what Back, Next, Random and Play all go through, which is
