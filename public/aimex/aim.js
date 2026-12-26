@@ -208,10 +208,10 @@ function place() {
   const cell = n => Math.floor(n / Math.max(1, Math.floor(n / 75)) * S * devicePixelRatio) / S / devicePixelRatio + 'px';
   $('.icons').style.setProperty('--cw', cell(W)); $('.icons').style.setProperty('--ch', cell(H));
   if (phone()) {
-    // Phones: the IM window scaled to the screen, the buddy list behind it, the picker opened from the taskbar.
+    // Phones: the IM window scaled to the screen, the buddy list behind it, both at the left edge, and the picker behind those.
     for (const w of Object.values(wins)) { delete w.dataset.moved; delete w.dataset.sized; w.style.width = w.style.height = ''; }
     const s = Math.min(1, W / 507); wins.im.style.zoom = s; wins.ex.style.width = wins.ie.style.width = wins.np.style.width = W + 'px'; wins.np.style.height = H * .75 + 'px'; wins.ex.style.height = Math.min(380, H * .62) + 'px'; wins.ie.style.height = H + 'px';
-    at('bl', 0, 4); at('im', 0, Math.max(0, (H - 433 * s) / s - 6)); at('ex', 0, 0); at('ie', 0, 0); at('np', 0, 0); return;
+    at('bl', 0, 4); at('im', 0, Math.max(0, (H - 433 * s) / s - 6)); at('ex', 0, 40); at('ie', 0, 0); at('np', 0, 0); return;
   }
   // Ben's arrangement, on a 1239x768 screen: the buddy list near the right edge, the IM window to its left, the picker
   // beside the icons, and Notepad behind those two with its first lines showing. Narrower screens close the gaps
@@ -261,7 +261,7 @@ for (const w of document.querySelectorAll('.win')) {
     t.onpointerup = t.onpointercancel = () => { t.onpointermove = null; };
   };
 }
-// Back to front as the page opens, with the browser minimised. On phones Notepad and the picker start minimised too.
+// Back to front as the page opens, with the browser minimised. On phones Notepad starts minimised too.
 for (const id of ['ie', 'np', 'ex', 'bl', 'im']) wins[id].style.zIndex = ++z;
 for (const w of [wins.ie, wins.np]) { w.hidden = phone() || w === wins.ie; }
 const MENUS = {
@@ -434,7 +434,7 @@ Promise.all([fetch('expressions.json').then(r => r.json()), fetch('site.json').t
   }
   else close(wins.ie);
   filter(); drawList(); place();
-  if (phone()) wins.ex.hidden = true; show('im');
+  show('im');
   wear(fromHash(), 'load');
   warmUp();
   // The incomplete ones come after, so the page is ready as soon as before.
