@@ -113,7 +113,8 @@
       "id": 726182870,
       "text": "A happy mood loosens the control of System 2 over performance: when in a good mood, people become more intuitive and more creative but also less vigilant and more prone to logical errors.",
       "location": 1124,
-      "highlightedAt": "2022-01-23T04:56:00Z"
+      "highlightedAt": "2022-01-23T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182871,
@@ -509,7 +510,8 @@
       "id": 726182964,
       "text": "Your moral feelings are attached to frames, to descriptions of reality rather than to reality itself.",
       "location": 6238,
-      "highlightedAt": "2022-01-23T04:56:00Z"
+      "highlightedAt": "2022-01-23T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182966,
@@ -623,7 +625,8 @@
       "id": 726182988,
       "text": "“You seem to be devoting your entire vacation to the construction of memories. Perhaps you should put away the camera and enjoy the moment, even if it is not very memorable?”",
       "location": 6553,
-      "highlightedAt": "2022-01-23T04:56:00Z"
+      "highlightedAt": "2022-01-23T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182989,
@@ -713,7 +716,8 @@
       "id": 726183005,
       "text": "The remembering self’s neglect of duration, its exaggerated emphasis on peaks and ends, and its susceptibility to hindsight combine to yield distorted reflections of our actual experience.",
       "location": 6888,
-      "highlightedAt": "2022-01-23T04:56:00Z"
+      "highlightedAt": "2022-01-23T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726183007,

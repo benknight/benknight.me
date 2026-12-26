@@ -26,12 +26,6 @@
       "highlightedAt": "2022-10-09T04:56:00Z"
     },
     {
-      "id": 726182575,
-      "text": "The word adventurer is sometimes used pejoratively, suggesting that the adventurous person is immature or inauthentic, not really willing to “grow up” and “settle down” into a presumably monogamous lifestyle.",
-      "location": 181,
-      "highlightedAt": "2022-10-09T04:56:00Z"
-    },
-    {
       "id": 726182576,
       "text": "We hate boredom. We are people who are greedy to experience all that life has to offer and are also generous in sharing what we have to offer. We love to be the good time had by all.",
       "location": 190,
@@ -317,7 +311,8 @@
       "id": 726182637,
       "text": "Practice flirting for fun and maybe put aside, for the moment, any specific goals about getting laid.",
       "location": 1932,
-      "highlightedAt": "2022-10-09T04:56:00Z"
+      "highlightedAt": "2022-10-09T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182638,
@@ -353,12 +348,6 @@
       "id": 726182644,
       "text": "If you’re not sure if women find your approach too heavy-handed, imagine being approached by a large, strong man using your exact technique and ask yourself how that feels.",
       "location": 1991,
-      "highlightedAt": "2022-10-09T04:56:00Z"
-    },
-    {
-      "id": 726182645,
-      "text": "The best, most successful, and least obnoxious cruisers we know, of all genders and orientations, are friendly, curious folks who like most people and are interested in talking to everyone. If some of the people they talk to turn into potential relationships, so much the better.",
-      "location": 2054,
       "highlightedAt": "2022-10-09T04:56:00Z"
     },
     {
@@ -539,7 +528,8 @@
       "id": 726182685,
       "text": "Sex is nice and pleasure is good for you.",
       "location": 4291,
-      "highlightedAt": "2022-10-09T04:56:00Z"
+      "highlightedAt": "2022-10-09T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182686,
@@ -575,7 +565,8 @@
       "id": 726182695,
       "text": "Sex with our voices—dirty talk and phone sex—is within the capabilities of many who cannot manage some of the physical stuff.",
       "location": 4382,
-      "highlightedAt": "2022-10-09T04:56:00Z"
+      "highlightedAt": "2022-10-09T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726182696,

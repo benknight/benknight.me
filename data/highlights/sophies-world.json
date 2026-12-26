@@ -41,7 +41,8 @@
       "id": 726181721,
       "text": "For various reasons most people get so caught up in everyday affairs that their astonishment at the world gets pushed into the background.",
       "location": 270,
-      "highlightedAt": "2024-04-07T04:56:00Z"
+      "highlightedAt": "2024-04-07T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726181722,
@@ -131,7 +132,8 @@
       "id": 726181737,
       "text": "But most people are content with a life among shadows. They give no thought to what is casting the shadows.",
       "location": 1363,
-      "highlightedAt": "2024-04-07T04:56:00Z"
+      "highlightedAt": "2024-04-07T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 726181738,
@@ -395,7 +397,8 @@
       "id": 761986037,
       "text": "And here we are, sitting in a hut in the woods, looking back on a process that has taken three or four billion years. And in us, this long process has finally become aware of itself.”",
       "location": 6885,
-      "highlightedAt": "2024-07-19T04:56:00Z"
+      "highlightedAt": "2024-07-19T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 761986038,

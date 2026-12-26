@@ -41,7 +41,8 @@
       "id": 1004149181,
       "text": "You can do anything. But you can’t do everything. You have to decide. If you don’t decide, you get nothing.",
       "location": 555,
-      "highlightedAt": "2026-04-05T04:56:00Z"
+      "highlightedAt": "2026-04-05T04:56:00Z",
+      "favorite": true
     },
     {
       "id": 1004149182,
