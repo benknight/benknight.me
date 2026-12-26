@@ -32,6 +32,14 @@ export async function getStaticProps() {
     date: 'December 19, 2026',
     title: 'That time I ran a Papa Roach fan website when I was 13',
   });
+  // Another static page, in public/aimex.
+  posts.push({
+    id: 'aimex',
+    href: '/aimex',
+    date: 'December 26, 2026',
+    title:
+      'My weed-inspired AIM theme empire, a million downloads, and a George Foreman Grill',
+  });
   // An app hosted separately on a subdomain.
   posts.push({
     id: 'proteindelivery',
