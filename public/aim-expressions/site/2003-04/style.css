@@ -1,0 +1,211 @@
+/* The line heights are added for this copy: what Windows used for each font and size. */
+.searchButton {
+	font-family: verdana, arial, sans-serif;
+	font-size: 10px;
+	background-color: #364677;
+	color: #fff;
+	font-weight: bold;
+	padding: 1px;
+	margin: 1px;
+	border-top: solid 2px #7E94BF;
+	border-right: solid 2px #262646;
+	border-bottom: solid 2px #262646;
+	border-left: solid 2px #7E94BF;
+}
+
+INPUT {
+	font-family: Verdana;
+	font-size: 12px;
+	background-color: #262646;
+	color: #fff;
+	border-top: solid 1px #9ed1f7;
+	border-right: solid 1px #9ed1f7;
+	border-bottom: solid 1px #9ed1f7;
+	border-left: solid 1px #9ed1f7; }
+
+SELECT {
+ color: #FFFFFF;
+ font: 10px Verdana, Geneva, Arial, Helvetica, sans-serif;
+ background-color: #262646;  }
+
+TEXTAREA {
+ color: #000000;
+ font: 11px Arial, Helvetica, sans-serif;
+ background-color: #CCCCCC;
+ border-width: 1;
+ border-color: #262646;
+ border-style: solid; }
+
+A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: underline; 
+  font-weight: bold;
+  color:#262646; line-height: 14px; }
+
+.standard A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+.standard A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+.standard A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+.standard A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#262646; line-height: 14px; }
+
+.download A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#000000; line-height: 21px; }
+
+.download A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#000000; line-height: 21px; }
+
+.download A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#000000; line-height: 21px; }
+
+.download A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#505050; line-height: 21px; }
+
+.menu A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  font-weight: bold;
+  color:#FFFFFF; line-height: 14px; }
+
+.body
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  color:#000000; line-height: 14px; }
+
+.menu
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  color:#FFFFFF; line-height: 14px; }
+
+.small0 {
+	font: 9px/12px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.small1 {
+	font: 10px/12px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med0 {
+	font: 11px/13px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med1 {
+	font: 12px/14px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med3 {
+	font: 11px/14px Arial, Helvetica, sans-serif;
+}
+
+IMG { border: 0;}
+
+
+
+.savingsbond {
+font-family: SavingsBond, Verdana, 'Small Fonts', sans-serif;
+font-size: 16px;
+color: #000000; line-height: 18px; }
+font[size="1"] { line-height: 13px; }
+font[size="4"] { line-height: 21px; }
+font[size="6"] { line-height: 38px; }
+
+/* Added for this copy: the space an ad took. */
+.noad { display: inline-block; vertical-align: top; }
+/* Text boxes are wider today than they were in Internet Explorer 6. */
+input[type=text] { box-sizing: border-box; width: 134px; }
+/* Savings Bond, which these pages embedded for the big heading, from DaFont (public domain, note in ../fonts). Its own table gives 32px text a 37px line. */
+@font-face { font-family: SavingsBond; src: url(../fonts/savingsbond.ttf); }
+.savingsbond font[size="6"] { line-height: 37px; }
+
+/* Added for this copy: every page of this design stands where its home page does. */
+body > table[width="760"] { margin-left: max(0px, calc(50% - 380px)); margin-right: 0; }
+
+/* Added for this copy: links to pages nobody saved. */
+[data-off], [data-off] * { cursor: not-allowed !important; }

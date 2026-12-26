@@ -1,0 +1,55 @@
+/* The line heights are added for this copy: what Windows used for each font and size. */
+A:LINK 
+{ font-family: Trebuchet MS; 
+  font-size: 13px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 18px; }
+
+A:ACTIVE 
+{ font-family: Trebuchet MS; 
+  font-size: 13px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 18px; }
+
+A:VISITED 
+{ font-family: Trebuchet MS; 
+  font-size: 13px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 18px; }
+
+A:HOVER
+{ font-family: Trebuchet MS; 
+  font-size: 13px;
+  font-style: normal;
+  font-weight: bold;
+  color:#505050; line-height: 18px; }
+
+.body
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 12px;
+  font-style: normal;
+  color:#000000; line-height: 15px; }
+
+IMG { border: 0;}
+font[size="1"] { line-height: 13px; }
+font[size="4"] { line-height: 21px; }
+font[size="6"] { line-height: 38px; }
+
+/* Added for this copy: the space an ad took. */
+.noad { display: inline-block; vertical-align: top; }
+/* Text boxes are wider today than they were in Internet Explorer 6. */
+input[type=text] { box-sizing: border-box; width: 134px; }
+
+/* Added for this copy: this design stood against the left edge from August 12, 2003 on, 5px from the top. */
+body > table { margin-left: 0; }
+body[topmargin="5"], body.top5 { margin-top: 5px; }
+/* Internet Explorer counted the padding of this box in its 151px. */
+.loginbox { box-sizing: border-box; }
+/* The rows of each expression end where the bar below them does, 5px short of the panel. Ben's choice, not in the saved code. */
+td[width="67%"] { box-sizing: border-box; padding-right: 5px; }
+
+/* Added for this copy: links to pages nobody saved. */
+[data-off], [data-off] * { cursor: not-allowed !important; }

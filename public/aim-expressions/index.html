@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIM Expressions</title>
+<meta name="description" content="AIM expressions recovered from aim-expressions.com (2002 to 2005), running in the AIM they were made for.">
+<base href="/aim-expressions/">
+<link rel="stylesheet" href="aim.css">
+</head>
+<body>
+<img class="wall" src="ui/bliss.jpg" srcset="ui/bliss.jpg 800w, ui/bliss-1600.jpg 1600w, ui/bliss-2400.jpg 2400w, ui/bliss-3200.jpg 3200w" sizes="max(100vw, 134vh)" alt="">
+<div id="xp">
+<main id="desk">
+  <h1 class="sr">AIM expressions from aim-expressions.com</h1>
+  <nav class="icons" aria-label="Desktop">
+    <button data-open="bl"><span class="di di-aim"></span>AIM</button>
+    <button data-open="ex"><span class="di di-ex"></span>Expressions</button>
+    <button data-open="ie" hidden><span class="di di-ie"></span>Internet Explorer</button>
+    <button data-open="np"><span class="di di-txt"></span>story.txt</button>
+    <a href="/" title="Go to benknight.me"><span class="di di-web"></span>benknight.me</a>
+  </nav>
+
+  <section class="win" id="bl" aria-label="Buddy List">
+    <header class="tb"><span class="di di-tb s"></span><b>Kay Oh R N's Buddy List</b><i class="wb min" data-act="min"></i><i class="wb max" data-act="max"></i><i class="wb cls" data-act="close"></i></header>
+    <div class="cl">
+      <div class="menu"><button data-menu="myaim">My AIM</button><button data-menu="people">People</button><button data-menu="help">Help</button></div>
+      <div class="frame" id="blframe">
+        <div class="strip" id="blstrip"></div>
+        <img class="logo" src="ui/logo.png" alt="AOL Instant Messenger">
+        <div class="ad" id="blad"></div>
+        <div class="owner">Kay Oh R N's Buddy List</div>
+        <button class="globes" data-act="random" title="Random expression"><img src="ui/globes.png" alt="Random expression"></button>
+        <div class="listbox">
+          <div class="list" id="list" tabindex="0" role="listbox" aria-label="Expressions by group"></div>
+          <div class="tools"><img src="ui/toolbar.png" alt=""><button data-open="im" aria-label="IM" style="left:15px;width:26px"></button><button data-act="chat" aria-label="Random expression" title="Random expression" style="left:41px;width:28px"></button><button data-act="prev" aria-label="Previous expression" title="Previous expression" style="left:69px;width:28px"></button><button data-act="next" aria-label="Next expression" title="Next expression" style="left:97px;width:27px"></button><button data-open="ex" aria-label="Setup: choose an expression" title="Choose an expression" style="left:124px;width:32px"></button></div>
+        </div>
+        <div class="tools2"><img src="ui/bottom.png" alt=""><button data-open="ie" aria-label="Read" title="aim-expressions.com" style="left:18px;width:28px"></button><button data-open="ie" aria-label="Today" title="aim-expressions.com" style="left:56px;width:28px"></button><button data-act="play" aria-label="Away: play all" title="Play all" style="left:96px;width:26px"></button><button data-open="ex" aria-label="Prefs: choose an expression" title="Choose an expression" style="left:130px;width:26px"></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win" id="im" aria-label="Instant Message">
+    <header class="tb"><span class="di di-im s"></span><b>www.aim-expressions.com - Instant Message</b><i class="wb min" data-act="min"></i><i class="wb max" data-act="max"></i><i class="wb cls" data-act="close"></i></header>
+    <div class="cl">
+      <div class="menu"><button data-menu="imfile">File</button><button data-menu="myaim">Edit</button><button data-menu="help">Insert</button><button data-menu="people">People</button></div>
+      <div class="imbody">
+        <div class="imside" id="imside"></div>
+        <div class="imcol">
+          <div class="log" id="log" aria-live="polite"></div>
+          <div class="fmt"><img src="ui/fmt.png" alt=""></div>
+          <textarea id="say" aria-label="Type the name of an expression" spellcheck="false"></textarea>
+          <div class="imbar"><span class="bicon" id="bicon"></span><img class="talk" src="ui/talk.png" alt=""><img class="info" src="ui/info.png" alt=""><button id="send" disabled><img src="ui/send.png" alt="Send"><img class="meter" src="ui/meter.png" alt=""></button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win" id="ex" aria-label="Expressions">
+    <header class="tb"><span class="di di-ex s"></span><b>Expressions</b><i class="wb min" data-act="min"></i><i class="wb max" data-act="max"></i><i class="wb cls" data-act="close"></i></header>
+    <div class="cl">
+      <div class="exbar"><input id="q" type="search" placeholder="Search" aria-label="Search expressions"><select id="grp" aria-label="Group"></select></div>
+      <div class="grid" id="grid"></div>
+      <div class="exnav"><button data-act="prev">&lt; Back</button><button data-act="next">Next &gt;</button><button data-act="random">Random</button><button data-act="play" id="playb">Play all</button></div>
+      <div class="status" id="scope" aria-live="polite"></div>
+      <div class="status two"><span id="status"></span><span id="credit"></span><span id="count"></span></div>
+    </div>
+  </section>
+
+  <section class="win" id="ie" aria-label="aim-expressions.com" hidden>
+    <header class="tb"><span class="di di-ie s"></span><b id="ietitle">AIM-Expressions.com</b><i class="wb min" data-act="min"></i><i class="wb max" data-act="max"></i><i class="wb cls" data-act="close"></i></header>
+    <div class="cl">
+      <div class="iebar"><button data-act="ieback" id="ieback" disabled><i></i>Back</button><button data-act="iefwd" id="iefwd" aria-label="Forward" title="Forward" disabled><i></i></button><button data-act="iehome" title="Home page of this design"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 10v8h14v-8" fill="#fff" stroke="#5a5a5a"/><path d="M8 18v-5h4v5" fill="#d08a3c" stroke="#7a4a14"/><path d="M1 11 10 2l9 9" fill="#d9472b" stroke="#8a2310" stroke-linejoin="round"/></svg>Home</button><button data-act="fav" id="favb" aria-expanded="false" aria-controls="fav" title="All the saved pages"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M10 1.6l2.6 5.5 6 .8-4.4 4.2 1.1 6L10 15.200l-5.300 2.900 1.100-6L1.400 7.900l6-.8z" fill="#ffd735" stroke="#b57a10" stroke-linejoin="round"/><path d="M10 4.200l1.800 3.800 4 .6-7.600 3L4.800 8.600l3.500-.6z" fill="#fff6b8"/></svg>Favorites</button></div>
+      <div class="ieaddr"><span id="eralabel">Address</span><div class="iebox"><button id="era" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="eralabel ieurl"><span class="di di-ie s"></span><span id="ieurl"></span><i></i></button><div id="eras" role="listbox" aria-labelledby="eralabel" hidden></div></div></div>
+      <div class="ieview"><aside id="fav" aria-label="Favorites" hidden><header><b>Favorites</b><button data-act="fav" aria-label="Close" title="Close"></button></header><div id="favlist"></div></aside>
+      <iframe id="ieframe" title="aim-expressions.com as it looked" sandbox="allow-same-origin"></iframe></div>
+      <div class="status" id="iestatus"></div>
+    </div>
+  </section>
+
+  <section class="win" id="np" aria-label="story.txt" hidden>
+    <header class="tb"><span class="di di-np s"></span><b>story.txt - Notepad</b><i class="wb min" data-act="min"></i><i class="wb max" data-act="max"></i><i class="wb cls" data-act="close"></i></header>
+    <div class="cl">
+      <div class="menu"><button data-menu="npfile">File</button><button data-menu="npedit">Edit</button><button data-menu="npformat">Format</button><button data-menu="npview">View</button><button data-menu="nphelp">Help</button></div>
+      <article class="note" id="note" tabindex="0"><a href="story.txt">story.txt</a></article>
+    </div>
+  </section>
+</main>
+
+<nav class="start" id="startmenu" aria-label="Start menu" hidden>
+  <div class="shead"><img src="ui/sm-user.png" alt="" width="57" height="57">Ben</div>
+  <div class="smain">
+    <div class="sleft">
+      <button data-open="ie" class="pin" hidden><span class="di di-ie"></span><span><b>Internet</b>Internet Explorer</span></button>
+      <hr>
+      <button data-open="bl"><span class="di di-aim nocut"></span>AIM</button>
+      <button data-open="ex"><span class="di di-ex"></span>Expressions</button>
+      <button data-open="np"><span class="di di-txt"></span>story.txt</button>
+      <button data-act="play"><span class="di di-wmp"></span>Play all expressions</button>
+    </div>
+    <div class="sright">
+      <a href="/" title="Go to benknight.me"><span class="di di-web s"></span><b>benknight.me</b></a>
+      <hr>
+      <button data-act="random"><span class="di di-run"></span>Random expression</button>
+    </div>
+  </div>
+  <div class="sfoot"><a href="/" title="Go to benknight.me"><img src="ui/logoff24.png" alt="" width="24" height="24">Log Off</a><a href="/" title="Go to benknight.me"><img src="ui/turnoff24.png" alt="" width="24" height="24">Turn Off Computer</a></div>
+</nav>
+<div class="pop" id="pop" hidden></div>
+<footer class="bar"><button id="start" aria-label="Start" aria-haspopup="true" aria-expanded="false"></button><div id="tasks"></div><div class="tray"><time id="clock"></time></div></footer>
+</div>
+<script type="module" src="aim.js"></script>
+</body>
+</html>

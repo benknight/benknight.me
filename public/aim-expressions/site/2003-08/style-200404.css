@@ -1,0 +1,230 @@
+/* The line heights are added for this copy: what Windows used for each font and size. */
+.searchButton {
+	font-family: verdana, arial, sans-serif;
+	font-size: 10px;
+	background-color: #364677;
+	color: #fff;
+	font-weight: bold;
+	padding: 1px;
+	margin: 1px;
+	border-top: solid 2px #7E94BF;
+	border-right: solid 2px #262646;
+	border-bottom: solid 2px #262646;
+	border-left: solid 2px #7E94BF;
+}
+
+INPUT {
+	font-family: Verdana;
+	font-size: 12px;
+	background-color: #262646;
+	color: #9ed1f7;
+	border-top: solid 1px #FFFFFF;
+	border-right: solid 1px #FFFFFF;
+	border-bottom: solid 1px #FFFFFF;
+	border-left: solid 1px #FFFFFF; }
+
+SELECT {
+ color: #FFFFFF;
+ font: 10px Verdana, Geneva, Arial, Helvetica, sans-serif;
+ background-color: #262646;  }
+
+TEXTAREA {
+ color: #000000;
+ font: 11px Arial, Helvetica, sans-serif;
+ background-color: #CCCCCC;
+ border-width: 1;
+ border-color: #262646;
+ border-style: solid; }
+
+A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  color:#262646; line-height: 14px; }
+
+A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  color:#262646; line-height: 14px; }
+
+A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  color:#262646; line-height: 14px; }
+
+A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: underline; 
+  color:#000000; line-height: 14px; }
+
+.bottom A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 12px;
+  font-style: normal;
+  font-weight: bold;
+  color:#CCCCCC; line-height: 15px; }
+
+.bottom A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 12px;
+  font-style: normal;
+  font-weight: bold;
+  color:#CCCCCC; line-height: 15px; }
+
+.bottom A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 12px;
+  font-style: normal;
+  font-weight: bold;
+  color:#CCCCCC; line-height: 15px; }
+
+.bottom A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 12px;
+  font-style: normal;
+  font-weight: bold;
+  text-decoration: none;
+  color:#FFFFFF; line-height: 15px; }
+
+.download A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#FFFFFF; line-height: 21px; }
+
+.download A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#FFFFFF; line-height: 21px; }
+
+.download A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#FFFFFF; line-height: 21px; }
+
+.download A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 18px;
+  font-style: normal;
+  color:#CCCCCC; line-height: 21px; }
+
+.menu A:LINK 
+{ font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+  font-size: 12px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#262646; line-height: 14px; }
+
+.menu A:ACTIVE 
+{ font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+  font-size: 12px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#262646; line-height: 14px; }
+
+.menu A:VISITED 
+{ font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+  font-size: 12px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#262646; line-height: 14px; }
+
+.menu A:HOVER
+{ font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+  font-size: 12px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#CCCCCC; line-height: 14px; }
+
+.body
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  color:#000000; line-height: 14px; }
+
+.menu
+{ font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  color:#FFFFFF; line-height: 14px; }
+
+.small0 {
+	font: 9px/12px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.small1 {
+	font: 10px/12px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med0 {
+	font: 11px/13px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med1 {
+	font: 12px/14px Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+
+.med3 {
+	font: 11px/14px Arial, Helvetica, sans-serif;
+}
+
+.med4 {
+	font: 12px/15px Arial, Helvetica, sans-serif;
+}
+
+IMG { border: 0;}
+
+
+
+
+
+.\30 4b_25 {
+font-family: "04b_25", Verdana, 'Small Fonts', sans-serif;
+font-size: 12px;
+color: #000000; line-height: 14px; }
+
+.savingsbond {
+font-family: SavingsBond, Verdana, 'Small Fonts', sans-serif;
+font-size: 12px;
+color: #000000; line-height: 14px; }
+font[size="1"] { line-height: 13px; }
+font[size="4"] { line-height: 21px; }
+font[size="6"] { line-height: 38px; }
+
+/* Added for this copy: the space an ad took. */
+.noad { display: inline-block; vertical-align: top; }
+/* Text boxes are wider today than they were in Internet Explorer 6. */
+input[type=text] { box-sizing: border-box; width: 134px; }
+/* Savings Bond, which these pages embedded for the big heading, from DaFont (public domain, note in ../fonts). Its own table gives 32px text a 37px line. */
+@font-face { font-family: SavingsBond; src: url(../fonts/savingsbond.ttf); }
+.savingsbond font[size="6"] { line-height: 37px; }
+/* The pixel font these pages embedded, from its author's site (license in ../fonts). It fills a 12px line at 12px, which is what Internet Explorer gave it. */
+@font-face { font-family: "04b_25"; src: url(../fonts/04b_25.ttf); }
+.menu, .menu td, .menu a[href], .\30 4b_25, .\30 4b_25 font { font-family: "04b_25", Verdana, sans-serif; font-size: 12px; line-height: 12px; font-weight: normal; -webkit-font-smoothing: antialiased; }
+/* Hard pixel edges where the screen is sharp enough; at 1x they would bend letters whenever the desktop is scaled. */
+@media (min-resolution: 1.9dppx) { .menu, .menu td, .menu a[href], .\30 4b_25, .\30 4b_25 font { -webkit-font-smoothing: none; } }
+/* The bars' own pictures hold the top 5px of each blue panel, so centering in the table cell leaves the links low. These shifts even out the blue above and below the letters (6 links in the site panel in 2003, 7 later). */
+div.menu, td[background][height="95"] > center { position: relative; top: -2px; }
+td[background][height="96"] > div.menu { top: -2px; }
+/* The dotted edge is 1px taller than the menu. Browsers now spread that over the rows, which opens gaps. */
+td[rowspan="8"] > img { display: block; margin-bottom: -1px; }
+
+/* Added for this copy: this design stood against the left edge from August 12, 2003 on, 5px from the top. */
+body > table { margin-left: 0; }
+body[topmargin="5"], body.top5 { margin-top: 5px; }
+/* Internet Explorer counted the padding of this box in its 151px. */
+.loginbox { box-sizing: border-box; }
+/* The rows of each expression end where the bar below them does, 5px short of the panel. Ben's choice, not in the saved code. */
+td[width="67%"] { box-sizing: border-box; padding-right: 5px; }
+
+/* Added for this copy: links to pages nobody saved. */
+[data-off], [data-off] * { cursor: not-allowed !important; }

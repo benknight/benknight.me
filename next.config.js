@@ -19,6 +19,8 @@ const nextConfig = {
     return [
       { source: '/brokenh', destination: '/brokenh/index.html' },
       { source: '/brokenh/news', destination: '/brokenh/news.html' },
+      // The AIM desktop is built the same way, in public/aim-expressions.
+      { source: '/aim-expressions', destination: '/aim-expressions/index.html' },
     ];
   },
   // Without this, browsers check with the server for every gallery image on each visit.
@@ -28,6 +30,12 @@ const nextConfig = {
       // The archived photos never change. Rebuilt layouts can, so they are kept for an hour.
       { source: '/brokenh/:dir(i|t)/:file*', headers: cache('public, max-age=31536000') },
       { source: '/brokenh/layouts/:file*', headers: cache('public, max-age=3600') },
+      // Expression images and the old site's are named by their contents, so a changed image gets a new name.
+      {
+        source: '/aim-expressions/:dir(x|site/img)/:file*',
+        headers: cache('public, max-age=31536000, immutable'),
+      },
+      { source: '/aim-expressions/ui/:file*', headers: cache('public, max-age=3600') },
     ];
   },
   images: {

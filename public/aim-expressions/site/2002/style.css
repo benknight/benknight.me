@@ -1,0 +1,110 @@
+/* The line heights are added for this copy: what Windows used for each font and size. */
+A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#000000; line-height: 14px; }
+
+A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#505050; line-height: 14px; }
+
+.menu A:LINK 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:ACTIVE 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:VISITED 
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#9ED1F7; line-height: 14px; }
+
+.menu A:HOVER
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  font-weight: bold;
+  color:#FFFFFF; line-height: 14px; }
+
+.bottombar A:LINK 
+{ font-family: Trebuchet MS; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#E0E0E0; line-height: 16px; }
+
+.bottombar A:ACTIVE 
+{ font-family: Trebuchet MS; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#E0E0E0; line-height: 16px; }
+
+.bottombar A:VISITED 
+{ font-family: Trebuchet MS; 
+  font-size: 11px;
+  font-style: normal;
+  text-decoration: none; 
+  color:#E0E0E0; line-height: 16px; }
+
+.bottombar A:HOVER
+{ font-family: Trebuchet MS; 
+  font-size: 11px;
+  text-decoration: none; 
+  font-style: normal;
+  color:#C0C0C0; line-height: 16px; }
+
+.body
+{ font-family: Arial, Helvetica, sans-serif; 
+  font-size: 11px;
+  font-style: normal;
+  color:#000000; line-height: 14px; }
+
+IMG { border: 0;}
+font[size="1"] { line-height: 13px; }
+font[size="4"] { line-height: 21px; }
+font[size="6"] { line-height: 38px; }
+
+/* Added for this copy: the space an ad took. */
+.noad { display: inline-block; vertical-align: top; }
+/* Text boxes are wider today than they were in Internet Explorer 6. */
+input[type=text] { box-sizing: border-box; width: 134px; }
+/* The 2002 menu as Internet Explorer 6 on Windows XP drew it. Arial's own Windows table gives 11px text a 14px line and 10px text a 13px line; browsers now use 12px. */
+td.menu { box-sizing: border-box; width: 163px; min-width: 163px; line-height: 13px; -webkit-font-smoothing: antialiased; }
+td.menu a[href] { line-height: 14px; text-decoration-thickness: 1px; }
+/* Centered pictures start on a whole pixel, as they did then. */
+td.menu center { padding-right: 1px; }
+/* Windows XP's text box: square, with a thin blue-gray line. */
+td.menu input[type=text] { height: 22px; margin: 1px 0; padding: 2px; border: 1px solid #7f9db9; border-radius: 0; background: #fff; }
+
+/* Added for this copy: links to pages nobody saved. */
+[data-off], [data-off] * { cursor: not-allowed !important; }
