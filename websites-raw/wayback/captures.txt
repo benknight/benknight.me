@@ -1,0 +1,7 @@
+name	capture URL	capture date
+katiearnold	https://web.archive.org/web/20121116031919if_/http://katiearnold.net/	2012-11-16
+pumpkinbrook	https://web.archive.org/web/20130104132313if_/http://www.pumpkinbrookorganicgardening.com/	2013-01-04
+portlandregion	https://web.archive.org/web/20111224183130if_/http://www.portlandregion.com/	2011-12-24
+wright-ryan	https://web.archive.org/web/20120304170054if_/http://www.wright-ryan.com/	2012-03-04
+online-maine	https://web.archive.org/web/20110823173150if_/http://online.maine.edu/	2011-08-23
+benknight-2014-12	https://web.archive.org/web/20141218130149if_/http://benknight.github.io/	2014-12-18
