@@ -19,8 +19,18 @@ const nextConfig = {
     return [
       { source: '/brokenh', destination: '/brokenh/index.html' },
       { source: '/brokenh/news', destination: '/brokenh/news.html' },
-      // The AIM desktop is built the same way, in public/aim-expressions.
-      { source: '/aim-expressions', destination: '/aim-expressions/index.html' },
+      // The AIM desktop is built the same way, in public/aimex.
+      { source: '/aimex', destination: '/aimex/index.html' },
+    ];
+  },
+  // The AIM desktop's first address, before it became /aimex.
+  async redirects() {
+    return [
+      {
+        source: '/aim-expressions/:path*',
+        destination: '/aimex/:path*',
+        permanent: true,
+      },
     ];
   },
   // Without this, browsers check with the server for every gallery image on each visit.
@@ -32,10 +42,10 @@ const nextConfig = {
       { source: '/brokenh/layouts/:file*', headers: cache('public, max-age=3600') },
       // Expression images and the old site's are named by their contents, so a changed image gets a new name.
       {
-        source: '/aim-expressions/:dir(x|site/img)/:file*',
+        source: '/aimex/:dir(x|site/img)/:file*',
         headers: cache('public, max-age=31536000, immutable'),
       },
-      { source: '/aim-expressions/ui/:file*', headers: cache('public, max-age=3600') },
+      { source: '/aimex/ui/:file*', headers: cache('public, max-age=3600') },
     ];
   },
   images: {
