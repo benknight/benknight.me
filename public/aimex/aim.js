@@ -401,13 +401,11 @@ $('.iebox').addEventListener('keydown', ev => {
 $('.iebox').addEventListener('focusout', ev => { if (!$('.iebox').contains(ev.relatedTarget)) eraList(false); });
 
 /* ---- Notepad ---- */
+// The words are in index.html, so search engines read them too.
 const note = $('#note');
 new ResizeObserver(() => note.classList.toggle('fits', note.scrollHeight <= note.clientHeight)).observe(note);
-fetch('story.txt').then(r => r.ok ? r.text() : '').then(t => {
-  // Addresses become links; a full stop or bracket after one stays outside it.
-  note.replaceChildren(...t.replace(/\r/g, '').trimEnd().split(/((?:https?:\/\/|www\.)[^\s<>"]*[^\s<>".,;:!?')\]])/).map((s, i) => i % 2 ? Object.assign(el('a', '', s), {href: s.startsWith('www.') ? 'https://' + s : s, target: '_blank', rel: 'noopener'}) : s));
-  note.classList.toggle('fits', note.scrollHeight <= note.clientHeight);
-});
+// A link in the story to an expression (#id) wears it; its windows come forward so the change shows.
+note.addEventListener('click', ev => { if (ev.target.closest('a[href*="#"]')) { show('bl'); show('im'); } });
 
 // The pictures a document's style sheets name.
 const picsIn = d => [...new Set([...d.styleSheets].flatMap(s => [...s.cssRules].flatMap(r => [...r.cssText.matchAll(FILE)].map(m => new URL(m[1], s.href || d.baseURI).href))))];

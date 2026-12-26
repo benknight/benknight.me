@@ -180,7 +180,7 @@ textarea { height: 64px; resize: none; border: 1px solid; border-color: #808080 
 #favlist .frow button[aria-current] { background-color: #316ac5; color: #fff; }
 #favlist button:focus-visible { outline: 1px dotted #000; outline-offset: -1px; }
 
-/* Notepad. The words come from story.txt. Lucida Console 10pt was XP's default. */
+/* Notepad. The words are in index.html. Lucida Console 10pt was XP's default. */
 #np { width: 362px; height: 223px; }
 #np .menu { box-shadow: inset 0 -1px #fff; }
 .note { flex: 1; min-height: 0; overflow: hidden scroll; background: #fff; border: 1px solid #7f9db9; padding: 1px 3px; font: 13px/13px 'Lucida Console', 'Lucida Sans Typewriter', Monaco, 'DejaVu Sans Mono', monospace; white-space: pre-wrap; overflow-wrap: break-word; user-select: text; cursor: text; outline: 0; }
