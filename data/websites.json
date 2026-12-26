@@ -230,7 +230,7 @@
       "url": "benknight.me",
       "year": 2009,
       "link": "https://benknight.me",
-      "image": "benknight-me.webp"
+      "image": "benknight-me-2014.webp"
     },
     {
       "name": "AIM Expressions",
@@ -244,7 +244,8 @@
       "name": "My personal website at age 13",
       "url": "benknight.com",
       "year": 2001,
-      "archive": "/website-2001"
+      "archive": "/website-2001",
+      "image": "personal-site-2001.webp"
     },
     {
       "name": "Broken Home",
