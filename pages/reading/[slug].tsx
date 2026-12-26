@@ -1,18 +1,11 @@
-import fs from 'fs';
-import path from 'path';
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
 import BookCover from '../../components/BookCover';
 import BookMeta from '../../components/BookMeta';
+import HighlightQuote from '../../components/HighlightQuote';
 import Layout from '../../components/Layout';
 import { Book, books, bookSlug, highlightCount } from '../../lib/books';
-
-interface Highlight {
-  id: number;
-  text: string;
-  location: number | null;
-  highlightedAt: string | null;
-}
+import { Highlight, readHighlights } from '../../lib/highlights';
 
 interface Props {
   book: Book;
@@ -28,9 +21,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   const slug = params.slug as string;
   // The list is newest first, so a re-read book shows its latest entry.
   const book = books.find(b => bookSlug(b) === slug);
-  const file = path.join(process.cwd(), 'data', 'highlights', `${slug}.json`);
-  const { highlights } = JSON.parse(fs.readFileSync(file, 'utf8'));
-  return { props: { book, highlights } };
+  return { props: { book, highlights: readHighlights(slug) } };
 };
 
 export default function BookHighlights({ book, highlights }: Props) {
@@ -48,13 +39,7 @@ export default function BookHighlights({ book, highlights }: Props) {
       )}
       <h2>Highlights</h2>
       {highlights.map(highlight => (
-        <figure key={highlight.id}>
-          <blockquote>
-            {highlight.text.split(/\n+/).map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
-          </blockquote>
-        </figure>
+        <HighlightQuote key={highlight.id} highlight={highlight} />
       ))}
       <p>
         <Link href="/reading">← Reading list</Link>

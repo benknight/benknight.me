@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Layout from '../components/Layout';
 import ReadingList from '../components/ReadingList';
 import { lastUpdated } from '../lib/books';
@@ -14,5 +15,9 @@ export default ({ children }) => (
 );
 
 {/* Entries live in data/books.json; highlights are synced from Readwise into data/highlights/. */}
+
+<p className="text-center">
+  <Link href="/reading/favorites">Favorite highlights →</Link>
+</p>
 
 <ReadingList />

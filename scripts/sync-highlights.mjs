@@ -64,6 +64,7 @@ for (const rw of exported) {
 
 fs.mkdirSync(outDir, { recursive: true });
 const index = {};
+let favorites = 0;
 for (const [slug, entry] of [...matched].sort(([a], [b]) => a.localeCompare(b))) {
   const highlights = entry.highlights
     .sort(
@@ -76,6 +77,8 @@ for (const [slug, entry] of [...matched].sort(([a], [b]) => a.localeCompare(b)))
       text: h.text.trim(),
       location: h.location ?? null,
       highlightedAt: h.highlighted_at ?? null,
+      // Hearted in Readwise: these also show on /reading/favorites.
+      ...(h.is_favorite && { favorite: true }),
     }));
   const file = { readwise: entry.sources.sort((a, b) => a.id - b.id), highlights };
   fs.writeFileSync(
@@ -83,6 +86,7 @@ for (const [slug, entry] of [...matched].sort(([a], [b]) => a.localeCompare(b)))
     JSON.stringify(file, null, 2) + '\n',
   );
   index[slug] = highlights.length;
+  favorites += highlights.filter(h => h.favorite).length;
 }
 for (const name of fs.readdirSync(outDir)) {
   if (name.endsWith('.json') && name !== 'index.json' && !(name.slice(0, -5) in index)) {
@@ -95,7 +99,7 @@ const total = Object.values(index).reduce((sum, n) => sum + n, 0);
 console.log(
   `Synced ${total} highlights for ${
     Object.keys(index).length
-  } books on the reading list.`,
+  } books on the reading list, ${favorites} of them favorites.`,
 );
 for (const [slug, count] of Object.entries(index))
   console.log(`  ${String(count).padStart(4)}  ${slug}`);

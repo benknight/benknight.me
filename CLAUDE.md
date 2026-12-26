@@ -44,6 +44,7 @@ Ben doesn't edit the code himself; agents do all of it.
 - Only books already on the list get highlights. The script prints Readwise books that aren't on it: mention them to Ben, but don't add them, since not every Kindle book gets finished.
 - If a listed book doesn't match its Readwise book because the titles differ, add the `readwiseId` the script prints to that entry and rerun.
 - Ben's own notes on highlights are private and never synced: the repo is public, so they must not reach `data/highlights/`. Don't add them back.
+- Highlights Ben favorites (hearts) in Readwise are saved with `favorite: true` and also show at `/reading/favorites` (`pages/reading/favorites.tsx`), grouped by book in reading list order. To change what's there, he changes the favorites in Readwise and the sync is rerun.
 - Books or highlights tagged `private` in Readwise are skipped entirely. On a Kindle, a note of `.private` on a highlight adds that tag.
 
 ## Covers
