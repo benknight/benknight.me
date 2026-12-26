@@ -1,0 +1,14 @@
+import Layout from '../components/Layout';
+import Websites from '../components/Websites';
+import data from '../data/websites.json';
+
+export const meta = {
+  title: 'Every website I ever built',
+  lastUpdated: data.lastUpdated,
+};
+
+export default ({ children }) => <Layout meta={meta}>{children}</Layout>;
+
+{/* Entries live in data/websites.json, screenshots in public/websites/. */}
+
+<Websites />
