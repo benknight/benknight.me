@@ -101,92 +101,110 @@
     {
       "name": "Seacoast Hand Therapy",
       "url": "seacoasthandtherapy.com",
-      "year": 2011
+      "year": 2011,
+      "image": "seacoast-hand-therapy.webp"
     },
     {
       "name": "Portland Symphony Orchestra Mobile",
       "url": "m.portsym.org",
-      "year": 2011
+      "year": 2011,
+      "image": "portland-symphony-orchestra.webp"
     },
     {
       "name": "Freeport Conservation Trust",
       "url": "freeportconservationtrust.org",
-      "year": 2011
+      "year": 2011,
+      "image": "freeport-conservation-trust.webp"
     },
     {
       "name": "Close Buy Catalog",
       "url": "closebuycatalog.com",
-      "year": 2011
+      "year": 2011,
+      "image": "close-buy-catalog.webp"
     },
     {
       "name": "Matrix Group Benefits",
       "url": "matrixgb.com",
-      "year": 2011
+      "year": 2011,
+      "image": "matrix-group-benefits.webp"
     },
     {
       "name": "Sandsations",
       "url": "sandsations.org",
-      "year": 2011
+      "year": 2011,
+      "image": "sandsations.webp"
     },
     {
       "name": "Eden",
       "url": "eden-maine.com",
-      "year": 2011
+      "year": 2011,
+      "image": "eden.webp"
     },
     {
-      "name": "Oceanview",
+      "name": "OceanView at Falmouth",
       "url": "oceanviewrc.com",
-      "year": 2011
+      "year": 2011,
+      "image": "oceanview.webp"
     },
     {
       "name": "Loon Echo Trek",
       "url": "loonechotrek.com",
-      "year": 2011
+      "year": 2011,
+      "image": "loon-echo-trek.webp"
     },
     {
       "name": "Brennan for Mayor",
       "url": "brennanformayor.com",
-      "year": 2011
+      "year": 2011,
+      "image": "brennan-for-mayor.webp"
     },
     {
       "name": "USGBC Maine Chapter",
       "url": "maineusgbc.org",
-      "year": 2011
+      "year": 2011,
+      "image": "usgbc-maine.webp"
     },
     {
-      "name": "Preventing Hate",
+      "name": "Center for Preventing Hate",
       "url": "preventinghate.org",
-      "year": 2011
+      "year": 2011,
+      "image": "preventing-hate.webp"
     },
     {
       "name": "Portland Buy Local",
       "url": "portlandbuylocal.org",
-      "year": 2011
+      "year": 2011,
+      "image": "portland-buy-local.webp"
     },
     {
       "name": "American Copier Solutions",
       "url": "americancopiersolutions.com",
-      "year": 2010
+      "year": 2010,
+      "image": "american-copier-solutions.webp"
     },
     {
       "name": "Portland Society of Architects",
       "url": "portlandarchitects.org",
-      "year": 2010
+      "year": 2010,
+      "image": "portland-society-of-architects.webp"
     },
     {
       "name": "University College",
       "url": "learn.maine.edu",
-      "year": 2010
+      "year": 2010,
+      "image": "university-college.webp"
     },
     {
       "name": "Henry Beck",
       "url": "henrybeck.com",
-      "year": 2010
+      "year": 2010,
+      "image": "henry-beck.webp"
     },
     {
       "name": "North Yarmouth Academy",
       "url": "nya.org",
-      "year": 2010
+      "year": 2010,
+      "image": "north-yarmouth-academy.webp"
     },
     {
       "name": "Levinsky’s",
@@ -198,12 +216,14 @@
     {
       "name": "Rogue Global Solutions",
       "url": "rogueglobalsolutions.com",
-      "year": 2009
+      "year": 2009,
+      "image": "rogue-global-solutions.webp"
     },
     {
       "name": "WMHB",
       "url": "wmhb.org",
-      "year": 2009
+      "year": 2009,
+      "image": "wmhb.webp"
     },
     {
       "name": "My portfolio",
