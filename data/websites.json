@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "December 26, 2026",
+  "lastUpdated": "December 27, 2026",
   "websites": [
     {
       "name": "Is It Legit?",
@@ -19,7 +19,8 @@
       "name": "Namecheap Market",
       "url": "namecheap.com/market",
       "year": 2021,
-      "link": "https://www.namecheap.com/market/"
+      "link": "https://www.namecheap.com/market/",
+      "image": "namecheap-market.webp"
     },
     {
       "name": "Vietnam Coracle",
@@ -239,6 +240,12 @@
       "until": 2005,
       "archive": "/aimex",
       "image": "aim-expressions.webp"
+    },
+    {
+      "name": "My personal website",
+      "url": "benknight.brokenh.com",
+      "year": 2001,
+      "image": "personal-site-2002.webp"
     },
     {
       "name": "My personal website at age 13",

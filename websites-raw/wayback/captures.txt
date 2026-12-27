@@ -1,2 +1,0 @@
-name	capture URL	capture date
-namecheap-market	https://web.archive.org/web/20231101080644if_/https://www.namecheap.com/market/	2023-11-01
