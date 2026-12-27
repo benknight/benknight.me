@@ -187,10 +187,19 @@ function answer(q) {
   post('aim-expressions', 0, ...bits);
 }
 const say = $('#say');
-const send = () => { const q = say.value.trim(); if (!q) return; post('You', 1, q); say.value = ''; $('#send').disabled = true; answer(q); };
+const send = () => { const q = say.value.trim(); if (!q) return; post('You', 1, q); sound('imsend'); say.value = ''; $('#send').disabled = true; setTimeout(() => { answer(q); sound('imrcv'); }, REPLY_AFTER); };
 say.oninput = () => { $('#send').disabled = !say.value.trim(); };
 say.onkeydown = ev => { if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); send(); } };
 $('#send').onclick = send;
+
+/* ---- Sounds ---- */
+// AIM's own files, unaltered: the same bytes came with AIM 4.8 and with 6.8. Most browsers keep a page silent until
+// the first click or key. A sound started before then waits, so the door opens at that moment instead.
+const REPLY_AFTER = 1000; // ms, so the sound of sending ends before the answer's begins
+const audio = window.AudioContext && new AudioContext();
+const sounds = Object.fromEntries(['dooropen', 'imsend', 'imrcv'].map(n => [n, audio && fetch(`snd/${n}.wav`).then(r => r.arrayBuffer()).then(b => audio.decodeAudioData(b)).catch(() => null)]));
+const sound = async n => { const b = await sounds[n]; if (b) { const s = audio.createBufferSource(); s.buffer = b; s.connect(audio.destination); s.start(); } };
+if (audio) for (const t of ['pointerdown', 'pointerup', 'click', 'keydown']) addEventListener(t, () => { if (audio.state !== 'running') audio.resume().catch(() => {}); }, true);
 
 /* ---- Windows, taskbar and menus ---- */
 let z = 10;
@@ -453,5 +462,6 @@ Promise.all([fetch('expressions.json').then(r => r.json()), fetch('site.json').t
     const y = $('#list').scrollTop, x = $('#grid').scrollTop; drawList(); filter(); $('#list').scrollTop = y; $('#grid').scrollTop = x;
     const e = fromHash(); if (e.m) wear(e, 'load');
   });
+  sound('dooropen');
   post('aim-expressions', 0, 'Type a band, a movie, a car or a team and I\'ll switch your expression. Or say "random".');
 });

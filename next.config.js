@@ -45,7 +45,7 @@ const nextConfig = {
         source: '/aimex/:dir(x|site/img)/:file*',
         headers: cache('public, max-age=31536000, immutable'),
       },
-      { source: '/aimex/ui/:file*', headers: cache('public, max-age=3600') },
+      { source: '/aimex/:dir(ui|snd)/:file*', headers: cache('public, max-age=3600') },
     ];
   },
   images: {
