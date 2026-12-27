@@ -20,10 +20,8 @@ interface Website {
   year: number;
   /** Last year, for a site that ran over several. */
   until?: number;
-  /** What Ben did: "Design and code", "Design" or "Code". Left out until he confirms it. */
+  /** Ben's part, such as "Graphic design and code" or "UX design and code". */
   role?: string;
-  /** Which parts Ben worked on, when he didn't build the whole site. */
-  note?: string;
   /** Where the address links to. Only for sites that are still online as Ben built them. */
   link?: string;
   /** Page on this site that shows an old copy. */
@@ -107,11 +105,6 @@ export default function Websites() {
               </>
             )}
           </div>
-          {website.note && (
-            <div className="text-base text-stone-500 dark:text-stone-400">
-              {website.note}
-            </div>
-          )}
           {website.role && (
             <div className="text-base text-stone-500 dark:text-stone-400">
               {website.role}
