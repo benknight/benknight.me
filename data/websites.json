@@ -584,6 +584,17 @@
           "label": "2004"
         }
       ]
+    },
+    {
+      "name": "KoRn Zoo",
+      "url": "korn-lyrics.com",
+      "year": 2000,
+      "role": "Graphic design and code",
+      "designs": [
+        {
+          "image": "korn-zoo.webp"
+        }
+      ]
     }
   ]
 }
