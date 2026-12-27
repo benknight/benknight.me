@@ -1,0 +1,3 @@
+file	source URL	capture date	what is missing
+namecheap-market-2021-12-08.png	https://web.archive.org/web/20211208215118/https://www.namecheap.com/market/	2021-12-08	Nothing in view except the Museo Sans web font (shown in Arial). The listings are the ones archived about 5 minutes earlier the same day (https://web.archive.org/web/20211208214604/https://aftermarketapi.namecheap.com/client/graphql), supplied to the page because the archive could not match its own data request. Signed out
+namecheap-market-2026-12-27.png	https://www.namecheap.com/market/	2026-12-27 (live)	Nothing. Live page, signed out, no account details
