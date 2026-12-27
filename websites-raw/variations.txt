@@ -1,0 +1,3 @@
+file	site	design date	source
+variations/atlas-form.jpg	Atlas Voter Protection	2010	https://www.flickr.com/photos/benjamin_knight/7071384855/
+variations/atlas-dashboard.jpg	Atlas Voter Protection	2010	https://www.flickr.com/photos/benjamin_knight/6925307250/
