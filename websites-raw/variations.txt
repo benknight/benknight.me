@@ -7,3 +7,4 @@ variations/levinskys-2010-11.png	levinskys.com	2010-11	https://web.archive.org/w
 variations/levinskys-2021-08.png	levinskys.com	2021-08	https://web.archive.org/web/20210804025508/https://levinskys.com/
 variations/louiesnewyork-2019-10.png	louiesnewyork.com	2019-10 (first captured 2018-08)	https://web.archive.org/web/20191019103039/http://louiesnewyork.com/
 variations/benknight-me-2023-05.png	benknight.me	2023-05 (look first captured 2021-10)	https://web.archive.org/web/20230512065457/https://benknight.me/
+variations/benknight-me-2019-02.png	benknight.me	2019-02	https://web.archive.org/web/20190219134153/http://benknight.me/
