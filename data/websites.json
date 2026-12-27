@@ -6,243 +6,460 @@
       "url": "isitlegitreviews.com",
       "year": 2026,
       "link": "https://isitlegitreviews.com",
-      "image": "is-it-legit.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "is-it-legit.webp"
+        }
+      ]
     },
     {
       "name": "Namecheap Market",
       "url": "namecheap.com/market",
       "year": 2021,
       "link": "https://www.namecheap.com/market/",
-      "image": "namecheap-market.webp"
+      "designs": [
+        {
+          "image": "namecheap-market.webp"
+        }
+      ]
     },
     {
       "name": "Vietnam Coracle",
       "url": "vietnamcoracle.com",
       "year": 2021,
       "link": "https://www.vietnamcoracle.com",
-      "image": "vietnam-coracle.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "vietnam-coracle.webp"
+        }
+      ]
     },
     {
       "name": "Cocolist",
       "url": "cocolist.vn",
       "year": 2019,
-      "image": "cocolist.webp"
+      "designs": [
+        {
+          "image": "cocolist.webp"
+        }
+      ]
     },
     {
       "name": "Louie’s New York",
       "url": "louiesnewyork.com",
       "year": 2018,
       "link": "https://louiesnewyork.com",
-      "image": "louies-new-york.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "louies-new-york.webp"
+        }
+      ]
     },
     {
       "name": "Thumbtack Help Center",
       "url": "help.thumbtack.com",
       "year": 2017,
-      "image": "thumbtack-help-center.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "thumbtack-help-center.webp"
+        }
+      ]
     },
     {
       "name": "Homely",
       "url": "homely.com.au",
       "year": 2016,
-      "image": "homely.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "homely.webp"
+        }
+      ]
     },
     {
       "name": "Hue Harmony",
       "url": "benknight.github.io/hue-harmony",
       "year": 2015,
       "link": "https://benknight.github.io/hue-harmony/",
-      "image": "hue-harmony.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "hue-harmony.webp"
+        }
+      ]
     },
     {
       "name": "Namecheap Mobile",
       "url": "mobile.namecheap.com",
       "year": 2015,
       "link": "https://mobile.namecheap.com",
-      "image": "namecheap-mobile.webp"
+      "designs": [
+        {
+          "image": "namecheap-mobile.webp"
+        }
+      ]
     },
     {
       "name": "Namecheap Blog",
       "url": "blog.namecheap.com",
       "year": 2015,
-      "image": "namecheap-blog.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "namecheap-blog.webp"
+        }
+      ]
     },
     {
       "name": "DemocraticAds",
       "url": "democraticads.com",
       "year": 2015,
-      "image": "democraticads.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "democraticads.webp"
+        }
+      ]
     },
     {
       "name": "Evil Apples",
       "url": "evilapples.com",
       "year": 2014,
-      "image": "evil-apples.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "evil-apples.webp"
+        }
+      ]
     },
     {
       "name": "Color Wheel",
       "url": "benknight.github.io/kuler-d3",
       "year": 2014,
       "link": "https://benknight.github.io/kuler-d3/",
-      "image": "color-wheel.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "color-wheel.webp"
+        }
+      ]
     },
     {
       "name": "Yelp Styleguide",
       "url": "yelp.com/styleguide",
       "year": 2013,
-      "image": "yelp-styleguide.webp"
+      "designs": [
+        {
+          "image": "yelp-styleguide.webp"
+        }
+      ]
+    },
+    {
+      "name": "CouchSurfing navigation",
+      "url": "couchsurfing.org",
+      "year": 2012,
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "couchsurfing.webp"
+        }
+      ]
     },
     {
       "name": "Riverview Foundation",
       "url": "riverviewfoundation.org",
       "year": 2012,
-      "image": "riverview.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "riverview.webp"
+        }
+      ]
     },
     {
       "name": "Wright-Ryan Homes",
       "url": "wright-ryanhomes.com",
       "year": 2012,
-      "image": "wr-homes.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "wr-homes.webp"
+        }
+      ]
     },
     {
       "name": "Seacoast Hand Therapy",
       "url": "seacoasthandtherapy.com",
       "year": 2011,
-      "image": "seacoast-hand-therapy.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "seacoast-hand-therapy.webp"
+        }
+      ]
     },
     {
       "name": "Portland Symphony Orchestra Mobile",
       "url": "m.portsym.org",
       "year": 2011,
-      "image": "portland-symphony-orchestra.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "portland-symphony-orchestra.webp"
+        }
+      ]
     },
     {
       "name": "Freeport Conservation Trust",
       "url": "freeportconservationtrust.org",
       "year": 2011,
-      "image": "freeport-conservation-trust.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "freeport-conservation-trust.webp",
+          "label": "Desktop"
+        },
+        {
+          "image": "freeport-conservation-trust-mobile.webp",
+          "label": "Mobile"
+        }
+      ]
     },
     {
       "name": "Close Buy Catalog",
       "url": "closebuycatalog.com",
       "year": 2011,
-      "image": "close-buy-catalog.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "close-buy-catalog.webp"
+        }
+      ]
     },
     {
       "name": "Matrix Group Benefits",
       "url": "matrixgb.com",
       "year": 2011,
-      "image": "matrix-group-benefits.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "matrix-group-benefits.webp"
+        }
+      ]
     },
     {
       "name": "Sandsations",
       "url": "sandsations.org",
       "year": 2011,
-      "image": "sandsations.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "sandsations.webp"
+        }
+      ]
     },
     {
       "name": "Eden",
       "url": "eden-maine.com",
       "year": 2011,
-      "image": "eden.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "eden.webp"
+        }
+      ]
     },
     {
       "name": "OceanView at Falmouth",
       "url": "oceanviewrc.com",
       "year": 2011,
-      "image": "oceanview.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "oceanview.webp"
+        }
+      ]
     },
     {
       "name": "Loon Echo Trek",
       "url": "loonechotrek.com",
       "year": 2011,
-      "image": "loon-echo-trek.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "loon-echo-trek.webp"
+        }
+      ]
     },
     {
       "name": "Brennan for Mayor",
       "url": "brennanformayor.com",
       "year": 2011,
-      "image": "brennan-for-mayor.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "brennan-for-mayor.webp"
+        }
+      ]
     },
     {
       "name": "USGBC Maine Chapter",
       "url": "maineusgbc.org",
       "year": 2011,
-      "image": "usgbc-maine.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "usgbc-maine.webp"
+        }
+      ]
     },
     {
       "name": "Center for Preventing Hate",
       "url": "preventinghate.org",
       "year": 2011,
-      "image": "preventing-hate.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "preventing-hate.webp"
+        }
+      ]
     },
     {
       "name": "Portland Buy Local",
       "url": "portlandbuylocal.org",
       "year": 2011,
-      "image": "portland-buy-local.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "portland-buy-local.webp"
+        }
+      ]
     },
     {
       "name": "Online.Maine",
       "url": "online.maine.edu",
       "year": 2011,
-      "image": "online-maine.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "online-maine.webp"
+        }
+      ]
     },
     {
       "name": "American Copier Solutions",
       "url": "americancopiersolutions.com",
       "year": 2010,
-      "image": "american-copier-solutions.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "american-copier-solutions.webp"
+        }
+      ]
     },
     {
       "name": "Portland Society of Architects",
       "url": "portlandarchitects.org",
       "year": 2010,
-      "image": "portland-society-of-architects.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "portland-society-of-architects.webp"
+        }
+      ]
     },
     {
       "name": "University College",
       "url": "learn.maine.edu",
       "year": 2010,
-      "image": "university-college.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "university-college.webp"
+        }
+      ]
     },
     {
       "name": "Henry Beck",
       "url": "henrybeck.com",
       "year": 2010,
-      "image": "henry-beck.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "henry-beck.webp"
+        }
+      ]
     },
     {
       "name": "North Yarmouth Academy",
       "url": "nya.org",
       "year": 2010,
-      "image": "north-yarmouth-academy.webp"
+      "role": "Code",
+      "designs": [
+        {
+          "image": "north-yarmouth-academy.webp"
+        }
+      ]
+    },
+    {
+      "name": "LuziCare",
+      "url": "luzicare.com",
+      "year": 2010,
+      "role": "Design",
+      "designs": [
+        {
+          "image": "luzicare.webp"
+        }
+      ]
     },
     {
       "name": "Levinsky’s",
       "url": "levinskys.com",
       "year": 2009,
       "link": "https://levinskys.com",
-      "image": "levinskys.webp"
+      "designs": [
+        {
+          "image": "levinskys.webp"
+        }
+      ]
     },
     {
       "name": "Rogue Global Solutions",
       "url": "rogueglobalsolutions.com",
       "year": 2009,
-      "image": "rogue-global-solutions.webp"
+      "role": "Design",
+      "designs": [
+        {
+          "image": "rogue-global-solutions.webp"
+        }
+      ]
     },
     {
       "name": "WMHB",
       "url": "wmhb.org",
       "year": 2009,
-      "image": "wmhb.webp"
+      "role": "Design",
+      "designs": [
+        {
+          "image": "wmhb.webp"
+        }
+      ]
     },
     {
       "name": "My portfolio",
       "url": "benknight.me",
       "year": 2009,
       "link": "https://benknight.me",
-      "image": "benknight-me-2014.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "benknight-me-2014.webp"
+        }
+      ]
     },
     {
       "name": "AIM Expressions",
@@ -250,33 +467,73 @@
       "year": 2002,
       "until": 2005,
       "archive": "/aimex",
-      "image": "aim-expressions.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "aim-expressions-2002.webp",
+          "label": "2002"
+        },
+        {
+          "image": "aim-expressions-2003-04.webp",
+          "label": "April 2003"
+        },
+        {
+          "image": "aim-expressions-2003-08.webp",
+          "label": "August 2003"
+        }
+      ]
     },
     {
       "name": "My personal website",
       "url": "benknight.brokenh.com",
       "year": 2001,
-      "image": "personal-site-2002.webp"
-    },
-    {
-      "name": "My personal website at age 13",
-      "url": "benknight.com",
-      "year": 2001,
-      "archive": "/website-2001",
-      "image": "personal-site-2001.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "personal-site-2002.webp"
+        }
+      ]
     },
     {
       "name": "Broken Home",
       "url": "brokenh.net",
       "year": 2000,
       "archive": "/brokenh",
-      "image": "broken-home.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "broken-home-2000-red.webp",
+          "label": "Mid 2000"
+        },
+        {
+          "image": "broken-home-2000.webp",
+          "label": "October 2000"
+        },
+        {
+          "image": "broken-home-2001.webp",
+          "label": "July 2001"
+        },
+        {
+          "image": "broken-home-2002.webp",
+          "label": "March 2002"
+        },
+        {
+          "image": "broken-home-2004.webp",
+          "label": "2004"
+        }
+      ],
+      "until": 2006
     },
     {
       "name": "KoRn Zoo",
       "url": "korn-lyrics.com",
       "year": 2000,
-      "image": "korn-zoo.webp"
+      "role": "Design and code",
+      "designs": [
+        {
+          "image": "korn-zoo.webp"
+        }
+      ]
     }
   ]
 }
