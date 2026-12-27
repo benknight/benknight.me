@@ -504,7 +504,8 @@
       "designs": [
         {
           "image": "personal-site-2002.webp",
-          "label": "2001, benknight.brokenh.com"
+          "label": "2001, benknight.brokenh.com",
+          "main": true
         },
         {
           "image": "personal-site-2002-flash.webp",
@@ -512,8 +513,7 @@
         },
         {
           "image": "benknight-me-2014.webp",
-          "label": "2014",
-          "main": true
+          "label": "2014"
         },
         {
           "image": "benknight-me-2019.webp",
