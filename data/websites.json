@@ -21,7 +21,12 @@
       "link": "https://www.namecheap.com/market/",
       "designs": [
         {
-          "image": "namecheap-market.webp"
+          "image": "namecheap-market-2021.webp",
+          "label": "2021"
+        },
+        {
+          "image": "namecheap-market-2026.webp",
+          "label": "2026"
         }
       ]
     },
