@@ -1,0 +1,4 @@
+file	capture URL	capture date	note
+Ben2.jpg	https://web.archive.org/web/20010618152554id_/http://brokenh.com:80/Ben2.jpg	2001-06-18	Unaltered. From the brokenh.com contact page, not from brokenh.net/benknight/. Same file name as the one the 2001 page links to, but not confirmed to be the same picture.
+page-2001-with-Ben2.png	https://web.archive.org/web/20010126095800if_/http://brokenh.net/benknight.html	2001-01-26	Reconstruction: Ben2.jpg placed where Ben2_thumb.jpg was. The other pictures are not archived.
+page-2002-benknight.brokenh.com.png	https://web.archive.org/web/20020329105650if_/http://benknight.brokenh.com/	2002-03-29	As archived. A later personal site with its pictures intact.
