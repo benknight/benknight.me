@@ -5,8 +5,8 @@
       "name": "Is It Legit?",
       "url": "isitlegitreviews.com",
       "year": 2026,
-      "link": "https://isitlegitreviews.com",
       "role": "Design and code",
+      "link": "https://isitlegitreviews.com",
       "designs": [
         {
           "image": "is-it-legit.webp"
@@ -28,8 +28,8 @@
       "name": "Vietnam Coracle",
       "url": "vietnamcoracle.com",
       "year": 2021,
-      "link": "https://www.vietnamcoracle.com",
       "role": "Design and code",
+      "link": "https://www.vietnamcoracle.com",
       "designs": [
         {
           "image": "vietnam-coracle.webp"
@@ -50,8 +50,8 @@
       "name": "Louie’s New York",
       "url": "louiesnewyork.com",
       "year": 2018,
-      "link": "https://louiesnewyork.com",
       "role": "Design and code",
+      "link": "https://louiesnewyork.com",
       "designs": [
         {
           "image": "louies-new-york.webp"
@@ -84,8 +84,8 @@
       "name": "Hue Harmony",
       "url": "benknight.github.io/hue-harmony",
       "year": 2015,
-      "link": "https://benknight.github.io/hue-harmony/",
       "role": "Design and code",
+      "link": "https://benknight.github.io/hue-harmony/",
       "designs": [
         {
           "image": "hue-harmony.webp"
@@ -140,8 +140,8 @@
       "name": "Color Wheel",
       "url": "benknight.github.io/kuler-d3",
       "year": 2014,
-      "link": "https://benknight.github.io/kuler-d3/",
       "role": "Design and code",
+      "link": "https://benknight.github.io/kuler-d3/",
       "designs": [
         {
           "image": "color-wheel.webp"
@@ -149,12 +149,20 @@
       ]
     },
     {
-      "name": "Yelp Styleguide",
-      "url": "yelp.com/styleguide",
-      "year": 2013,
+      "name": "Yelp",
+      "url": "yelp.com",
+      "year": 2012,
+      "until": 2014,
+      "note": "Parts I worked on: business page, style guide, mobile site",
       "designs": [
         {
-          "image": "yelp-styleguide.webp"
+          "image": "yelp-business-page.webp",
+          "label": "Business page, 2014",
+          "main": true
+        },
+        {
+          "image": "yelp-styleguide.webp",
+          "label": "Style guide, 2014"
         }
       ]
     },
@@ -221,7 +229,8 @@
       "designs": [
         {
           "image": "freeport-conservation-trust.webp",
-          "label": "Desktop"
+          "label": "Desktop",
+          "main": true
         },
         {
           "image": "freeport-conservation-trust-mobile.webp",
@@ -398,10 +407,26 @@
       "name": "North Yarmouth Academy",
       "url": "nya.org",
       "year": 2010,
-      "role": "Code",
       "designs": [
         {
           "image": "north-yarmouth-academy.webp"
+        }
+      ]
+    },
+    {
+      "name": "Atlas Voter Protection",
+      "url": "atlasvoterprotection.com",
+      "year": 2010,
+      "role": "Design",
+      "designs": [
+        {
+          "image": "atlas-dashboard.webp",
+          "label": "Dashboard",
+          "main": true
+        },
+        {
+          "image": "atlas-form.webp",
+          "label": "Location form"
         }
       ]
     },
@@ -420,10 +445,16 @@
       "name": "Levinsky’s",
       "url": "levinskys.com",
       "year": 2009,
+      "role": "Design and code",
       "link": "https://levinskys.com",
       "designs": [
         {
-          "image": "levinskys.webp"
+          "image": "levinskys-2010.webp",
+          "label": "2010"
+        },
+        {
+          "image": "levinskys.webp",
+          "label": "Today"
         }
       ]
     },
@@ -431,7 +462,7 @@
       "name": "Rogue Global Solutions",
       "url": "rogueglobalsolutions.com",
       "year": 2009,
-      "role": "Design",
+      "role": "Design and code",
       "designs": [
         {
           "image": "rogue-global-solutions.webp"
@@ -442,7 +473,7 @@
       "name": "WMHB",
       "url": "wmhb.org",
       "year": 2009,
-      "role": "Design",
+      "role": "Design and code",
       "designs": [
         {
           "image": "wmhb.webp"
@@ -453,11 +484,29 @@
       "name": "My portfolio",
       "url": "benknight.me",
       "year": 2009,
-      "link": "https://benknight.me",
       "role": "Design and code",
+      "link": "https://benknight.me",
       "designs": [
         {
-          "image": "benknight-me-2014.webp"
+          "image": "benknight-me-2014.webp",
+          "label": "2014",
+          "main": true
+        },
+        {
+          "image": "benknight-me-2019.webp",
+          "label": "2019"
+        },
+        {
+          "image": "benknight-me-2020.webp",
+          "label": "2020"
+        },
+        {
+          "image": "benknight-me-2022.webp",
+          "label": "2022"
+        },
+        {
+          "image": "benknight-me-2026.webp",
+          "label": "Today"
         }
       ]
     },
@@ -466,8 +515,8 @@
       "url": "aim-expressions.com",
       "year": 2002,
       "until": 2005,
-      "archive": "/aimex",
       "role": "Design and code",
+      "archive": "/aimex",
       "designs": [
         {
           "image": "aim-expressions-2002.webp",
@@ -487,10 +536,17 @@
       "name": "My personal website",
       "url": "benknight.brokenh.com",
       "year": 2001,
+      "until": 2002,
       "role": "Design and code",
       "designs": [
         {
-          "image": "personal-site-2002.webp"
+          "image": "personal-site-2002.webp",
+          "label": "2001",
+          "main": true
+        },
+        {
+          "image": "personal-site-2002-flash.webp",
+          "label": "August 2002"
         }
       ]
     },
@@ -498,8 +554,9 @@
       "name": "Broken Home",
       "url": "brokenh.net",
       "year": 2000,
-      "archive": "/brokenh",
+      "until": 2006,
       "role": "Design and code",
+      "archive": "/brokenh",
       "designs": [
         {
           "image": "broken-home-2000-red.webp",
@@ -511,7 +568,8 @@
         },
         {
           "image": "broken-home-2001.webp",
-          "label": "July 2001"
+          "label": "July 2001",
+          "main": true
         },
         {
           "image": "broken-home-2002.webp",
@@ -520,18 +578,6 @@
         {
           "image": "broken-home-2004.webp",
           "label": "2004"
-        }
-      ],
-      "until": 2006
-    },
-    {
-      "name": "KoRn Zoo",
-      "url": "korn-lyrics.com",
-      "year": 2000,
-      "role": "Design and code",
-      "designs": [
-        {
-          "image": "korn-zoo.webp"
         }
       ]
     }

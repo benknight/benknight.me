@@ -8,6 +8,8 @@ interface Design {
   image: string;
   /** When the design was used, or which version it is. Needed when a site has several. */
   label?: string;
+  /** The one the page opens on. Otherwise that's the last. */
+  main?: boolean;
 }
 
 interface Website {
@@ -20,11 +22,13 @@ interface Website {
   until?: number;
   /** What Ben did: "Design and code", "Design" or "Code". Left out until he confirms it. */
   role?: string;
+  /** Which parts Ben worked on, when he didn't build the whole site. */
+  note?: string;
   /** Where the address links to. Only for sites that are still online as Ben built them. */
   link?: string;
   /** Page on this site that shows an old copy. */
   archive?: string;
-  /** Oldest first. The page opens on the last one. */
+  /** Oldest first. */
   designs: Design[];
 }
 
@@ -32,7 +36,10 @@ const websites: Website[] = data.websites;
 
 function Screenshots({ website }: { website: Website }) {
   const { designs, name } = website;
-  const [current, setCurrent] = useState(designs.length - 1);
+  const [current, setCurrent] = useState(() => {
+    const main = designs.findIndex(design => design.main);
+    return main < 0 ? designs.length - 1 : main;
+  });
   const { image, label } = designs[current];
   const src = `/websites/${image}`;
   return (
@@ -100,6 +107,11 @@ export default function Websites() {
               </>
             )}
           </div>
+          {website.note && (
+            <div className="text-base text-stone-500 dark:text-stone-400">
+              {website.note}
+            </div>
+          )}
           {website.role && (
             <div className="text-base text-stone-500 dark:text-stone-400">
               {website.role}
