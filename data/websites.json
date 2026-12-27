@@ -17,6 +17,7 @@
       "name": "Namecheap Market",
       "url": "namecheap.com/market",
       "year": 2021,
+      "role": "Code",
       "link": "https://www.namecheap.com/market/",
       "designs": [
         {
@@ -40,6 +41,7 @@
       "name": "Cocolist",
       "url": "cocolist.vn",
       "year": 2019,
+      "role": "Design and code",
       "designs": [
         {
           "image": "cocolist.webp"
@@ -96,6 +98,7 @@
       "name": "Namecheap Mobile",
       "url": "mobile.namecheap.com",
       "year": 2015,
+      "role": "Code",
       "link": "https://mobile.namecheap.com",
       "designs": [
         {
@@ -182,7 +185,7 @@
       "name": "Riverview Foundation",
       "url": "riverviewfoundation.org",
       "year": 2012,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "riverview.webp"
@@ -193,7 +196,7 @@
       "name": "Wright-Ryan Homes",
       "url": "wright-ryanhomes.com",
       "year": 2012,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "wr-homes.webp"
@@ -204,7 +207,7 @@
       "name": "Seacoast Hand Therapy",
       "url": "seacoasthandtherapy.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "seacoast-hand-therapy.webp"
@@ -215,7 +218,7 @@
       "name": "Portland Symphony Orchestra Mobile",
       "url": "m.portsym.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "portland-symphony-orchestra.webp"
@@ -226,7 +229,7 @@
       "name": "Freeport Conservation Trust",
       "url": "freeportconservationtrust.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "freeport-conservation-trust.webp",
@@ -243,7 +246,7 @@
       "name": "Close Buy Catalog",
       "url": "closebuycatalog.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "close-buy-catalog.webp"
@@ -254,7 +257,7 @@
       "name": "Matrix Group Benefits",
       "url": "matrixgb.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "matrix-group-benefits.webp"
@@ -265,7 +268,7 @@
       "name": "Sandsations",
       "url": "sandsations.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "sandsations.webp"
@@ -276,7 +279,7 @@
       "name": "Eden",
       "url": "eden-maine.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "eden.webp"
@@ -287,7 +290,7 @@
       "name": "OceanView at Falmouth",
       "url": "oceanviewrc.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "oceanview.webp"
@@ -298,7 +301,7 @@
       "name": "Loon Echo Trek",
       "url": "loonechotrek.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "loon-echo-trek.webp"
@@ -309,7 +312,7 @@
       "name": "Brennan for Mayor",
       "url": "brennanformayor.com",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "brennan-for-mayor.webp"
@@ -320,7 +323,7 @@
       "name": "USGBC Maine Chapter",
       "url": "maineusgbc.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "usgbc-maine.webp"
@@ -331,7 +334,7 @@
       "name": "Center for Preventing Hate",
       "url": "preventinghate.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "preventing-hate.webp"
@@ -342,7 +345,7 @@
       "name": "Portland Buy Local",
       "url": "portlandbuylocal.org",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "portland-buy-local.webp"
@@ -353,7 +356,7 @@
       "name": "Online.Maine",
       "url": "online.maine.edu",
       "year": 2011,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "online-maine.webp"
@@ -364,7 +367,7 @@
       "name": "American Copier Solutions",
       "url": "americancopiersolutions.com",
       "year": 2010,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "american-copier-solutions.webp"
@@ -375,7 +378,7 @@
       "name": "Portland Society of Architects",
       "url": "portlandarchitects.org",
       "year": 2010,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "portland-society-of-architects.webp"
@@ -386,7 +389,7 @@
       "name": "University College",
       "url": "learn.maine.edu",
       "year": 2010,
-      "role": "Code",
+      "role": "UX design and code",
       "designs": [
         {
           "image": "university-college.webp"
@@ -408,6 +411,7 @@
       "name": "North Yarmouth Academy",
       "url": "nya.org",
       "year": 2010,
+      "role": "UX design and code",
       "designs": [
         {
           "image": "north-yarmouth-academy.webp"
