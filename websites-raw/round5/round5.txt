@@ -1,0 +1,2 @@
+file	source URL	capture date	what is missing
+thumbtack-help-2019-03-04.png	https://web.archive.org/web/20190304073519/https://help.thumbtack.com/	2019-03-04	The list of help topics (loading dots shown instead). The search box hint is caught mid-typing
