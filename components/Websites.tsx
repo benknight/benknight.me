@@ -18,8 +18,8 @@ interface Website {
   url: string;
   /** Year it was built or launched. */
   year: number;
-  /** Last year, for a site that ran over several. */
-  until?: number;
+  /** Last year, for a site that ran over several, or "today". */
+  until?: number | string;
   /** Ben's part, such as "Graphic design and code" or "UX design and code". */
   role?: string;
   /** Where the address links to. Only for sites that are still online as Ben built them. */
@@ -47,13 +47,13 @@ function Screenshots({ website }: { website: Website }) {
           src={src}
           width={1280}
           height={800}
-          sizes="(min-width: 640px) 330px, 100vw"
+          sizes="(min-width: 700px) 440px, 100vw"
           alt={`Screenshot of ${name}${label ? `, ${label}` : ''}`}
           className="block w-full aspect-[16/10] m-0 object-cover object-top rounded-xs ring-1 ring-black/10 dark:ring-white/10"
         />
       </a>
       {designs.length > 1 && (
-        <div className="mt-2 grid grid-cols-5 gap-2">
+        <div className="mt-2 grid grid-cols-6 gap-2">
           {designs.map((design, i) => (
             <button
               key={design.image}
@@ -88,7 +88,7 @@ function Screenshots({ website }: { website: Website }) {
 
 export default function Websites() {
   return (
-    <ul className="list-none pl-0 grid sm:grid-cols-2 gap-x-6 gap-y-8">
+    <ul className="list-none pl-0 grid grid-cols-[repeat(auto-fill,minmax(min(100%,320px),1fr))] gap-x-6 gap-y-10">
       {websites.map(website => (
         <li key={website.url} className="min-w-0 m-0 pl-0">
           <Screenshots website={website} />

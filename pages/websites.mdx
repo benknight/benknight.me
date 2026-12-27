@@ -7,7 +7,11 @@ export const meta = {
   lastUpdated: data.lastUpdated,
 };
 
-export default ({ children }) => <Layout meta={meta}>{children}</Layout>;
+export default ({ children }) => (
+  <Layout meta={meta} wide>
+    {children}
+  </Layout>
+);
 
 {/* Entries live in data/websites.json, screenshots in public/websites/. */}
 

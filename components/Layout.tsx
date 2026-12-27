@@ -8,6 +8,8 @@ interface Props {
   proseClassName?: string;
   meta: Record<string, string>;
   showTitle?: boolean;
+  /** Span the window instead of a narrow column. Add the page to `widePages` in pages/_app.tsx too. */
+  wide?: boolean;
 }
 
 export default function Layout({
@@ -15,6 +17,7 @@ export default function Layout({
   proseClassName = 'prose lg:prose-lg',
   meta,
   showTitle = true,
+  wide = false,
 }: Props) {
   const path = useRouter().asPath.split(/[?#]/)[0];
   const date = meta.lastUpdated || meta.postDate;
@@ -59,7 +62,9 @@ export default function Layout({
         />
       </Head>
       <article
-        className={`${proseClassName} prose-stone prose-h1:mb-0 prose-hr:my-8 dark:prose-invert py-12 px-3 lg:px-0 mx-auto max-w-2xl`}>
+        className={`${proseClassName} prose-stone prose-h1:mb-0 prose-hr:my-8 dark:prose-invert py-12 ${
+          wide ? 'max-w-none px-3 sm:px-6' : 'px-3 lg:px-0 mx-auto max-w-2xl'
+        }`}>
         {showTitle && (
           <div className="text-center">
             <h1>{meta.title}</h1>

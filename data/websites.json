@@ -83,7 +83,7 @@
       "role": "Code",
       "designs": [
         {
-          "image": "homely.webp"
+          "image": "homely-phone.webp"
         }
       ]
     },
@@ -478,36 +478,6 @@
       ]
     },
     {
-      "name": "My portfolio",
-      "url": "benknight.me",
-      "year": 2009,
-      "role": "Graphic design and code",
-      "link": "https://benknight.me",
-      "designs": [
-        {
-          "image": "benknight-me-2014.webp",
-          "label": "2014",
-          "main": true
-        },
-        {
-          "image": "benknight-me-2019.webp",
-          "label": "2019"
-        },
-        {
-          "image": "benknight-me-2020.webp",
-          "label": "2020"
-        },
-        {
-          "image": "benknight-me-2022.webp",
-          "label": "2022"
-        },
-        {
-          "image": "benknight-me-2026.webp",
-          "label": "Today"
-        }
-      ]
-    },
-    {
       "name": "AIM Expressions",
       "url": "aim-expressions.com",
       "year": 2002,
@@ -531,19 +501,36 @@
     },
     {
       "name": "My personal website",
-      "url": "benknight.brokenh.com",
+      "url": "benknight.me",
       "year": 2001,
-      "until": 2002,
+      "until": "today",
       "role": "Graphic design and code",
+      "link": "https://benknight.me",
       "designs": [
         {
           "image": "personal-site-2002.webp",
-          "label": "2001",
-          "main": true
+          "label": "2001, benknight.brokenh.com"
         },
         {
           "image": "personal-site-2002-flash.webp",
-          "label": "August 2002"
+          "label": "August 2002, benknight.brokenh.com"
+        },
+        {
+          "image": "benknight-me-2014.webp",
+          "label": "2014",
+          "main": true
+        },
+        {
+          "image": "benknight-me-2019.webp",
+          "label": "2019"
+        },
+        {
+          "image": "benknight-me-2022-portrait.webp",
+          "label": "2022"
+        },
+        {
+          "image": "benknight-me-2026.webp",
+          "label": "Today"
         }
       ]
     },
@@ -565,12 +552,12 @@
         },
         {
           "image": "broken-home-2001.webp",
-          "label": "July 2001",
-          "main": true
+          "label": "July 2001"
         },
         {
           "image": "broken-home-2002.webp",
-          "label": "March 2002"
+          "label": "March 2002",
+          "main": true
         },
         {
           "image": "broken-home-2004.webp",
