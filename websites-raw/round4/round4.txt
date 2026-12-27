@@ -1,3 +1,0 @@
-file	source URL	capture date	what is missing
-thumbtack-help-2018-04-06.png	https://web.archive.org/web/20180406231049/https://help.thumbtack.com/	2018-04-06	The list of help topics (loading dots shown instead). It came from live requests that the archive did not save
-homely-agent-2017-03-03.png	https://web.archive.org/web/20170303211441/https://www.homely.com.au/agent/davidhowe1	2017-03-03	The office logo in the dark bar on the right (shows as a broken picture with the office name) and a few small icons. Profile photo and banner are the original saved files, some of them saved in April 2017 or under a sibling image server address

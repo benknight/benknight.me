@@ -72,7 +72,13 @@
       "role": "Code",
       "designs": [
         {
-          "image": "thumbtack-help-center.webp"
+          "image": "thumbtack-help-center.webp",
+          "label": "2017",
+          "main": true
+        },
+        {
+          "image": "thumbtack-help-center-blue.webp",
+          "label": "2018"
         }
       ]
     },
@@ -83,7 +89,7 @@
       "role": "Code",
       "designs": [
         {
-          "image": "homely-phone.webp"
+          "image": "homely-agent.webp"
         }
       ]
     },
@@ -181,17 +187,6 @@
       "designs": [
         {
           "image": "riverview.webp"
-        }
-      ]
-    },
-    {
-      "name": "Wright-Ryan Homes",
-      "url": "wright-ryanhomes.com",
-      "year": 2012,
-      "role": "UX design and code",
-      "designs": [
-        {
-          "image": "wr-homes.webp"
         }
       ]
     },
