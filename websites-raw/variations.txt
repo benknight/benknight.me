@@ -3,3 +3,7 @@ variations/atlas-form.jpg	Atlas Voter Protection	2010	https://www.flickr.com/pho
 variations/atlas-dashboard.jpg	Atlas Voter Protection	2010	https://www.flickr.com/photos/benjamin_knight/6925307250/
 variations/benknight-2002-04.png	benknight.brokenh.com	2002-04	https://web.archive.org/web/20020609130424/http://benknight.brokenh.com/music.html (rendered from the recovered files)
 variations/benknight-2002-08-flash.png	benknight.brokenh.com	2002-08	https://web.archive.org/web/20021212031118/http://benknight.brokenh.com/main.html (rendered from the recovered files with Ruffle; Journal and Whats Up windows minimised)
+variations/levinskys-2010-11.png	levinskys.com	2010-11	https://web.archive.org/web/20101110024034/http://www.levinskys.com:80/
+variations/levinskys-2021-08.png	levinskys.com	2021-08	https://web.archive.org/web/20210804025508/https://levinskys.com/
+variations/louiesnewyork-2019-10.png	louiesnewyork.com	2019-10 (first captured 2018-08)	https://web.archive.org/web/20191019103039/http://louiesnewyork.com/
+variations/benknight-me-2023-05.png	benknight.me	2023-05 (look first captured 2021-10)	https://web.archive.org/web/20230512065457/https://benknight.me/
