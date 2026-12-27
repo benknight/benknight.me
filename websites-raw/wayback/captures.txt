@@ -1,3 +1,0 @@
-name	capture URL	capture date
-riverview	https://web.archive.org/web/20131127154952if_/http://www.riverviewfoundation.org/	2013-11-27
-wr-homes	https://web.archive.org/web/20151210041608if_/http://www.wright-ryanhomes.com/category/portfolio/	2015-12-10
