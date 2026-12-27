@@ -1,2 +1,0 @@
-file	source URL	capture date	what is missing
-thumbtack-help-2018-11-06.png	https://web.archive.org/web/20181106230211/https://help.thumbtack.com/	2018-11-06	The list of help topics under the tabs, which never loads in any archived copy (loading dots shown instead). The search box hint is caught mid-typing
