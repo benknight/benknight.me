@@ -95,7 +95,7 @@
       "link": "https://benknight.github.io/hue-harmony/",
       "designs": [
         {
-          "image": "hue-harmony.webp"
+          "image": "hue-harmony-full.webp"
         }
       ]
     },
@@ -129,7 +129,7 @@
       "role": "Graphic design and code",
       "designs": [
         {
-          "image": "democraticads.webp"
+          "image": "democraticads-full.webp"
         }
       ]
     },
@@ -141,18 +141,6 @@
       "designs": [
         {
           "image": "evil-apples.webp"
-        }
-      ]
-    },
-    {
-      "name": "Color Wheel",
-      "url": "benknight.github.io/kuler-d3",
-      "year": 2014,
-      "role": "Graphic design and code",
-      "link": "https://benknight.github.io/kuler-d3/",
-      "designs": [
-        {
-          "image": "color-wheel.webp"
         }
       ]
     },
@@ -429,7 +417,7 @@
       "role": "Design",
       "designs": [
         {
-          "image": "atlas-dashboard.webp",
+          "image": "atlas-dashboard-full.webp",
           "label": "Dashboard",
           "main": true
         },
